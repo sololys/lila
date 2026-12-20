@@ -204,6 +204,85 @@ def all_l2_states() -> List[str]:
     return [f"{x}:{y}" for x in bits for y in bits]
 
 
+def j2_signed_step_dz(d: int, z: int, eps: int) -> Tuple[int, int]:
+    """Signed quarter-turn step J_2^eps(d, z) = (-eps*z, eps*d) on L_1."""
+    if eps not in (-1, 1):
+        raise ValueError(f"Direction eps must be -1 or 1, got {eps}")
+    if d * d + z * z != 1:
+        raise ValueError(f"Point ({d}, {z}) is not on L_1")
+    return (-eps * z, eps * d)
+
+
+def visible_orbit_signed(d0: int, z0: int, eps: int, ticks: int) -> Tuple[int, ...]:
+    """Return visible d_k readings for k = 0 .. ticks - 1 under J_2^eps."""
+    if ticks < 0:
+        raise ValueError(f"ticks must be non-negative, got {ticks}")
+    d, z = d0, z0
+    if d * d + z * z != 1:
+        raise ValueError(f"Point ({d}, {z}) is not on L_1")
+    if eps not in (-1, 1):
+        raise ValueError(f"Direction eps must be -1 or 1, got {eps}")
+    out: List[int] = []
+    for _ in range(ticks):
+        out.append(d)
+        d, z = j2_signed_step_dz(d, z, eps)
+    return tuple(out)
+
+
+def hamming_distance_pos(pos_a: str, pos_b: str) -> int:
+    """Bit Hamming distance between two validated L_2 orientation words."""
+    position_to_circle_coords(pos_a)
+    position_to_circle_coords(pos_b)
+    return sum(1 for idx in (0, 1, 3, 4) if pos_a[idx] != pos_b[idx])
+
+
+def circle_sq_distance(coords_a: Sequence[int], coords_b: Sequence[int]) -> int:
+    """Squared Euclidean distance in Z^4 between two L_2 circle vectors."""
+    if len(coords_a) != 4 or len(coords_b) != 4:
+        raise ValueError("CIRCLE_COORDS must have length 4")
+    return sum((int(a) - int(b)) * (int(a) - int(b)) for a, b in zip(coords_a, coords_b))
+
+
+def visible_projection(pos: str) -> Tuple[int, int]:
+    """Project 'b1b0:b1b0' onto visible quotient coordinates (dx, dy)."""
+    dx, _zx, dy, _zy = position_to_circle_coords(pos)
+    return (dx, dy)
+
+
+def quotient_l1_distance(u_a: Sequence[int], u_b: Sequence[int]) -> int:
+    """Exact integer L_1 distance between visible quotient coordinates."""
+    if len(u_a) != len(u_b):
+        raise ValueError("Quotient vectors must have matching length")
+    return sum(abs(int(a) - int(b)) for a, b in zip(u_a, u_b))
+
+
+def relational_step_metrics(prev_pos: str, curr_pos: str) -> Tuple[int, int, int]:
+    """Return (delta_tau, visible_step, hidden_defect) between consecutive states."""
+    delta_tau = hamming_distance_pos(prev_pos, curr_pos)
+    visible_step = quotient_l1_distance(
+        visible_projection(prev_pos),
+        visible_projection(curr_pos),
+    )
+    return (delta_tau, visible_step, delta_tau - visible_step)
+
+
+def backward_curvature_l2(
+    pos_km2: str,
+    pos_km1: str,
+    pos_k: str,
+) -> Tuple[int, int, int, int]:
+    """Causal backward second difference Phi(k) - 2*Phi(k-1) + Phi(k-2) on L_2."""
+    c_km2 = position_to_circle_coords(pos_km2)
+    c_km1 = position_to_circle_coords(pos_km1)
+    c_k = position_to_circle_coords(pos_k)
+    return (
+        c_k[0] - 2 * c_km1[0] + c_km2[0],
+        c_k[1] - 2 * c_km1[1] + c_km2[1],
+        c_k[2] - 2 * c_km1[2] + c_km2[2],
+        c_k[3] - 2 * c_km1[3] + c_km2[3],
+    )
+
+
 # ---------------------------------------------------------------------------
 # 2. Canonical subset-YAML parser & formatter (zero external dependencies)
 # ---------------------------------------------------------------------------

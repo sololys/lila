@@ -93,6 +93,9 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0013` | `L01-0001` | `L01` | `00:00` | `(0,-1,0,-1)` | `ARCHITECTURE_PROPOSAL` | `EXTENDS` | `LILAH-0003`, `CLI-0002`, `CLI-0003` |
 | `0014` | `L01-0002` | `L01` | `10:01` | `(-1,0,1,0)` | `ARCHITECTURE_PROPOSAL` | `EXTENDS` | `L01-0001`, `LILAH-0003` |
 | `0015` | `CLI-0004` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `L01-0001`, `L01-0002` |
+| `0016` | `CLI-0005` | `CLI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `LILAH-0029`, `CLI-0003`, `CLI-0004` |
+| `0017` | `CLI-0006` | `CLI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `LILAH-0005`, `GPT-0007`, `CLI-0001`, `CLI-0003` |
+| `0018` | `CLI-0007` | `CLI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `LILAH-0006`, `CLI-0005`, `CLI-0006` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).

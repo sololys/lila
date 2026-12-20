@@ -2,18 +2,18 @@
   "schema": "LILA_MANIFEST_V1",
   "claim_boundary": "L1_ORIENTATION_AND_STRIP_VERIFICATION_ONLY",
   "physical_authority": "NONE",
-  "file_count": 25,
-  "tree_sha256": "f69ff8c1476323025bc8c990962c7a01207586291052864a355b54ce431c2523",
+  "file_count": 28,
+  "tree_sha256": "ef73d926d58a38e5e39b0d6a3d7fdf956ac41b7c3dab9fd7c6701ae6e42da08e",
   "files": {
     ".gitignore": "a200d4c20568810b6c06d74ef0e63655f67612fd1837cf61cfbe39c04f33f82f",
-    "ATLAS.md": "f9ab48a06b36bc8f3c3718f57d3fcb63ad19f24f4239e33c3d2bd756dc8b3ea2",
+    "ATLAS.md": "73db7e106584d5ac21abaf63a3e74e8019599266f6821a80c0c5b933338b5f46",
     "CLAIM_BOUNDARY.md": "f78fd644357d131bf32d6be40cb02533d116d0d8f094d74a86c8c334ee0bc156",
     "LICENSE": "98ce1c33f10fb51953caf6c97ba4b5106e3d1bbf46d2138c197c9768bd869b5b",
     "Makefile": "83c95705bf0336bac652cd7695722c025cafb0d8ba0a243fc2ed4c76be4ff044",
     "NOTICE": "cc5952fb126b8e37ed2be92aaeb85aaefc856ef41ad6f9623e8506730d7ad754",
-    "OPEN.md": "80581a9a4ad53ce804c95047426b5f18f0ab1d410e2d88b7794980ff7ce72424",
+    "OPEN.md": "307d53d382c0879ca8b0ac9a3c9b9aff7ed008032ad812fa36a3f3ab61987e0b",
     "README.md": "c4e8c8b8a406c17c111286a1b46191cd9ce9dae294d6f74ba1768fe4027c6a27",
-    "scripts/verify_lila.py": "6eb6b6f43d95460168f44df55efbc4822325b179737a4d55e6e0135c03ee13f8",
+    "scripts/verify_lila.py": "ca28d4f88d70f2130b88183b67cae02f629a515e3df8c54b20877e7c2062587f",
     "strip/0001_LILAH-0001.yaml": "a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c",
     "strip/0002_LILAH-0002.yaml": "ee5f8014a462bed297c17e60a40c273d40ee76c6143abe6aef4ebe9228bfb536",
     "strip/0003_LILAH-0003.yaml": "2226ae8971608b1622ffe6aee813668c5a94e415e555913d71233152ea10a3d2",
@@ -29,6 +29,9 @@
     "strip/0013_L01-0001.yaml": "af0227ca9edea20b42b10735660b1093d05ba3fa00fe066dd65e5920f736f1b1",
     "strip/0014_L01-0002.yaml": "3de17577760d9f4eae0c27c576c09908c09582484ced05689a7b3cca5a7d781b",
     "strip/0015_CLI-0004.yaml": "e5ed0b79e364f822fe608a65eaac5d5156d2078d6cbe0082ae66559db90bc883",
-    "tests/test_verify_lila.py": "0529532c40828ff6e974ff482d8665e24686f5bcd8d65ae0c18a8690f82f339e"
+    "strip/0016_CLI-0005.yaml": "a10eb408aae6333086582a6b205d4d09a729952edc78e23feb31ef52dcd65b93",
+    "strip/0017_CLI-0006.yaml": "e780498e5d2fa3c3c399e56c12b8e730cc32abb93af8191cdc1b5835b00eaa52",
+    "strip/0018_CLI-0007.yaml": "4ee65b747733a8007be6173d261b1bfc0715875951b3cb40d1337633498f1e9e",
+    "tests/test_verify_lila.py": "7944464d0a1b7c523bd5c7b545d057cf08cfab54104fe095ce0d127c09a8766b"
   }
 }

@@ -1,0 +1,33 @@
+CARD_ID: CLI-0007
+EPOCH_SEQ: 18
+PREVIOUS: CLI-0006
+PREV_HASH: e780498e5d2fa3c3c399e56c12b8e730cc32abb93af8191cdc1b5835b00eaa52
+TARGET:
+  - LILAH-0006
+  - CLI-0005
+  - CLI-0006
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_RELATIONAL_TIME
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Diskret relasjonell tid på (L_n, strip/) skiller monotont strimmel-tikk
+  Delta k = 1 på N_0 fra indre tilstandsvariasjon Delta tau_k = d_H(b_k,
+  b_(k-1)) = ||u_k - u_(k-1)||_1 + delta_k der delta_k i 2 * N_0 er skjult
+  fiberbevegelse: HOLD-pause har (Delta k = 1, Delta tau_k = 0) uten
+  63:1-kollaps, mens ren fiberspeiling gir ||u_k - u_(k-1)||_1 = 0 men Delta
+  tau_k = delta_k > 0. Kausal bakover-krumning kappa_k = Phi(b_k) -
+  2*Phi(b_(k-1)) + Phi(b_(k-2)) over 3 tikk (k-2, k-1, k, null fremtidig
+  k+1-lesing) er 0 i ekte ro og -2*Phi(b_(k-1)) med normkvadrat 4*n under
+  uniform J_2-gang (u_k + u_(k-2) = 0), rent algebraisk uten bevislån til
+  fysisk romtid.
+EVIDENCE: >
+  Verifisert i scripts/verify_lila.py (relational_step_metrics,
+  backward_curvature_l2) og tests/test_verify_lila.py over hvile, ren
+  fiberspeiling og alle 16 x 4 kausale 3-tikks baner i L_2.
+OPEN: >
+  CLI-utledning for tema 18 (foreslått som LILAH-0033); avventer uavhengig
+  VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.

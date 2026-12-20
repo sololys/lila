@@ -1,0 +1,31 @@
+CARD_ID: CLI-0005
+EPOCH_SEQ: 16
+PREVIOUS: CLI-0004
+PREV_HASH: e5ed0b79e364f822fe608a65eaac5d5156d2078d6cbe0082ae66559db90bc883
+TARGET:
+  - LILAH-0029
+  - CLI-0003
+  - CLI-0004
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_OBSERVABILITY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Under ukjent dreieretning eps_i i {-1, +1} på akse i oppfyller
+  fiberspeilingen sigma_z * J_2 * sigma_z = J_2^(-1). Derfor har (d_0, z_0,
+  +eps_i) og (d_0, -z_0, -eps_i) identisk synlig sekvens y_k for alle tikk k
+  >= 0: de 8 parene i L_1 x {-1, +1} kollapser til 4 synlige baner gitt ved
+  2-tikks-invarianten (d_0, eps_i * z_0) = (y_0, -y_1). Med felles ukjent
+  globalt klokkefortegn bestemmes tilstanden i L_n opp til én global
+  fiberspeiling sigma_z^(x n), og låses entydig så snart én referanseakse har
+  kjent dreieretning.
+EVIDENCE: >
+  Eksakt heltallsverifikasjon i scripts/verify_lila.py (j2_signed_step_dz,
+  visible_orbit_signed) og tests/test_verify_lila.py over alle 8
+  tilstands-retning-par i L_1 og 64 par i L_2.
+OPEN: >
+  CLI-utledning for tema 16 (foreslått som LILAH-0031); avventer uavhengig
+  VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.

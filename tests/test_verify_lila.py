@@ -90,6 +90,151 @@ class TestCliffordTorusAndObservability(unittest.TestCase):
             self.assertEqual(recovered, (dx, zx, dy, zy))
             self.assertEqual(vl.circle_coords_to_position(recovered), pos)
 
+    def test_unknown_spin_gauge_invariance_and_quotient(self) -> None:
+        l1_points = [vl.axis_bits_to_dz(b1, b0) for b1 in (0, 1) for b0 in (0, 1)]
+        orbits: dict[tuple[int, ...], list[tuple[int, int, int]]] = {}
+        invariants: dict[tuple[int, int], tuple[int, ...]] = {}
+        for d0, z0 in l1_points:
+            for eps in (-1, 1):
+                orb = vl.visible_orbit_signed(d0, z0, eps, 8)
+                self.assertEqual(orb, vl.visible_orbit_signed(d0, -z0, -eps, 8))
+                orbits.setdefault(orb, []).append((d0, z0, eps))
+                inv = (orb[0], -orb[1])
+                self.assertEqual(inv, (d0, eps * z0))
+                if inv in invariants:
+                    self.assertEqual(invariants[inv], orb)
+                else:
+                    invariants[inv] = orb
+        self.assertEqual(len(orbits), 4)
+        self.assertTrue(all(len(members) == 2 for members in orbits.values()))
+
+        # Independent axis signs on L_2: 64 pairs collapse to 16 distinct orbit pairs.
+        indep_orbits: set[tuple[tuple[int, ...], tuple[int, ...]]] = set()
+        for pos in vl.all_l2_states():
+            dx, zx, dy, zy = vl.position_to_circle_coords(pos)
+            for eps_x in (-1, 1):
+                for eps_y in (-1, 1):
+                    indep_orbits.add(
+                        (
+                            vl.visible_orbit_signed(dx, zx, eps_x, 8),
+                            vl.visible_orbit_signed(dy, zy, eps_y, 8),
+                        )
+                    )
+        self.assertEqual(len(indep_orbits), 16)
+
+        # Shared global unknown clock sign: 32 pairs leave size 2 if (zx, zy) != (0, 0), else 1.
+        global_fibers: dict[
+            tuple[tuple[int, ...], tuple[int, ...]], set[tuple[int, int, int, int]]
+        ] = {}
+        for pos in vl.all_l2_states():
+            coords = vl.position_to_circle_coords(pos)
+            dx, zx, dy, zy = coords
+            for eps in (-1, 1):
+                key = (
+                    vl.visible_orbit_signed(dx, zx, eps, 8),
+                    vl.visible_orbit_signed(dy, zy, eps, 8),
+                )
+                global_fibers.setdefault(key, set()).add(coords)
+        size_two = 0
+        size_one = 0
+        for states in global_fibers.values():
+            sample = next(iter(states))
+            if sample[1] == 0 and sample[3] == 0:
+                self.assertEqual(len(states), 1)
+                size_one += 1
+            else:
+                self.assertEqual(len(states), 2)
+                self.assertIn((sample[0], -sample[1], sample[2], -sample[3]), states)
+                size_two += 1
+        self.assertEqual(size_one, 4)
+        self.assertEqual(size_two, 12)
+
+    def test_quotient_metric_submetry_and_dimension_law(self) -> None:
+        states = vl.all_l2_states()
+        coords_map = {s: vl.position_to_circle_coords(s) for s in states}
+        fibers: dict[tuple[int, int], list[str]] = {}
+        for s in states:
+            fibers.setdefault(vl.visible_projection(s), []).append(s)
+
+        # Hadamard similarity across all 16 * 16 = 256 pairs.
+        pair_count = 0
+        for a in states:
+            for b in states:
+                dh = vl.hamming_distance_pos(a, b)
+                d2 = vl.circle_sq_distance(coords_map[a], coords_map[b])
+                self.assertEqual(d2, 2 * dh)
+                dl1 = vl.quotient_l1_distance(
+                    vl.visible_projection(a),
+                    vl.visible_projection(b),
+                )
+                self.assertEqual((dh - dl1) % 2, 0)
+                pair_count += 1
+        self.assertEqual(pair_count, 256)
+
+        # Submetry across all 9 * 9 = 81 fiber pairs and internal diameter 2 * k(u).
+        fiber_pairs = 0
+        for u, f_u in fibers.items():
+            nullity = sum(1 for c in u if c == 0)
+            self.assertEqual(len(f_u), 2 ** nullity)
+            diam = max(vl.hamming_distance_pos(a, b) for a in f_u for b in f_u)
+            self.assertEqual(diam, 2 * nullity)
+            for v, f_v in fibers.items():
+                target_l1 = vl.quotient_l1_distance(u, v)
+                for a in f_u:
+                    self.assertEqual(
+                        min(vl.hamming_distance_pos(a, b) for b in f_v),
+                        target_l1,
+                    )
+                fiber_pairs += 1
+        self.assertEqual(fiber_pairs, 81)
+
+        # Binomial nullity & dimension law for n in (1, 2, 3, 4).
+        for n in (1, 2, 3, 4):
+            vis_total = 0
+            state_total = 0
+            c_nk = 1
+            for k in range(n + 1):
+                count_u = c_nk * (2 ** (n - k))
+                vis_total += count_u
+                state_total += count_u * (2 ** k)
+                c_nk = (c_nk * (n - k)) // (k + 1)
+            self.assertEqual(vis_total, 3 ** n)
+            self.assertEqual(state_total, 4 ** n)
+
+    def test_discrete_relational_time_pause_and_backward_curvature(self) -> None:
+        states = vl.all_l2_states()
+        for s in states:
+            self.assertEqual(vl.relational_step_metrics(s, s), (0, 0, 0))
+            self.assertEqual(vl.backward_curvature_l2(s, s, s), (0, 0, 0, 0))
+
+        # Pure hidden-fiber flips advance relational time with zero visible step.
+        self.assertEqual(vl.relational_step_metrics("00:00", "11:00"), (2, 0, 2))
+        self.assertEqual(vl.relational_step_metrics("00:11", "11:00"), (4, 0, 4))
+
+        # Causal 3-tick (k-2, k-1, k) curvature over all 16 * 4 signed trajectories.
+        traj_count = 0
+        for pos_km2 in states:
+            c0 = vl.position_to_circle_coords(pos_km2)
+            for eps_x in (-1, 1):
+                for eps_y in (-1, 1):
+                    dx1, zx1 = vl.j2_signed_step_dz(c0[0], c0[1], eps_x)
+                    dy1, zy1 = vl.j2_signed_step_dz(c0[2], c0[3], eps_y)
+                    pos_km1 = vl.circle_coords_to_position((dx1, zx1, dy1, zy1))
+                    dx2, zx2 = vl.j2_signed_step_dz(dx1, zx1, eps_x)
+                    dy2, zy2 = vl.j2_signed_step_dz(dy1, zy1, eps_y)
+                    pos_k = vl.circle_coords_to_position((dx2, zx2, dy2, zy2))
+
+                    c1 = (dx1, zx1, dy1, zy1)
+                    kappa = vl.backward_curvature_l2(pos_km2, pos_km1, pos_k)
+                    self.assertEqual(kappa, (-2 * c1[0], -2 * c1[1], -2 * c1[2], -2 * c1[3]))
+                    self.assertEqual(sum(v * v for v in kappa), 8)
+                    u0 = vl.visible_projection(pos_km2)
+                    u2 = vl.visible_projection(pos_k)
+                    self.assertEqual(u2[0] + u0[0], 0)
+                    self.assertEqual(u2[1] + u0[1], 0)
+                    traj_count += 1
+        self.assertEqual(traj_count, 64)
+
 
 class TestLiveRepoAndFaultInjection(unittest.TestCase):
     def _copy_repo(self, dst: Path) -> None:

@@ -1,0 +1,33 @@
+CARD_ID: CLI-0006
+EPOCH_SEQ: 17
+PREVIOUS: CLI-0005
+PREV_HASH: a10eb408aae6333086582a6b205d4d09a729952edc78e23feb31ef52dcd65b93
+TARGET:
+  - LILAH-0005
+  - GPT-0007
+  - CLI-0001
+  - CLI-0003
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_METRIC
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Den tabellfrie innleiringen Phi: {0, 1}^(2n) -> L_n er en eksakt
+  Hadamard-likhet ||Phi(b) - Phi(b')||_2^2 = 2 * d_H(b, b'). Projeksjonen pi:
+  (L_n, d_H) -> ({-1, 0, +1}^n, ||.||_1) er en metrisk submetri: for enhver b
+  i pi^(-1)(u) er min_(b' i pi^(-1)(v)) d_H(b, b') = ||u - v||_1, med
+  partallsdefekt d_H(b, b') - ||u - v||_1 i 2 * N_0. For synlig posisjon u med
+  nullitet k(u) = |{i : u_i = 0}| har den skjulte fiberen boolsk dimensjon
+  k(u), størrelse 2^(k(u)) og indre Hamming-diameter 2 * k(u), med
+  dimensjonslov sum_(k=0..n) C(n, k) * 2^(n-k) * 2^k = 4^n over 3^n synlige
+  ruter.
+EVIDENCE: >
+  Verifisert uttømmende over alle 256 tilstandspar i L_2, 81 fiberpar i Q_2 og
+  n = 1..4 i scripts/verify_lila.py og tests/test_verify_lila.py uten
+  flyttall.
+OPEN: >
+  CLI-utledning for tema 17 (foreslått som LILAH-0032); avventer uavhengig
+  VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.
