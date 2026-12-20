@@ -2,18 +2,18 @@
   "schema": "LILA_MANIFEST_V1",
   "claim_boundary": "L1_ORIENTATION_AND_STRIP_VERIFICATION_ONLY",
   "physical_authority": "NONE",
-  "file_count": 28,
-  "tree_sha256": "ef73d926d58a38e5e39b0d6a3d7fdf956ac41b7c3dab9fd7c6701ae6e42da08e",
+  "file_count": 30,
+  "tree_sha256": "7c2dfd14634010f47c301f7939ed6c82e1e9c16abf484a5b0e65ec3501e123bb",
   "files": {
     ".gitignore": "a200d4c20568810b6c06d74ef0e63655f67612fd1837cf61cfbe39c04f33f82f",
-    "ATLAS.md": "73db7e106584d5ac21abaf63a3e74e8019599266f6821a80c0c5b933338b5f46",
+    "ATLAS.md": "a1629a5653e9ac211ff91f180bee80886ec3082fee89c3b3d8b6d8d41e08578c",
     "CLAIM_BOUNDARY.md": "f78fd644357d131bf32d6be40cb02533d116d0d8f094d74a86c8c334ee0bc156",
     "LICENSE": "98ce1c33f10fb51953caf6c97ba4b5106e3d1bbf46d2138c197c9768bd869b5b",
     "Makefile": "83c95705bf0336bac652cd7695722c025cafb0d8ba0a243fc2ed4c76be4ff044",
     "NOTICE": "cc5952fb126b8e37ed2be92aaeb85aaefc856ef41ad6f9623e8506730d7ad754",
     "OPEN.md": "307d53d382c0879ca8b0ac9a3c9b9aff7ed008032ad812fa36a3f3ab61987e0b",
     "README.md": "c4e8c8b8a406c17c111286a1b46191cd9ce9dae294d6f74ba1768fe4027c6a27",
-    "scripts/verify_lila.py": "ca28d4f88d70f2130b88183b67cae02f629a515e3df8c54b20877e7c2062587f",
+    "scripts/verify_lila.py": "01a5f8a472665868d6bbf61e7629d75a4e2f1b73b58e7435d8eca5c44304d83a",
     "strip/0001_LILAH-0001.yaml": "a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c",
     "strip/0002_LILAH-0002.yaml": "ee5f8014a462bed297c17e60a40c273d40ee76c6143abe6aef4ebe9228bfb536",
     "strip/0003_LILAH-0003.yaml": "2226ae8971608b1622ffe6aee813668c5a94e415e555913d71233152ea10a3d2",
@@ -32,6 +32,8 @@
     "strip/0016_CLI-0005.yaml": "a10eb408aae6333086582a6b205d4d09a729952edc78e23feb31ef52dcd65b93",
     "strip/0017_CLI-0006.yaml": "e780498e5d2fa3c3c399e56c12b8e730cc32abb93af8191cdc1b5835b00eaa52",
     "strip/0018_CLI-0007.yaml": "4ee65b747733a8007be6173d261b1bfc0715875951b3cb40d1337633498f1e9e",
-    "tests/test_verify_lila.py": "7944464d0a1b7c523bd5c7b545d057cf08cfab54104fe095ce0d127c09a8766b"
+    "strip/0019_GEMINI-0002.yaml": "43c91e60e2f54bc144cf31e4ec695ec87411c97bf65e986ca91675e2cf61288a",
+    "strip/0020_LILAH-0031.yaml": "0cf6c4e47b1724358aa0e06b294460b38fe12e1e01bfc4af6f3977cf2b44eaf1",
+    "tests/test_verify_lila.py": "3117a07ed8ec131a2ba889375c8053d85d942feff498bda112e4f48526c10b30"
   }
 }

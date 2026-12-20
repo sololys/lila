@@ -149,6 +149,55 @@ class TestCliffordTorusAndObservability(unittest.TestCase):
         self.assertEqual(size_one, 4)
         self.assertEqual(size_two, 12)
 
+    def test_centralizer_barrier_k4_vs_j2k4_coset(self) -> None:
+        l1_points = [vl.axis_bits_to_dz(b1, b0) for b1 in (0, 1) for b0 in (0, 1)]
+        for d, z in l1_points:
+            for op in vl.D4_K4_OPS:
+                gd, gz = vl.apply_d4_operator(op, d, z)
+                cd, cz = vl.apply_d4_operator("sigma_z", *vl.apply_d4_operator(op, d, -z))
+                self.assertEqual((cd, cz), (gd, gz))
+            for op in vl.D4_J2_COSET_OPS:
+                gd, gz = vl.apply_d4_operator(op, d, z)
+                cd, cz = vl.apply_d4_operator("sigma_z", *vl.apply_d4_operator(op, d, -z))
+                self.assertEqual((cd, cz), (-gd, -gz))
+                self.assertNotEqual((cd, cz), (gd, gz))
+
+        # Centralizer barrier: every G in K_4 preserves degeneracy.
+        for op in vl.D4_K4_OPS:
+            for d0, z0 in l1_points:
+                self.assertEqual(
+                    vl.intervened_visible_trace(d0, z0, 1, op),
+                    vl.intervened_visible_trace(d0, -z0, -1, op),
+                )
+
+        # Coset resolution: every G in J_2 * K_4 separates all 8 pairs.
+        for op in vl.D4_J2_COSET_OPS:
+            traces = {
+                vl.intervened_visible_trace(d0, z0, eps, op)
+                for d0, z0 in l1_points
+                for eps in (-1, 1)
+            }
+            self.assertEqual(len(traces), 8)
+
+        # Explicit check for G = J_2^(+1): 00 forward -> y_2 = -1, 11 backward -> y_2 = +1.
+        trace_00_pos = vl.intervened_visible_trace(0, -1, 1, "j2_pos")
+        trace_11_neg = vl.intervened_visible_trace(0, 1, -1, "j2_pos")
+        self.assertEqual(trace_00_pos[3], -1)
+        self.assertEqual(trace_11_neg[3], 1)
+
+        # Shared global clock cross-axis parity at null point (0, 0).
+        for eps in (-1, 1):
+            for pos in ("00:00", "11:11"):
+                dx, zx, dy, zy = vl.position_to_circle_coords(pos)
+                y1x = vl.visible_orbit_signed(dx, zx, eps, 2)[1]
+                y1y = vl.visible_orbit_signed(dy, zy, eps, 2)[1]
+                self.assertEqual(y1x * y1y, 1)
+            for pos in ("00:11", "11:00"):
+                dx, zx, dy, zy = vl.position_to_circle_coords(pos)
+                y1x = vl.visible_orbit_signed(dx, zx, eps, 2)[1]
+                y1y = vl.visible_orbit_signed(dy, zy, eps, 2)[1]
+                self.assertEqual(y1x * y1y, -1)
+
     def test_quotient_metric_submetry_and_dimension_law(self) -> None:
         states = vl.all_l2_states()
         coords_map = {s: vl.position_to_circle_coords(s) for s in states}

@@ -1,0 +1,29 @@
+CARD_ID: LILAH-0031
+EPOCH_SEQ: 20
+PREVIOUS: GEMINI-0002
+PREV_HASH: 43c91e60e2f54bc144cf31e4ec695ec87411c97bf65e986ca91675e2cf61288a
+TARGET:
+  - LILAH-0029
+  - CLI-0003
+  - CLI-0005
+  - GEMINI-0002
+ORIGIN: GPT
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_OBSERVABILITY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: VERIFIES
+CLAIM: >
+  Den manglende orienteringsbiten (identifiserbarhetssats): Under konstant
+  ukjent dreiefortegn eps i {-1, +1} er den 4-periodiske synlige tidsserien
+  (d, -eps * z, -d, eps * z) eksakt invariant under involusjonen (d, z, eps)
+  -> (d, -z, -eps). De 8 komplette tilstandene i L_1 x {-1, +1} gir nøyaktig 4
+  skjelnbare passive tidsserier og etterlater 1 bit ugjendrivelig tvetydighet
+  per uavhengig dreiefortegn; selv uendelig mange passive avlesninger kan ikke
+  erstatte denne manglende orienteringsbiten uten et kjent orientert inngrep
+  eller en kjent referansetilstand.
+EVIDENCE: >
+  Samstemt tre-flaters bevis (GPT, GEMINI og CLI) maskinsjekket uten flyttall
+  i tests/test_verify_lila.py over samtlige 8 par i L_1 x {-1, +1}.
+OPEN: NONE

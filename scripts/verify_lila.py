@@ -229,6 +229,46 @@ def visible_orbit_signed(d0: int, z0: int, eps: int, ticks: int) -> Tuple[int, .
     return tuple(out)
 
 
+D4_K4_OPS: Tuple[str, ...] = ("id", "sigma_z", "sigma_d", "neg_id")
+D4_J2_COSET_OPS: Tuple[str, ...] = ("j2_pos", "j2_neg", "j2_sigma_z", "j2_sigma_d")
+
+
+def apply_d4_operator(op_name: str, d: int, z: int) -> Tuple[int, int]:
+    """Apply one of the 8 dihedral operators of D_4 on L_1."""
+    if d * d + z * z != 1:
+        raise ValueError(f"Point ({d}, {z}) is not on L_1")
+    if op_name == "id":
+        return (d, z)
+    if op_name == "sigma_z":
+        return (d, -z)
+    if op_name == "sigma_d":
+        return (-d, z)
+    if op_name == "neg_id":
+        return (-d, -z)
+    if op_name == "j2_pos":
+        return (-z, d)
+    if op_name == "j2_neg":
+        return (z, -d)
+    if op_name == "j2_sigma_z":
+        return (z, d)
+    if op_name == "j2_sigma_d":
+        return (-z, -d)
+    raise ValueError(f"Unknown D_4 operator {op_name!r}")
+
+
+def intervened_visible_trace(
+    d0: int,
+    z0: int,
+    eps: int,
+    op_name: str,
+) -> Tuple[int, int, int, int]:
+    """Return (y_0, y_1, y_after_op, y_2) when known G in D_4 acts after tick 1."""
+    d1, z1 = j2_signed_step_dz(d0, z0, eps)
+    dg, zg = apply_d4_operator(op_name, d1, z1)
+    d2, _z2 = j2_signed_step_dz(dg, zg, eps)
+    return (d0, d1, dg, d2)
+
+
 def hamming_distance_pos(pos_a: str, pos_b: str) -> int:
     """Bit Hamming distance between two validated L_2 orientation words."""
     position_to_circle_coords(pos_a)

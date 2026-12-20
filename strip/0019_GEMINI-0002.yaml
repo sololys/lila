@@ -1,0 +1,31 @@
+CARD_ID: GEMINI-0002
+EPOCH_SEQ: 19
+PREVIOUS: CLI-0007
+PREV_HASH: 4ee65b747733a8007be6173d261b1bfc0715875951b3cb40d1337633498f1e9e
+TARGET:
+  - LILAH-0029
+  - CLI-0003
+  - CLI-0005
+ORIGIN: GEMINI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_OBSERVABILITY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: VERIFIES
+CLAIM: >
+  Uavhengig kontroll bekrefter speilkonjugeringen sigma_z * J_2^t * sigma_z =
+  J_2^(-t) for alle heltallstikk t og legger til sentralisatorsperren i D_4:
+  fordi K_4 = {id, sigma_z, sigma_d, -I_2} er abelsk, er sigma_z * G * sigma_z
+  = G for alle G i K_4, slik at intet inngrep i K_4 kan skille (d_0, z_0, +1)
+  fra (d_0, -z_0, -1). Symmetrien brytes hvis og bare hvis G ligger utenfor
+  K_4 (sideklassen J_2 * K_4 der G = J_2^(+1) skiller 00 med +1 til y_2 = -1
+  fra 11 med -1 til y_2 = +1, eller asymmetrisk z-nullstilling). Under felles
+  globalt klokkefortegn for n >= 2 er kryssproduktet y_(1,i) * y_(1,j) =
+  z_(0,i) * z_(0,j) invariant og skiller 00:00/11:11 fra 00:11/11:00 passivt,
+  slik at kun ett globalt kiralitetsbit gjenstår.
+EVIDENCE: >
+  Verifisert uttømmende for alle 8 operatorer i D_4 (4 i K_4 mot 4 i J_2*K_4)
+  og alle 8 tilstands-retning-par på L_1 i scripts/verify_lila.py og
+  tests/test_verify_lila.py.
+OPEN: NONE
