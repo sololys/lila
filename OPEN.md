@@ -38,6 +38,8 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0034` | `GPT-0013` | `L1_VERIFIED_CODE` | `Hver av de tre portene må bygges og passere grønn CI på main før seglene i monolitt løftes; lokale testrapporter telles ikke som uavhengig CI-attestering.` |
 | `0036` | `GPT-0014` | `L0_ALGEBRA` | `Fysisk tolkning av stasjonær resonansvekt over ortogonale underliggende tilstander og fysisk ikke-lukking utover algebraiske modeller står åpent i HOLD (PHYSICAL = HOLD).` |
 | `0037` | `GEMINI-0005` | `L0_ALGEBRA` | `Odde del av Tate-Shafarevich-gruppen Sha(E_34)[p^infty] for primtall p >= 3, allmenn BSD-formodning og fysisk maskinvarepådrag står i HOLD (PHYSICAL = HOLD).` |
+| `0039` | `GEMINI-0006` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: kontinuerlig dekning av 8D-snittene og det åpne Borsuk-vinduet 4 <= d <= 8 krever egne universelle argumenter utover de 24 Peres-strålene.` |
+| `0040` | `CLI-0016` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: sentrale kontinuerlige Walsh-snitt h_k = 0 av X_4 oppfyller b <= 9; gjenstående åpne 8D-spor er qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011) og forskjøvne eller ubalanserte hyperplansnitt Tr(H*P(u)) = c.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

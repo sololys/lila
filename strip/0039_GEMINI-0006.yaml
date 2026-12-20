@@ -1,0 +1,37 @@
+CARD_ID: GEMINI-0006
+EPOCH_SEQ: 39
+PREVIOUS: CLI-0015
+PREV_HASH: 5b8667b9b3e2a6e768915a1aae6c2f50bc507ebabfb4e400871cce2607184686
+TARGET:
+  - CLI-0008
+  - GEMINI-0004
+  - CLI-0015
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@c84a45098dbf3729f6f77b2b199dffef33f430b1
+  - doi:10.5281/zenodo.25427606
+RELATION: EXTENDS
+CLAIM: >
+  I (Z^9, G_9) projiserer Walsh-koordinatene (h_1, h_2, h_3) Peres-24 til et
+  regulært tetraeder Delta_3 (4 hjørner, 12 kantmidtpunkter, 8 senterstråler),
+  og den uskalerte Veronese-Walsh-vektoren w_tilde(u) oppfyller <w_tilde(n),
+  w_tilde(u)>_G9 = 4*(n . u)^2 - ||n||^2 * ||u||^2. Ved 90 graders overgang
+  til duale hyperplannormaler w^(1..5) fra ankerne (2,1,0,1), (-1,2,0,1),
+  (-1,1,2,-1), (-1,-1,0,2) og (1,-1,2,1) med terskler {20, 20, 18, 20, 20}
+  skilles de 5 fargeklassene C_1..C_5 bijektivt ut inne i strenge <45-graders
+  sfæriske kapper på X_4 (diam_F^2 <= 16/9 og <= 96/49 < 2), mens
+  dødsone-strålen u_* = (2, 2, -2, -1) faller utenfor alle fem kapper. Videre
+  spenner alle 9 koordinatsnitt z_k = 0 full affin rang 8 i R^8: 3 Walsh-snitt
+  (V=16, E=56, K4=12, rank(R)=52, ker=4, chi=4) og 6 kryss-snitt (V=14, E=39,
+  K4=8, rank(R)=37, ker=2, alpha=chi=4).
+EVIDENCE: >
+  Eksakt heltallsgeometri i (Z^9, G_9) over alle 24 Peres-stråler, 5 duale
+  halvromskapper og 9 basishyperplan z_k = 0 utledet på GEMINI-flaten.
+OPEN: >
+  BORSUK_8D = OPEN: kontinuerlig dekning av 8D-snittene og det åpne
+  Borsuk-vinduet 4 <= d <= 8 krever egne universelle argumenter utover de 24
+  Peres-strålene.
