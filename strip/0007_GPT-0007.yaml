@@ -1,0 +1,23 @@
+CARD_ID: GPT-0007
+EPOCH_SEQ: 7
+PREVIOUS: LILAH-0006
+PREV_HASH: 6a5ec1589a41cfc0e01a08244f644516f08b34e27ac2f284af0e5d7ab26d91b5
+TARGET:
+  - LILAH-0005
+ORIGIN: GPT
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_TOPOLOGY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: REFINES
+CLAIM: >
+  Med substitusjonen z_i = s_i - 1 omskrives s*(2 - s) = d^2 til den diskrete
+  enhetssirkelen d^2 + z^2 = 1. Over Z har denne ene ligningen eksakt 4
+  løsninger, slik at ekstraskranken d*(s - 1) = 0 er overflødig. For n akser
+  dannes produktrommet L_n med 4^n tilstander innebygd i Z^(2n).
+EVIDENCE: >
+  Over heltall med d^2 >= 0 og z^2 >= 0 tvinger d^2 + z^2 = 1 frem at ett
+  kvadrat er 1 og det andre er 0, som direkte medfører d*z = 0. For n = 1, 2,
+  3, 4, 9 gir dette 4, 16, 64, 256 og 262 144 gyldige tilstander.
+OPEN: NONE

@@ -1,0 +1,24 @@
+CARD_ID: LILAH-0029
+EPOCH_SEQ: 11
+PREVIOUS: CLI-0002
+PREV_HASH: 7bf650f29151ceb36fe295a71ee097cbdee74049d2119e05ad8cb392cfa6b4ef
+TARGET:
+  - GPT-0007
+  - CLI-0001
+ORIGIN: GPT
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_OBSERVABILITY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Ikke alle symmetrier i det komplette tilstandsrommet overlever projeksjonen
+  til det synlige rommet. Tilstandene 00 og 11 har begge d = 0, men etter
+  kvartrotasjon gjelder J(00) = 01 og J(11) = 10. Fiberspeilingen sigma_z(d,
+  z) = (d, -z) genererer G = (C_2)^n med kvotient L_n / G ~= {-1, 0, +1}^n
+  (3^n synlige posisjoner mot 4^n tilstander).
+EVIDENCE: >
+  Direkte beregning viser at J_2 ikke kan bestemmes fra d alene fordi skjult z
+  roteres ut i synlig posisjon ved neste steg.
+OPEN: NONE

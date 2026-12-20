@@ -1,0 +1,28 @@
+CARD_ID: CLI-0001
+EPOCH_SEQ: 8
+PREVIOUS: GPT-0007
+PREV_HASH: 70c71a5e5f0185e6a9d0033f4002927ba586baf56b630768b86d918fd19947b5
+TARGET:
+  - LILAH-0005
+  - LILAH-0006
+  - GPT-0007
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_TOPOLOGY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: VERIFIES
+CLAIM: >
+  For n = 2 skjærer produktkravet d_i^2 + z_i^2 = 1 ut den diskrete
+  Clifford-torusen L_2 med eksakt 16 av de 24 heltallspunktene på sfæren
+  sum(d_i^2 + z_i^2) = 2 i Z^4, og utelukker de 8 krysstalepunktene med
+  normfordeling (2, 0) eller (0, 2). Hver akse bærer dihedral D_4-symmetri der
+  kvartrotasjonen J_2(d, z) = (-z, d) oppfyller J_2^2 = -I_2. Med
+  referansekanter nyere til eldre står strimmelen i omvendt topologisk orden
+  og utelukker sykler ved velordning på N_0.
+EVIDENCE: >
+  Heltallssfæren u_1^2 + u_2^2 + u_3^2 + u_4^2 = 2 har C(4,2) * 2^2 = 24
+  løsninger, fordelt som 16 i (1,1) og 4 + 4 = 8 i (2,0) og (0,2). Ethvert
+  TARGET med EPOCH_SEQ(j) < k reduserer indeksen strengt langs hver kant.
+OPEN: NONE

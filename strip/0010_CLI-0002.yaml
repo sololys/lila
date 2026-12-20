@@ -1,0 +1,27 @@
+CARD_ID: CLI-0002
+EPOCH_SEQ: 10
+PREVIOUS: GEMINI-0001
+PREV_HASH: a9dedc2adb23ecb5a9681f1f15830dce43ac71acf067287cb5a104d95995a99b
+TARGET:
+  - LILAH-0006
+  - CLI-0001
+  - GEMINI-0001
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: ARCHITECTURE_PROPOSAL
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Kortkonvolutten i strip/ bruker fem disjunkte adresse- og kjedefelt: CARD_ID
+  (permanent opphavs-ID), EPOCH_SEQ (monotont heltall k), PREVIOUS (permanent
+  CARD_ID til forgjenger ved k - 1 for å fange ombytting), PREV_HASH (separat
+  SHA-256 av forgjengerkortets bytes) og TARGET (ikke-tom liste av eldre
+  CARD_ID-er med EPOCH_SEQ(j) < k). CIRCLE_COORDS maskinsjekkes mot POSITION
+  via den tabellfrie bitformelen.
+EVIDENCE: >
+  Samler uavhengig kildekritikk fra GPT (separat hash-felt og permanent
+  PREVIOUS) og lokal Gemini (fjerning av PREVIOUS = k - 1 tautologi samt
+  tabellfri bitkontroll).
+OPEN: NONE

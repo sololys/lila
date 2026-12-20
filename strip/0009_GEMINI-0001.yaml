@@ -1,0 +1,23 @@
+CARD_ID: GEMINI-0001
+EPOCH_SEQ: 9
+PREVIOUS: CLI-0001
+PREV_HASH: 6f9b370813c56c356e037191e3025c35f4d41661b2452c99918cae0e427a8318
+TARGET:
+  - CLI-0001
+ORIGIN: GEMINI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_TOPOLOGY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: VERIFIES
+CLAIM: >
+  Bitparet (b_1, b_0) i {0, 1}^2 kartlegges lineært og tabellfritt til
+  enhetssirkelen ved d = b_0 - b_1 og z = b_0 + b_1 - 1, med divisjonsfri
+  invers 2*b_0 = z + 1 + d og 2*b_1 = z + 1 - d. Kvartrotasjonen J_2 virker
+  som en tobits Johnson-teller (b_1, b_0) -> (b_0, 1 - b_1) med
+  Hamming-avstand 1 per steg.
+EVIDENCE: >
+  Verifisert eksakt på alle fire par: 00 -> (0, -1), 01 -> (+1, 0), 11 -> (0,
+  +1) og 10 -> (-1, 0), samt alle D_4-speilinger på bitnivå.
+OPEN: NONE

@@ -1,0 +1,25 @@
+CARD_ID: LILAH-0001
+EPOCH_SEQ: 1
+PREVIOUS: GENESIS
+PREV_HASH: GENESIS_0000000000000000000000000000000000000000000000000000000000000000
+TARGET: GENESIS
+ORIGIN: GPT_GEMINI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - doi:10.5281/zenodo.25421194
+RELATION: GENESIS
+CLAIM: >
+  Opprinnelig grunnlagsutkast for Operasjon LI-LAH: forener Ovalen med
+  firebits orienteringsord X:Y over to fireverdige akser der 11 betyr begge
+  retninger representert, Strimmelen med kjedede kort og bevart uenighet, og
+  Spor-roten under ikke-låne-regler ved 0,00 V. Bevares urørt som historisk
+  første kort slik at presiseringen av SCOPE i LILAH-0003 forblir synlig.
+EVIDENCE: >
+  Bind XX v1.5 med RM(1,3)-avstand d_H >= 4, 63:1 trekk-strimmel 2T = M0 + M1
+  og 14-bits heltallssluse. Merk: selve arkitekturforslaget ble siden skilt ut
+  fra L0_ALGEBRA i kort LILAH-0003.
+OPEN: >
+  Se LILAH-0003 for skille mellom algebra og arkitekturvalg.

@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""
+Unit & fault-injection tests for Lila orientation room and strip verifier.
+
+Pure Python 3.10+ stdlib, exact integer arithmetic (zero non-int AST nodes).
+"""
+
+from __future__ import annotations
+
+import hashlib
+from pathlib import Path
+import shutil
+import sys
+import tempfile
+import unittest
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS_DIR = REPO_ROOT / "scripts"
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+import verify_lila as vl  # noqa: E402
+
+
+class TestCliffordTorusAndObservability(unittest.TestCase):
+    def test_all_16_l2_states_round_trip(self) -> None:
+        states = vl.all_l2_states()
+        self.assertEqual(len(states), 16)
+        seen_coords = set()
+        for pos in states:
+            coords = vl.position_to_circle_coords(pos)
+            dx, zx, dy, zy = coords
+            self.assertEqual(dx * dx + zx * zx, 1)
+            self.assertEqual(dy * dy + zy * zy, 1)
+            self.assertEqual(vl.circle_coords_to_position(coords), pos)
+            seen_coords.add(coords)
+        self.assertEqual(len(seen_coords), 16)
+
+    def test_sphere_sum_2_partitions_into_16_legal_and_8_crosstalk(self) -> None:
+        rng = (-2, -1, 0, 1, 2)
+        legal = 0
+        rejected = 0
+        for dx in rng:
+            for zx in rng:
+                for dy in rng:
+                    for zy in rng:
+                        if dx * dx + zx * zx + dy * dy + zy * zy != 2:
+                            continue
+                        try:
+                            vl.circle_coords_to_position((dx, zx, dy, zy))
+                            legal += 1
+                        except ValueError:
+                            rejected += 1
+        self.assertEqual(legal, 16)
+        self.assertEqual(rejected, 8)
+
+    def test_quotient_16_to_9_fiber_multiplicities(self) -> None:
+        fibers: dict[tuple[int, int], list[str]] = {}
+        for pos in vl.all_l2_states():
+            dx, _zx, dy, _zy = vl.position_to_circle_coords(pos)
+            fibers.setdefault((dx, dy), []).append(pos)
+        self.assertEqual(len(fibers), 9)
+        sizes = sorted(len(v) for v in fibers.values())
+        self.assertEqual(sizes, [1, 1, 1, 1, 2, 2, 2, 2, 4])
+        self.assertEqual(
+            sorted(fibers[(0, 0)]),
+            ["00:00", "00:11", "11:00", "11:11"],
+        )
+
+    def test_johnson_step_matches_j2_and_k4_normalizer(self) -> None:
+        for b1 in (0, 1):
+            for b0 in (0, 1):
+                d, z = vl.axis_bits_to_dz(b1, b0)
+                nb1, nb0 = vl.j2_step_bits(b1, b0)
+                self.assertEqual(vl.axis_bits_to_dz(nb1, nb0), vl.j2_step_dz(d, z))
+                # J_2^2 = -I_2
+                b1_2, b0_2 = vl.j2_step_bits(nb1, nb0)
+                self.assertEqual(vl.axis_bits_to_dz(b1_2, b0_2), (-d, -z))
+                # J_2 * sigma_z * J_2^-1 == sigma_d
+                inv_d, inv_z = z, -d
+                conj_d, conj_z = vl.j2_step_dz(inv_d, -inv_z)
+                self.assertEqual((conj_d, conj_z), (-d, z))
+
+    def test_two_tick_observability_recovers_all_16_states(self) -> None:
+        for pos in vl.all_l2_states():
+            dx, zx, dy, zy = vl.position_to_circle_coords(pos)
+            ndx, _nzx = vl.j2_step_dz(dx, zx)
+            ndy, _nzy = vl.j2_step_dz(dy, zy)
+            recovered = vl.reconstruct_from_two_ticks((dx, dy), (ndx, ndy))
+            self.assertEqual(recovered, (dx, zx, dy, zy))
+            self.assertEqual(vl.circle_coords_to_position(recovered), pos)
+
+
+class TestLiveRepoAndFaultInjection(unittest.TestCase):
+    def _copy_repo(self, dst: Path) -> None:
+        for item in vl.iter_repo_files(REPO_ROOT):
+            rel = item.relative_to(REPO_ROOT)
+            target = dst / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(item, target)
+
+    def test_live_repository_passes_all_gates(self) -> None:
+        errors = vl.verify_repo(REPO_ROOT, check_manifest=True)
+        self.assertEqual(errors, [])
+
+    def test_tampered_prev_hash_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._copy_repo(root)
+            card2 = root / "strip" / "0002_LILAH-0002.yaml"
+            text = card2.read_text(encoding="utf-8")
+            parsed = vl.parse_card_yaml(text)
+            parsed["PREV_HASH"] = "f" * 64
+            card2.write_text(vl.format_card_yaml(parsed), encoding="utf-8")
+            errs = vl.verify_repo(root, check_manifest=False)
+            self.assertTrue(any(e.startswith("PREV_HASH:") for e in errs), errs)
+
+    def test_swapped_previous_card_id_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._copy_repo(root)
+            card3 = root / "strip" / "0003_LILAH-0003.yaml"
+            parsed = vl.parse_card_yaml(card3.read_text(encoding="utf-8"))
+            parsed["PREVIOUS"] = "LILAH-0001"
+            card3.write_text(vl.format_card_yaml(parsed), encoding="utf-8")
+            errs = vl.verify_repo(root, check_manifest=False)
+            self.assertTrue(any(e.startswith("PREVIOUS:") for e in errs), errs)
+
+    def test_forward_target_cycle_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._copy_repo(root)
+            card2 = root / "strip" / "0002_LILAH-0002.yaml"
+            parsed = vl.parse_card_yaml(card2.read_text(encoding="utf-8"))
+            parsed["TARGET"] = ["LILAH-0003"]
+            card2.write_text(vl.format_card_yaml(parsed), encoding="utf-8")
+            errs = vl.verify_repo(root, check_manifest=False)
+            self.assertTrue(any(e.startswith("TARGET_DAG:") for e in errs), errs)
+
+    def test_mutable_main_anchor_fails_closed(self) -> None:
+        errs = vl.validate_anchor("git:sololys/monolitt@main", "test_card.yaml")
+        self.assertTrue(any(e.startswith("ANCHOR_MUTABLE:") for e in errs), errs)
+
+    def test_private_path_leak_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._copy_repo(root)
+            bad = root / "OPEN.md"
+            leak_tok = "/" + "home/" + "sololyset/secret"
+            bad.write_text(bad.read_text(encoding="utf-8") + f"\n{leak_tok}\n", encoding="utf-8")
+            errs = vl.verify_repo(root, check_manifest=False)
+            self.assertTrue(any(e.startswith("LEAK:") for e in errs), errs)
+
+    def test_atlas_drift_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._copy_repo(root)
+            atlas = root / "ATLAS.md"
+            text = atlas.read_text(encoding="utf-8")
+            atlas.write_text(text.replace("LILAH-0001", "LILAH-9999", 1), encoding="utf-8")
+            errs = vl.verify_repo(root, check_manifest=False)
+            self.assertTrue(any(e.startswith("SYNC_DRIFT:ATLAS.md") for e in errs), errs)
+
+    def test_prev_hash_matches_raw_bytes(self) -> None:
+        c1_bytes = (REPO_ROOT / "strip" / "0001_LILAH-0001.yaml").read_bytes()
+        c2 = vl.parse_card_yaml(
+            (REPO_ROOT / "strip" / "0002_LILAH-0002.yaml").read_text(encoding="utf-8")
+        )
+        self.assertEqual(c2["PREV_HASH"], hashlib.sha256(c1_bytes).hexdigest())
+
+
+if __name__ == "__main__":
+    unittest.main()

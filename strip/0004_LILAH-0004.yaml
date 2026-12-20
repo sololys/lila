@@ -1,0 +1,29 @@
+CARD_ID: LILAH-0004
+EPOCH_SEQ: 4
+PREVIOUS: LILAH-0003
+PREV_HASH: 2226ae8971608b1622ffe6aee813668c5a94e415e555913d71233152ea10a3d2
+TARGET:
+  - LILAH-0002
+ORIGIN: CLI
+POSITION: "10:11"
+CIRCLE_COORDS: [ -1, 0, 0, 1 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_II_BRAHMAN1@6bcdfa4
+  - monolith:MONOLITH_III_KREATIVSYSTEMS1@b4e1903
+  - monolith:MONOLITH_VII_FASESPEIL@e0d0527
+RELATION: VERIFIES
+CLAIM: >
+  Uavhengig lokal kode- og testkjøring bekrefter divergensen i LILAH-0002 og
+  avdekker i tillegg to tekniske funn: eldre CVTK sjekker HOLD før KILL
+  (prioritetsinversjon), og selv herdede Fraction-omslag returnerer enkelte
+  felt som IEEE-754 flyttall i sluttordboken fremfor rene heltalls-millivolt.
+EVIDENCE: >
+  Testsuiten mot herdet CVTK under MONOLITH VII besto 11/11 tester på 0,001 s
+  inkludert NaN, negative verdier, grensebrudd, boolsk input til KILL og
+  selv-ekko i vitne til TRAP. Direkte lesing av eldre CAPA-B og CVTK under
+  MONOLITH II bekreftet isclose-metning og tidlig HOLD-gren.
+OPEN: >
+  Stramme returpakken i fremtidig kanonisk utgave til rene heltall før modulen
+  merkes AST-ren uten flyttall.

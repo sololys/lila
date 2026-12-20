@@ -1,0 +1,28 @@
+# Åpne spørsmål: `Confessio absentiae`
+
+Dette rommet bekjenner hva vi ikke vet, hva som ennå står i `HOLD` ved `0,00 V`, og hvor to kilder spriker.
+
+**En ærlig modell fyller aldri et tomt felt med en glatt gjetning.**
+
+## Faste fraværs-grenser i hele huset
+
+* **Ingen fysisk myndighet:** Ingen fil, port eller test i `lila` gir rett til å sende spenning ut i en spole, motor eller pasient-nær krets.
+* **Programvare mot lab:** Resultater fra `L1`-kode og `L1.5`-simulering erstatter aldri uavhengige `L2` eller `L3`-målinger i ekte benk og felt.
+* **Historisk `KORA`-referanse:** Eldre `TLA+`-referanse står registrert med `TLC_EXECUTION = NOT_RUN` og er ikke uavhengig modell-sjekket her.
+* **Åpen trådsamling:** Mellom-kort fra parallelle samtaler kan legges til bak tuppen av `strip/` når de er kontrollert, uten å skrive om eksisterende kort.
+* **Frigivelse fra eier:** Private benke-kandidater i lokal `HOLD` forblir helt usynlige her inntil Marius selv frigir dem gjennom `Zenodo` eller offentlig repo.
+
+## Åpne punkter hentet maskinelt fra `strip/`
+
+Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte for byte med `strip/`.
+
+<!-- `lila-auto-open-start` -->
+| `Takt` | `Kort` | `Nivå` | `Åpent punkt på strimmelen` |
+| :--- | :--- | :--- | :--- |
+| `0001` | `LILAH-0001` | `L0_ALGEBRA` | `Se LILAH-0003 for skille mellom algebra og arkitekturvalg.` |
+| `0002` | `LILAH-0002` | `L1_VERIFIED_CODE` | `Utpeke kanonisk Fraction- og heltallsvariant uten å overskrive historiske revisjonsspor.` |
+| `0004` | `LILAH-0004` | `L1_VERIFIED_CODE` | `Stramme returpakken i fremtidig kanonisk utgave til rene heltall før modulen merkes AST-ren uten flyttall.` |
+| `0013` | `L01-0001` | `ARCHITECTURE_PROPOSAL` | `Lese inn eventuelle mellomkort 0007 til 0026 fra den parallelle tråden som eget tillegg uten å overskrive eksisterende kjede.` |
+<!-- `lila-auto-open-end` -->
+
+Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

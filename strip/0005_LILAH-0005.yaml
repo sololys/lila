@@ -1,0 +1,24 @@
+CARD_ID: LILAH-0005
+EPOCH_SEQ: 5
+PREVIOUS: LILAH-0004
+PREV_HASH: 243be48e8631c9b2ca7f7d4b577d1b065545f942f4ba0b8a4c975eb2a674314d
+TARGET:
+  - LILAH-0001
+ORIGIN: GPT
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_TOPOLOGY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Ovalens 16 firebits tilstander b = (x_-, x_+, y_-, y_+) projiseres via pi(b)
+  = (x_+ - x_-, y_+ - y_-) ned til 9 geometriske posisjoner: 4 hjørner
+  (multiplisitet 1), 4 aksepunkter (multiplisitet 2) og 1 nullpunkt
+  (multiplisitet 4: 00:00, 00:11, 11:00 og 11:11). Ved å legge til summene s_x
+  = x_+ + x_- og s_y = y_+ + y_- blir (d_x, d_y, s_x, s_y) tapsfri.
+EVIDENCE: >
+  Direkte opptelling av alle 16 bitord over {-1, 0, +1}^2 gir 4*1 + 4*2 + 1*4
+  = 16. Tilstandene 00:00 og 11:11 har samme netto utslag (0,0), men ulike
+  epistemiske summer (0 mot 4).
+OPEN: NONE

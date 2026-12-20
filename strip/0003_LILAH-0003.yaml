@@ -1,0 +1,28 @@
+CARD_ID: LILAH-0003
+EPOCH_SEQ: 3
+PREVIOUS: LILAH-0002
+PREV_HASH: ee5f8014a462bed297c17e60a40c273d40ee76c6143abe6aef4ebe9228bfb536
+TARGET:
+  - LILAH-0001
+ORIGIN: GPT
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: ARCHITECTURE_PROPOSAL
+ANCHOR:
+  - doi:10.5281/zenodo.25421194
+  - git:sololys/monolitt@beaf85cb50b497acb2925519bea936793e32a4fa
+  - monolith:MONOLITH_XII_ROSETTA@c18e2d2
+  - monolith:MONOLITH_VIII_INFRANETT@9845e0f
+RELATION: REFINES
+CLAIM: >
+  Hovedkvarteret organiseres i fire flate rom (README.md, ATLAS.md, OPEN.md,
+  strip/) med skarp arbeidsdeling: Monolitt bevarer, Rosetta oversetter, Lila
+  orienterer, Infranett forbinder. Innfører tre presiseringer: algebra skilles
+  fra arkitekturforslag, ankere må være uforanderlige (ingen bevegelige
+  grennavn), kun uttrykkelig frigitt offentlig materiale får indekseres, og
+  korrespondansens lov lyder Ny erkjennelse != overskrevet historie.
+EVIDENCE: >
+  Kildekritisk revisjon av LILAH-0001 under PHYSICAL = HOLD. Alle private
+  stier og upubliserte interne hasher holdes utenfor den offentlige flaten.
+OPEN: NONE

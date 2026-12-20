@@ -1,0 +1,28 @@
+CARD_ID: LILAH-0002
+EPOCH_SEQ: 2
+PREVIOUS: LILAH-0001
+PREV_HASH: a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c
+TARGET:
+  - LILAH-0001
+ORIGIN: GPT
+POSITION: "10:11"
+CIRCLE_COORDS: [ -1, 0, 0, 1 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_II_BRAHMAN1@6bcdfa4
+  - monolith:MONOLITH_III_KREATIVSYSTEMS1@b4e1903
+  - monolith:MONOLITH_VII_FASESPEIL@e0d0527
+RELATION: DIVERGES
+CLAIM: >
+  CAPA-B og CVTK har to aktive Python-grener i konstellasjonen med ulikt
+  utfall på ugyldige flyttall og negative inndata. Eldre variant kan gi OPEN
+  ved NaN eller negativ verdi, mens herdet Fraction-variant gir KILL og HOLD
+  under metning.
+EVIDENCE: >
+  Reproduserte skilleprøver (2026-12-20) dokumenterte sprik mellom eldre
+  flyttallsvarianter under MONOLITH II og herdede Fraction-varianter under
+  MONOLITH III og MONOLITH VII.
+OPEN: >
+  Utpeke kanonisk Fraction- og heltallsvariant uten å overskrive historiske
+  revisjonsspor.

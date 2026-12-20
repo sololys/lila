@@ -1,0 +1,25 @@
+CARD_ID: CLI-0003
+EPOCH_SEQ: 12
+PREVIOUS: LILAH-0029
+PREV_HASH: bb635853f5bcbb974fbec1ae3703eb71f2927e5237766552c46eaaf60a117883
+TARGET:
+  - LILAH-0029
+  - GEMINI-0001
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_OBSERVABILITY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: VERIFIES
+CLAIM: >
+  Normalisatoren N_(D_4)(<sigma_z>) er eksakt Klein-firergruppen K_4 = {id,
+  sigma_z, sigma_d, -I_2}, fordi J_2 * sigma_z * J_2^(-1) = sigma_d !=
+  sigma_z. Kun (K_4)^n overlever statisk på {-1, 0, +1}^n. To påfølgende
+  avlesninger over J_2 per akse, (y_0, y_1) = (d_0, -z_0), har unimodulær
+  matrise med det(O) = (-1)^n over Z^(2n) og rekonstruerer alle 4^n tilstander
+  tapsfritt fra 3^n-kvotienten på eksakt 2 tikk.
+EVIDENCE: >
+  Inversen (d_0, z_0) = (y_0, -y_1) skiller 00 -> (0, +1) fra 11 -> (0, -1)
+  uten tap og uten flyttall, verifisert maskinelt i tests/test_verify_lila.py.
+OPEN: NONE

@@ -1,0 +1,32 @@
+CARD_ID: L01-0001
+EPOCH_SEQ: 13
+PREVIOUS: CLI-0003
+PREV_HASH: 88ba862684458a2a160328d499b7de247f7e73fbbb3ee220cd6939b5f0de0e13
+TARGET:
+  - LILAH-0003
+  - CLI-0002
+  - CLI-0003
+ORIGIN: L01
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ARCHITECTURE
+SCOPE: ARCHITECTURE_PROPOSAL
+ANCHOR:
+  - doi:10.5281/zenodo.25421194
+  - doi:10.5281/zenodo.25427606
+  - git:sololys/monolitt@beaf85cb50b497acb2925519bea936793e32a4fa
+RELATION: EXTENDS
+CLAIM: >
+  Marius (Level 01) låser navnet lila (leken som streng disiplin ved 0,00 V)
+  for det offentlige orienteringsrommet. Kvartetten lyder: Monolitt bevarer,
+  Rosetta oversetter, Lila orienterer, Infranett forbinder. De tre setningene
+  som styrer huset er Praesens non generatur, sed cognoscitur, Cogitor, ergo
+  sum og Confessio absentiae. Oppdatering skjer maskinelt via make seal i
+  enden av verifiserte økter.
+EVIDENCE: >
+  Første samlede forsegling under PHYSICAL = HOLD (0,00 V) med 13 kort og
+  automatisk kontroll av Oval, DAG, ankerintegritet, null flyttall og null
+  lekkasjer.
+OPEN: >
+  Lese inn eventuelle mellomkort 0007 til 0026 fra den parallelle tråden som
+  eget tillegg uten å overskrive eksisterende kjede.

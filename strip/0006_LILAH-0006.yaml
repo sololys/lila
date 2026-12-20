@@ -1,0 +1,22 @@
+CARD_ID: LILAH-0006
+EPOCH_SEQ: 6
+PREVIOUS: LILAH-0005
+PREV_HASH: 1fe208aa5f5c13052e30a4e6b67138e10ab6ca01e7e98cde9acef468ff5e10a1
+TARGET:
+  - LILAH-0003
+ORIGIN: GPT
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: ARCHITECTURE_PROPOSAL
+ANCHOR: NONE
+RELATION: REFINES
+CLAIM: >
+  Korrespondansens kronologi og dens faglige forgrening må skilles i to ulike
+  pekere: PREVIOUS bevarer den lineære rekkefølgen på strimmelen, mens TARGET
+  peker til hvilket eldre kort eller hvilke kort som bearbeides.
+EVIDENCE: >
+  I tidlige utkast pekte LILAH-0003 til LILAH-0001 mens LILAH-0004 pekte til
+  LILAH-0002. Atskillelsen mellom PREVIOUS og TARGET lar historien forbli
+  lineær selv når tankesporene forgrener seg.
+OPEN: NONE
