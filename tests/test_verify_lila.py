@@ -172,12 +172,14 @@ class TestLiveRepoAndFaultInjection(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             self._copy_repo(root)
-            prev_path = root / "strip" / "0014_L01-0002.yaml"
+            prev_path = vl._load_strip_files(root)[-1]
+            prev_card = vl.parse_card_yaml(prev_path.read_text(encoding="utf-8"))
+            next_seq = int(prev_card["EPOCH_SEQ"]) + 1
             prev_hash = hashlib.sha256(prev_path.read_bytes()).hexdigest()
             card = {
                 "CARD_ID": "CLI-0099",
-                "EPOCH_SEQ": 15,
-                "PREVIOUS": "L01-0002",
+                "EPOCH_SEQ": next_seq,
+                "PREVIOUS": str(prev_card["CARD_ID"]),
                 "PREV_HASH": prev_hash,
                 "TARGET": ["CLI-0002"],
                 "ORIGIN": "CLI",
@@ -191,7 +193,7 @@ class TestLiveRepoAndFaultInjection(unittest.TestCase):
                 "EVIDENCE": "Syntetisk feiltest.",
                 "OPEN": "NONE",
             }
-            (root / "strip" / "0015_CLI-0099.yaml").write_text(
+            (root / "strip" / f"{next_seq:04d}_CLI-0099.yaml").write_text(
                 vl.format_card_yaml(card), encoding="utf-8"
             )
             errs = vl.verify_repo(root, check_manifest=False)
@@ -201,14 +203,17 @@ class TestLiveRepoAndFaultInjection(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             self._copy_repo(root)
-            prev_path = root / "strip" / "0014_L01-0002.yaml"
+            prev_path = vl._load_strip_files(root)[-1]
+            prev_card = vl.parse_card_yaml(prev_path.read_text(encoding="utf-8"))
+            seq_a = int(prev_card["EPOCH_SEQ"]) + 1
+            seq_b = seq_a + 1
             prev_hash = hashlib.sha256(prev_path.read_bytes()).hexdigest()
             proposal = {
                 "CARD_ID": "GPT-0098",
-                "EPOCH_SEQ": 15,
-                "PREVIOUS": "L01-0002",
+                "EPOCH_SEQ": seq_a,
+                "PREVIOUS": str(prev_card["CARD_ID"]),
                 "PREV_HASH": prev_hash,
-                "TARGET": ["L01-0002"],
+                "TARGET": [str(prev_card["CARD_ID"])],
                 "ORIGIN": "GPT",
                 "POSITION": "01:10",
                 "CIRCLE_COORDS": [1, 0, -1, 0],
@@ -220,7 +225,7 @@ class TestLiveRepoAndFaultInjection(unittest.TestCase):
                 "EVIDENCE": "Ingen kryssprove enda.",
                 "OPEN": "Venter paa uavhengig prove.",
             }
-            p_path = root / "strip" / "0015_GPT-0098.yaml"
+            p_path = root / "strip" / f"{seq_a:04d}_GPT-0098.yaml"
             p_path.write_text(vl.format_card_yaml(proposal), encoding="utf-8")
             parsed, errs = vl._verify_strip(root)
             self.assertEqual(errs, [])
@@ -229,7 +234,7 @@ class TestLiveRepoAndFaultInjection(unittest.TestCase):
 
             verifier = {
                 "CARD_ID": "CLI-0099",
-                "EPOCH_SEQ": 16,
+                "EPOCH_SEQ": seq_b,
                 "PREVIOUS": "GPT-0098",
                 "PREV_HASH": hashlib.sha256(p_path.read_bytes()).hexdigest(),
                 "TARGET": ["GPT-0098"],
@@ -244,7 +249,7 @@ class TestLiveRepoAndFaultInjection(unittest.TestCase):
                 "EVIDENCE": "Syntetisk kryssprove OK.",
                 "OPEN": "NONE",
             }
-            (root / "strip" / "0016_CLI-0099.yaml").write_text(
+            (root / "strip" / f"{seq_b:04d}_CLI-0099.yaml").write_text(
                 vl.format_card_yaml(verifier), encoding="utf-8"
             )
             parsed2, errs2 = vl._verify_strip(root)

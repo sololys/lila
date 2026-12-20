@@ -2,16 +2,16 @@
   "schema": "LILA_MANIFEST_V1",
   "claim_boundary": "L1_ORIENTATION_AND_STRIP_VERIFICATION_ONLY",
   "physical_authority": "NONE",
-  "file_count": 24,
-  "tree_sha256": "b1772c9cc92a26c77e8be5dcdeca1e4ae2e3cbc88c7cf81bd8d4fe87fe3dd65e",
+  "file_count": 25,
+  "tree_sha256": "f69ff8c1476323025bc8c990962c7a01207586291052864a355b54ce431c2523",
   "files": {
     ".gitignore": "a200d4c20568810b6c06d74ef0e63655f67612fd1837cf61cfbe39c04f33f82f",
-    "ATLAS.md": "ea69a09889c4cb23b3c0aecea1b963df516e8ba806a6b8e9e3f5b4c855806b39",
+    "ATLAS.md": "f9ab48a06b36bc8f3c3718f57d3fcb63ad19f24f4239e33c3d2bd756dc8b3ea2",
     "CLAIM_BOUNDARY.md": "f78fd644357d131bf32d6be40cb02533d116d0d8f094d74a86c8c334ee0bc156",
     "LICENSE": "98ce1c33f10fb51953caf6c97ba4b5106e3d1bbf46d2138c197c9768bd869b5b",
     "Makefile": "83c95705bf0336bac652cd7695722c025cafb0d8ba0a243fc2ed4c76be4ff044",
     "NOTICE": "cc5952fb126b8e37ed2be92aaeb85aaefc856ef41ad6f9623e8506730d7ad754",
-    "OPEN.md": "3f08e572928bf1b940f52c7577415ebae6ed7e3a120d207191eec3c00f65d37f",
+    "OPEN.md": "80581a9a4ad53ce804c95047426b5f18f0ab1d410e2d88b7794980ff7ce72424",
     "README.md": "c4e8c8b8a406c17c111286a1b46191cd9ce9dae294d6f74ba1768fe4027c6a27",
     "scripts/verify_lila.py": "6eb6b6f43d95460168f44df55efbc4822325b179737a4d55e6e0135c03ee13f8",
     "strip/0001_LILAH-0001.yaml": "a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c",
@@ -28,6 +28,7 @@
     "strip/0012_CLI-0003.yaml": "88ba862684458a2a160328d499b7de247f7e73fbbb3ee220cd6939b5f0de0e13",
     "strip/0013_L01-0001.yaml": "af0227ca9edea20b42b10735660b1093d05ba3fa00fe066dd65e5920f736f1b1",
     "strip/0014_L01-0002.yaml": "3de17577760d9f4eae0c27c576c09908c09582484ced05689a7b3cca5a7d781b",
-    "tests/test_verify_lila.py": "2d9b77f2b7519a7d539b190a0f74818a34557a1f27ea696bfa6fba9ea6cec08b"
+    "strip/0015_CLI-0004.yaml": "e5ed0b79e364f822fe608a65eaac5d5156d2078d6cbe0082ae66559db90bc883",
+    "tests/test_verify_lila.py": "0529532c40828ff6e974ff482d8665e24686f5bcd8d65ae0c18a8690f82f339e"
   }
 }

@@ -23,6 +23,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0002` | `LILAH-0002` | `L1_VERIFIED_CODE` | `Utpeke kanonisk Fraction- og heltallsvariant uten å overskrive historiske revisjonsspor.` |
 | `0004` | `LILAH-0004` | `L1_VERIFIED_CODE` | `Stramme returpakken i fremtidig kanonisk utgave til rene heltall før modulen merkes AST-ren uten flyttall.` |
 | `0013` | `L01-0001` | `ARCHITECTURE_PROPOSAL` | `Lese inn eventuelle mellomkort 0007 til 0026 fra den parallelle tråden som eget tillegg uten å overskrive eksisterende kjede.` |
+| `0015` | `CLI-0004` | `L1_VERIFIED_CODE` | `Innflette resterende eksterne matematikkort fra parallelltråden (inkludert 0031 til 0033 samt eventuelle uinnflettede mellomkort 0007 til 0026) fra EPOCH_SEQ 16 med PREVIOUS satt til CLI-0004 når korttekstene legges frem på Level 01.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

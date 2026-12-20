@@ -1,0 +1,33 @@
+CARD_ID: CLI-0004
+EPOCH_SEQ: 15
+PREVIOUS: L01-0002
+PREV_HASH: 3de17577760d9f4eae0c27c576c09908c09582484ced05689a7b3cca5a7d781b
+TARGET:
+  - L01-0001
+  - L01-0002
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/lila@5a61962888502eb5bc6126ad96e45068cc1c6a50
+  - git:sololys/sololys@d48c9b7dceb63bd98f704ac8a5a298a962d4360d
+  - git:sololys/monolitt@ede61163b8646c61a718e9b77c5e61de93925808
+RELATION: VERIFIES
+CLAIM: >
+  Offentlige krysslenker til sololys/lila (med 14-korts grunnanker 5a61962 ved
+  0,00 V) er lagt inn i profilportalen sololys/sololys (0 · Orientation ved
+  (0,0)) og side-om-side i sololys/monolitt uten overføring av Ring II
+  forseglingsmyndighet (17/17 segl og Merkle-rot 98bfc5840724fb9f uendret).
+  Grunnstrimmelen 0001 til 0014 står urørt (inkludert CLI-0001 ved 0008,
+  GEMINI-0001 ved 0009, CLI-0002 ved 0010, LILAH-0029 ved 0011 og CLI-0003 ved
+  0012).
+EVIDENCE: >
+  Verifisert via make -C monolitt verify (17/17 PASS), suverenitetsrevisjon (0
+  lekkasjer) og uforanderlige offentlige git-ankere i ANCHOR.
+OPEN: >
+  Innflette resterende eksterne matematikkort fra parallelltråden (inkludert
+  0031 til 0033 samt eventuelle uinnflettede mellomkort 0007 til 0026) fra
+  EPOCH_SEQ 16 med PREVIOUS satt til CLI-0004 når korttekstene legges frem på
+  Level 01.
