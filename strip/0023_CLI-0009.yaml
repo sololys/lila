@@ -1,0 +1,31 @@
+CARD_ID: CLI-0009
+EPOCH_SEQ: 23
+PREVIOUS: GPT-0008
+PREV_HASH: 18f2c07a510b6a2bdcc32180789aa81e15cb51139781dfbb4f081ceeefd2c1d2
+TARGET:
+  - CLI-0008
+  - GPT-0008
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@736b407b62175bd53e463ca5441652c198833653
+  - git:sololys/ky-rox-public-demonstrators@eb9ae1f4d96e7a377f7b38c92cc15de632feccb7
+RELATION: VERIFIES
+CLAIM: >
+  Uavhengig flyttallsfri kontroll i verify_8d_projection_level_sets.py (0
+  float, 0 /) bekrefter alle 276 Peres-parene med eksakt histogram {16:72,
+  24:96, 32:108} (4-farging avvist, chi = 5) og nivåmengde-loven over tre
+  sporløse symmetriske matriser B (diag(1,1,-1,-1): 3 nivåer, 60 kanter, chi =
+  4; diag(3,-1,-1,-1): 4 nivåer, 27 kanter, chi = 4; offdiag e12-e34: 3
+  nivåer, 60 kanter, chi = 4). I tillegg er offline lakefile.lean og
+  lean-toolchain (v4.37.1) lagt til i borsuk-projector-separation, og
+  ky-rox-public-demonstrators har nå Bind XX i public-paths.txt (166 filer
+  PASS) samt åpen navnebro uten å røre C11-filene fra 5805b43.
+EVIDENCE: >
+  make verify og lake build besto grønt i borsuk-projector-separation (0
+  sorryAx, 0 ofReduceBool), og verify_public_surface.py samt make sim_bind_xx
+  (15/15) besto grønt i ky-rox-public-demonstrators.
+OPEN: NONE

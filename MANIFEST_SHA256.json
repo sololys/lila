@@ -2,16 +2,16 @@
   "schema": "LILA_MANIFEST_V1",
   "claim_boundary": "L1_ORIENTATION_AND_STRIP_VERIFICATION_ONLY",
   "physical_authority": "NONE",
-  "file_count": 31,
-  "tree_sha256": "48095ad8de25d84d1a874c28af92b6fe3b52751ecee4a86a49ff965fd989b23e",
+  "file_count": 33,
+  "tree_sha256": "5d29a7dd99c210fb934faa0acc3f71368b611d68ae236fccfa176d37e940da77",
   "files": {
     ".gitignore": "a200d4c20568810b6c06d74ef0e63655f67612fd1837cf61cfbe39c04f33f82f",
-    "ATLAS.md": "f6e34094ae6f1883966b322208bc38ea320a5074896a31b0852925267d26ae88",
+    "ATLAS.md": "22030d754b8571b41435a7607dfac0249194db85ce56dc21c27eade116e8c12a",
     "CLAIM_BOUNDARY.md": "f78fd644357d131bf32d6be40cb02533d116d0d8f094d74a86c8c334ee0bc156",
     "LICENSE": "98ce1c33f10fb51953caf6c97ba4b5106e3d1bbf46d2138c197c9768bd869b5b",
     "Makefile": "83c95705bf0336bac652cd7695722c025cafb0d8ba0a243fc2ed4c76be4ff044",
     "NOTICE": "cc5952fb126b8e37ed2be92aaeb85aaefc856ef41ad6f9623e8506730d7ad754",
-    "OPEN.md": "307d53d382c0879ca8b0ac9a3c9b9aff7ed008032ad812fa36a3f3ab61987e0b",
+    "OPEN.md": "cccdbf7d034d9f14745de1f6b22cbe894021bf131411eb45a7acba3056a1b47b",
     "README.md": "c4e8c8b8a406c17c111286a1b46191cd9ce9dae294d6f74ba1768fe4027c6a27",
     "scripts/verify_lila.py": "8485837e4e09e6d21e686407f18cba96f8a6c29ae1cc0bb6712251127a63c847",
     "strip/0001_LILAH-0001.yaml": "a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c",
@@ -35,6 +35,8 @@
     "strip/0019_GEMINI-0002.yaml": "43c91e60e2f54bc144cf31e4ec695ec87411c97bf65e986ca91675e2cf61288a",
     "strip/0020_LILAH-0031.yaml": "0cf6c4e47b1724358aa0e06b294460b38fe12e1e01bfc4af6f3977cf2b44eaf1",
     "strip/0021_CLI-0008.yaml": "52b1360b80dc0d39f6879f88378466c9d36b9ac364a0ed2bbd3000e4343254b2",
+    "strip/0022_GPT-0008.yaml": "18f2c07a510b6a2bdcc32180789aa81e15cb51139781dfbb4f081ceeefd2c1d2",
+    "strip/0023_CLI-0009.yaml": "910df2dfe07e1aaf1b23af3e97a127d9f4d8378f5d5a7e4126dbf2829e5d8b83",
     "tests/test_verify_lila.py": "3117a07ed8ec131a2ba889375c8053d85d942feff498bda112e4f48526c10b30"
   }
 }

@@ -27,6 +27,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0016` | `CLI-0005` | `L0_ALGEBRA` | `CLI-utledning for tema 16 (foreslått som LILAH-0031); avventer uavhengig VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.` |
 | `0017` | `CLI-0006` | `L0_ALGEBRA` | `CLI-utledning for tema 17 (foreslått som LILAH-0032); avventer uavhengig VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.` |
 | `0018` | `CLI-0007` | `L0_ALGEBRA` | `CLI-utledning for tema 18 (foreslått som LILAH-0033); avventer uavhengig VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.` |
+| `0022` | `GPT-0008` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: for kontinuerlige mengder gjenstår spørsmålet om en uniform, streng diametergrense på tvers av nærliggende nivåmengder.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
