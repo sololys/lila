@@ -1,0 +1,41 @@
+CARD_ID: GPT-0014
+EPOCH_SEQ: 36
+PREVIOUS: CLI-0014
+PREV_HASH: 155554ebc6794d63f4c7de77b92819ab5c469d060e1910c38cf5452f446eea98
+TARGET:
+  - CLI-0009
+  - CLI-0010
+  - CLI-0012
+ORIGIN: GPT
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@c84a45098dbf3729f6f77b2b199dffef33f430b1
+  - doi:10.5281/zenodo.25427606
+  - doi:10.5281/zenodo.25421194
+RELATION: EXTENDS
+CLAIM: >
+  (a) For u = (v_0, Delta Phi, 0, 0), P = u*u^T / (u^T*u) og Q = 4*P - I_4
+  gjelder den algebraiske identiteten w = 2*|P_12| = |Q_12|/2; de ortogonale
+  Peres-strålene d_1 = (1, 1, 0, 0) (Q_12 = +2, farge 1) og d_2 = (1, -1, 0,
+  0) (Q_12 = -2, farge 2) har maksimal geometrisk avstand men gir identisk
+  stasjonær resonansvekt w = 1. Fjernes fortegnene på de 6 koordinatene
+  utenfor diagonalen i Z^9 mens Walsh-koordinatene (h_1, h_2, h_3) beholdes,
+  krymper de 24 Peres-strålene fra 24 til 11 registreringer og 18 av 108
+  diameterkanter kollapser (Samme avtrykk != samme tilstand). (b) I ROX-90
+  omskrives banen fra (1/2, 1/2) under (Delta x, Delta y) = (2*delta, delta)
+  mod 1 til u = y og r = (2*y - x) mod 1 = 1/2 der r står eksakt stille;
+  dreies koordinatene 90 grader med klokka står banen loddrett mot en fast
+  normalvegg, mens en lukket periode-500-bane der steg 501 gjentar steg 1
+  passerer en ren 500-stegs forstavelsestest og viser at endelig forstavelse
+  ikke beviser uendelig bevegelse (PHYSICAL = HOLD).
+EVIDENCE: >
+  Eksakt heltallskontroll over alle 24 Peres-stråler og 108 diameterkanter
+  samt 501-punkts koordinattransformasjon (u, r) og lukket
+  periode-500-motprøve fra GPT-flaten.
+OPEN: >
+  Fysisk tolkning av stasjonær resonansvekt over ortogonale underliggende
+  tilstander og fysisk ikke-lukking utover algebraiske modeller står åpent i
+  HOLD (PHYSICAL = HOLD).

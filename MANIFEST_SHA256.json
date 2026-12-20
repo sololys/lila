@@ -2,16 +2,16 @@
   "schema": "LILA_MANIFEST_V1",
   "claim_boundary": "L1_ORIENTATION_AND_STRIP_VERIFICATION_ONLY",
   "physical_authority": "NONE",
-  "file_count": 45,
-  "tree_sha256": "240431bd89db2214e2fbe348cee579c9c4e352139c4536b65938bbf348a1ea96",
+  "file_count": 48,
+  "tree_sha256": "5c132035203e4231436163cd2485fb7f5407472eaf517cdafee5fd487e20196f",
   "files": {
     ".gitignore": "a200d4c20568810b6c06d74ef0e63655f67612fd1837cf61cfbe39c04f33f82f",
-    "ATLAS.md": "23657944211fa19e6c7eedf3bb78ad4619e772d13280206266dca1661aed3a80",
+    "ATLAS.md": "e19781938c1556b5b863f99d87babd5d5c9cfef02183e5704e71161455d20b67",
     "CLAIM_BOUNDARY.md": "f78fd644357d131bf32d6be40cb02533d116d0d8f094d74a86c8c334ee0bc156",
     "LICENSE": "98ce1c33f10fb51953caf6c97ba4b5106e3d1bbf46d2138c197c9768bd869b5b",
     "Makefile": "83c95705bf0336bac652cd7695722c025cafb0d8ba0a243fc2ed4c76be4ff044",
     "NOTICE": "cc5952fb126b8e37ed2be92aaeb85aaefc856ef41ad6f9623e8506730d7ad754",
-    "OPEN.md": "2bf3e602afe78ab75f8a8faca7f4e5368f562ec8eb5c4369465d4f9d3368da41",
+    "OPEN.md": "8acdb4426f15d24a5fb9f83934f353b9b3c4631393c6abb2098b732ca47ff62f",
     "README.md": "c4e8c8b8a406c17c111286a1b46191cd9ce9dae294d6f74ba1768fe4027c6a27",
     "scripts/verify_lila.py": "8485837e4e09e6d21e686407f18cba96f8a6c29ae1cc0bb6712251127a63c847",
     "strip/0001_LILAH-0001.yaml": "a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c",
@@ -49,6 +49,9 @@
     "strip/0033_CLI-0013.yaml": "fec7936f13428d83826f31dba235b077c4e912765a4321aaa51e5eab621d9ad7",
     "strip/0034_GPT-0013.yaml": "9176e5e6bcba532c32d2ceabade882659f768352f1678863e6819c42a68f6bc4",
     "strip/0035_CLI-0014.yaml": "155554ebc6794d63f4c7de77b92819ab5c469d060e1910c38cf5452f446eea98",
+    "strip/0036_GPT-0014.yaml": "34a468cb236741e5d3b5adeec1ded6b6553982d95a28da355f2c9ffef45a946b",
+    "strip/0037_GEMINI-0005.yaml": "e26c2b3c215e4564201017a1dad812493d7b401b6ee5252ad024bf93bd42811f",
+    "strip/0038_CLI-0015.yaml": "5b8667b9b3e2a6e768915a1aae6c2f50bc507ebabfb4e400871cce2607184686",
     "tests/test_verify_lila.py": "b2c3c8ac0d317b9b6d7f6fb7bfd3ba0e8638bc4faef37a690f35d054521af014"
   }
 }

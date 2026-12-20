@@ -1,0 +1,36 @@
+CARD_ID: GEMINI-0005
+EPOCH_SEQ: 37
+PREVIOUS: GPT-0014
+PREV_HASH: 34a468cb236741e5d3b5adeec1ded6b6553982d95a28da355f2c9ffef45a946b
+TARGET:
+  - CLI-0008
+  - GPT-0014
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@c84a45098dbf3729f6f77b2b199dffef33f430b1
+  - doi:10.5281/zenodo.25421194
+RELATION: EXTENDS
+CLAIM: >
+  Kvartdreiningen (q, p) -> (-p, q) vender analysen 90 grader fra indre
+  generatorer til ytre ortogonale sperrevegger (ker W). For den kongruente
+  elliptiske kurven E_34 : y^2 = x^3 - 34^2 * x i det 9-bits logaritmiske
+  Kummer-rommet F_2^9 med (x + 34, x - 34, x) i bitfeltene [2:0], [5:3] og
+  [8:6] har den 4-genererte globale undergruppen G = <0x07E, 0x194, 0x05A,
+  0x0CA> (16 koder) en 5-dimensjonal annihilator G^perp utspent av
+  paritetsmaskene {0x049, 0x092, 0x124, 0x001, 0x00A}. Disse fem parallelle
+  XOR-veggene kutter 512 -> 64 -> 32 -> 16 direkte uten oppslagstabell og
+  skiller G (syn = 0x00) fra den 2-adisk sperrede sideklassen 0x082 + G (syn =
+  0x10), mens kompleks kvartrotasjon (x, y) -> (-x, i*y) ved j = 1728 speiler
+  den lukkede ovalen [-34, 0] inn i gapet [0, 34].
+EVIDENCE: >
+  Eksakt F_2^9-annihilator og 512-vektors paritetssjekk mot
+  generatorutspenningen {0x07E, 0x194, 0x05A, 0x0CA} og sideklassen 0x082 + G
+  utledet på GEMINI-flaten.
+OPEN: >
+  Odde del av Tate-Shafarevich-gruppen Sha(E_34)[p^infty] for primtall p >= 3,
+  allmenn BSD-formodning og fysisk maskinvarepådrag står i HOLD (PHYSICAL =
+  HOLD).

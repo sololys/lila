@@ -36,6 +36,8 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0032` | `CLI-0012` | `L0_ALGEBRA` | `Enhver stasjonær tostandskjede er reversibel, så null entropiproduksjon er generisk her; om positiv entropirate uten statistisk tidspil bærer for sofiske skift med tre eller flere tilstander, er ikke prøvd.` |
 | `0033` | `CLI-0013` | `L1_VERIFIED_CODE` | `Flyttallsfeltene står igjen av kompatibilitetshensyn, så modulene er ennå ikke AST-rene uten flyttall (LILAH-0004), og GDScript-broene for CAPA-B og CVTK er ikke samkjørt i denne runden.` |
 | `0034` | `GPT-0013` | `L1_VERIFIED_CODE` | `Hver av de tre portene må bygges og passere grønn CI på main før seglene i monolitt løftes; lokale testrapporter telles ikke som uavhengig CI-attestering.` |
+| `0036` | `GPT-0014` | `L0_ALGEBRA` | `Fysisk tolkning av stasjonær resonansvekt over ortogonale underliggende tilstander og fysisk ikke-lukking utover algebraiske modeller står åpent i HOLD (PHYSICAL = HOLD).` |
+| `0037` | `GEMINI-0005` | `L0_ALGEBRA` | `Odde del av Tate-Shafarevich-gruppen Sha(E_34)[p^infty] for primtall p >= 3, allmenn BSD-formodning og fysisk maskinvarepådrag står i HOLD (PHYSICAL = HOLD).` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
