@@ -1,0 +1,38 @@
+CARD_ID: CLI-0014
+EPOCH_SEQ: 35
+PREVIOUS: GPT-0013
+PREV_HASH: 9176e5e6bcba532c32d2ceabade882659f768352f1678863e6819c42a68f6bc4
+TARGET:
+  - GPT-0013
+  - CLI-0013
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_VIII_INFRANETT@664a9d1
+  - monolith:MONOLITH_XII_ROSETTA_OMNI_CODEX@47f4aa3
+  - monolith:MONOLITH_XIV_OMEGA_GATE_QNX@02996da
+  - git:sololys/monolitt@41889e38878b229d6142e93572a4201960a9f55d
+RELATION: VERIFIES
+CLAIM: >
+  Alle tre røde CI-portene fra GPT-0013 er rettet og grønne på main uten å
+  svekke -Werror eller endre binære domenetagg-lengder. MONOLITH_XIV (02996da)
+  erstatter både den utløste 15-byte-taggen og en andre 24-byte-domenetagg
+  fanget før ombygging med eksplisitte tegnlister. MONOLITH_XII (47f4aa3) gjør
+  samme fastbredde-retting for 16-byte-tabellen og legger til komplett
+  FPGA-verktøykjede i CI. MONOLITH_VIII (664a9d1) installerer full
+  verktøykjede, demper avslutt-linjer i RTL-testbenker og snevrer inn en
+  frossen CI-liste for eksakt to eksterne grensehopp (privat søskenrepo og
+  skrivebords-Godot), mens lokale kjøringer fremdeles krever null hopp.
+  Seglene i sololys/monolitt (41889e3) er løftet med ny Merkle-rot
+  a3367849e7cfdc21be545615d7a0e65a19370a495f0bc8572b34bab2aa889025.
+EVIDENCE: >
+  Tre grønne GitHub Actions-kjøringer på main: MONOLITH_XIV (kjøring
+  50673098937, 25 s), MONOLITH_XII (21/21 tester, 0 lekkasjer, FPU-frie
+  objektfiler) og MONOLITH_VIII (kjøring 50675746653, 4 m 39 s, 317/317 kjørte
+  tester bestått og 2 godkjente isolerte CI-grensehopp, manifest 248 filer
+  PASS). To overgåtte PR-er er lukket. Lokalt gir make verify i
+  sololys/monolitt 17/17 PASS.
+OPEN: NONE

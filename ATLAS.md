@@ -31,6 +31,7 @@ Bare vedtak fra `L01` og kryss-prøvde `VERIFIES`-kort slipper inn her, mens lø
 | `16` | `CLI-0010` | `GPT+GEMINI+CLI` | `L1_VERIFIED_CODE` | `Universell 8D skråprojeksjonssperre formalisert og verifisert i frittstående Lean 4.37.1 uten Mathlib i BorsukObliqueProjectionBarrier.lean (peres_8d_universal_oblique_projection_barrier): for enhver m i Z^9 med dotG9 m m > 0 leverer koordinat-tetraden (0, 1, 2, 3) en ortogonal kant med 5 * projNumG9 >= 144 * norm > 120 * norm og 9 * projNumG9 >= 256 * norm > 216 * norm, slik at ingen ikke-ortogonale Peres-par (<= 24) kan tre inn i 8D-diametergrafen og den faste femfargingen holder universelt (chi <= 5). Den frosne filen BorsukProjectorSeparation.lean står helt urørt på SHA-256 3b1b1d94829b99dd0b1a75a9e799b2b2f79d03b080378b1dd52c1bb1f8af10ee.` |
 | `17` | `CLI-0011` | `GPT+GEMINI+CLI` | `L0_ALGEBRA` | `Flyttallsfri verifikasjon i Z[omega] (TestHesseQutrit8D) og analytisk skjerping fra b(X) <= 11 til b(X) <= 10 på qutrit-rommet X i R^8. Rent reelle Z^3-stråler har rang 5 i H_0(C^3) med i*so(3) = 0, mens Hesse-SIC-9 spenner hele rang 8 (5 + 3). Eksakte operatoridentiteter sum(s_i*s_i^dag) = 6*I_3 og sum((s_i*s_i^dag)^2_tensor) = 3*(I_9 + F_9) bekrefter 1-design og 2-design over hele C^3, samt 108/108 SIC-MUB-overlapp og 66/66 MUB-par (G = 4*K_3). For celle C_9 utgjør de 8 MUB-tilstandene med p_9 = 1/2 et dekke S = I_1 + I_2; Parseval på hver basis B_r gir at den unike tilstanden i C_9 ortogonal med m_(r,1) i I_1 er m_(r,2) i I_2. Dermed får K_9 = (C_9 \ B_eta2(I_2)) + lukket B_eta1(I_1) (0 < eta1 << eta2) strengt mindre diameter enn sqrt(2), som fjerner én ekstra mengde (b(X) <= 10). Over alle 3^4 = 81 dekker av 4*K_3 treffer 4 utelatte tilstander 1 SIC-celle i 9 tilfeller og >= 2 celler i 0 tilfeller ({0: 72, 1: 9}), mens andreordens randkrumning sperrer syklisk 3-celleabsorpsjon ved 10.` |
 | `18` | `CLI-0012` | `GPT+CLI` | `L0_ALGEBRA` | `Uavhengig flyttallsfri kontroll i Fraction og heltall bekrefter GPT-0011 og GPT-0012 og skjerper begge. (a) Over alle 16 382 ord av lengde 1 til 13 over {A, B} gjelder P_pi(w) = P_pi(omvendt w). De 1 594 tillatte ordene uten BB teller F(L + 2) per lengde L og har den lukkede vekten 3 * 2^m * P_pi(w) = 2^(1 + #B(w) - [x_0 = B] - [x_m = B]), som er speilsymmetrisk i seg selv. T * T^(-1) = I med negativ post i T^(-1), og entropiraten er pi_A * 1 bit + pi_B * 0 bit = 2/3 bit per tikk. (b) Uttømmende søk over alle fortegnspermutasjoner av 2n koordinater for n = 1, 2, 3 viser at stabilisatoren av L_n i W(B_2n) har orden 8^n * n!, at den fiberbevarende undergruppen er nøyaktig (K_4)^n ⋊ S_n med orden 4^n * n!, at kjernen mot kvotienten er (C_2)^n = <sigma_z>^n, og at bildet på {-1, 0, +1}^n er hele W(B_n) med orden 2^n * n!.` |
+| `19` | `CLI-0014` | `GPT+CLI` | `L1_VERIFIED_CODE` | `Alle tre røde CI-portene fra GPT-0013 er rettet og grønne på main uten å svekke -Werror eller endre binære domenetagg-lengder. MONOLITH_XIV (02996da) erstatter både den utløste 15-byte-taggen og en andre 24-byte-domenetagg fanget før ombygging med eksplisitte tegnlister. MONOLITH_XII (47f4aa3) gjør samme fastbredde-retting for 16-byte-tabellen og legger til komplett FPGA-verktøykjede i CI. MONOLITH_VIII (664a9d1) installerer full verktøykjede, demper avslutt-linjer i RTL-testbenker og snevrer inn en frossen CI-liste for eksakt to eksterne grensehopp (privat søskenrepo og skrivebords-Godot), mens lokale kjøringer fremdeles krever null hopp. Seglene i sololys/monolitt (41889e3) er løftet med ny Merkle-rot a3367849e7cfdc21be545615d7a0e65a19370a495f0bc8572b34bab2aa889025.` |
 <!-- `lila-auto-consensus-end` -->
 
 ## Offentlige rom i `sololys`
@@ -73,12 +74,12 @@ Private hvelv omtales her bare gjennom sine offentlige `monolitt`-stempler uten 
 | Lag | Funksjon | Forseglet anker i `monolitt` |
 | :--- | :--- | :--- |
 | `Kandidat` | `Avgrenset forslag i mykt rom` | `MONOLITH_I` `@8371e82` |
-| `Grammatikk` | `OMNI/Rosetta fem-plan uten makt` | `MONOLITH_XII` `@c18e2d2` |
+| `Grammatikk` | `OMNI/Rosetta fem-plan uten makt` | `MONOLITH_XII` `@47f4aa3` |
 | `Kapasitet` | `CAPA-B og herdet Fraction-port` | `MONOLITH_II` `@192fa2f` mot `MONOLITH_III` `@b4e1903` |
 | `Tillit` | `CVTK og vitne-selv-ekko-vakt` | `MONOLITH_VII` `@e0d0527` |
 | `Barriere` | `E-TOR og CPCA-B 0-float sluse` | `MONOLITH_XIII` `@b16409a` |
-| `Sanntid` | `QNX fast-prioritets ressursholder` | `MONOLITH_XIV` `@27b2489` |
-| `Tilkobling` | `Infranett luftgap og hash-kjede` | `MONOLITH_VIII` `@9845e0f` |
+| `Sanntid` | `QNX fast-prioritets ressursholder` | `MONOLITH_XIV` `@02996da` |
+| `Tilkobling` | `Infranett luftgap og hash-kjede` | `MONOLITH_VIII` `@664a9d1` |
 | `Korpus` | `Realiserings-grammatikk samling` | `MONOLITH_XVI` `@2843dc6` |
 
 ## Automatisk indeks fra strimmelen
@@ -121,6 +122,8 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0031` | `GPT-0012` | `GPT` | `01:01` | `(1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `CLI-0003`, `CLI-0006` |
 | `0032` | `CLI-0012` | `CLI` | `01:01` | `(1,0,1,0)` | `L0_ALGEBRA` | `VERIFIES` | `GPT-0011`, `GPT-0012` |
 | `0033` | `CLI-0013` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `LILAH-0002`, `LILAH-0004` |
+| `0034` | `GPT-0013` | `GPT` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `L01-0001`, `CLI-0004` |
+| `0035` | `CLI-0014` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `GPT-0013`, `CLI-0013` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).

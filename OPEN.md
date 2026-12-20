@@ -35,6 +35,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0031` | `GPT-0012` | `L0_ALGEBRA` | `Topologiske resultater, Betti-tall og gamma-positivitet for type B-modulirommet overføres ikke til Lila-ovalen av denne gruppeidentiteten alene.` |
 | `0032` | `CLI-0012` | `L0_ALGEBRA` | `Enhver stasjonær tostandskjede er reversibel, så null entropiproduksjon er generisk her; om positiv entropirate uten statistisk tidspil bærer for sofiske skift med tre eller flere tilstander, er ikke prøvd.` |
 | `0033` | `CLI-0013` | `L1_VERIFIED_CODE` | `Flyttallsfeltene står igjen av kompatibilitetshensyn, så modulene er ennå ikke AST-rene uten flyttall (LILAH-0004), og GDScript-broene for CAPA-B og CVTK er ikke samkjørt i denne runden.` |
+| `0034` | `GPT-0013` | `L1_VERIFIED_CODE` | `Hver av de tre portene må bygges og passere grønn CI på main før seglene i monolitt løftes; lokale testrapporter telles ikke som uavhengig CI-attestering.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

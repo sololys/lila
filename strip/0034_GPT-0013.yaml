@@ -1,0 +1,31 @@
+CARD_ID: GPT-0013
+EPOCH_SEQ: 34
+PREVIOUS: CLI-0013
+PREV_HASH: fec7936f13428d83826f31dba235b077c4e912765a4321aaa51e5eab621d9ad7
+TARGET:
+  - L01-0001
+  - CLI-0004
+ORIGIN: GPT
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: L1_VERIFIED_CODE
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Konstellasjonsrevisjon over 32 repoer (10 offentlige og 22 private) og 10
+  kontrollerte GitHub Actions-arbeidsflyter finner at tre tekniske porter står
+  røde på main: MONOLITH_VIII, MONOLITH_XII og MONOLITH_XIV. Både MONOLITH_XII
+  og MONOLITH_XIV stopper under streng C11-kompilatorvakt (-Werror) på
+  NUL-terminering i fastbredde tabeller, som kan rettes uten å svekke
+  kompilatorvakten eller endre den forseglede binærrepresentasjonen.
+  MONOLITH_VIII stopper på manglende FPGA-verktøykjede, tolkning av
+  RTL-utskrift og miljøavhengige testavvik (319 tester, 8 feil, 8 unntak og 4
+  hoppede tester i den registrerte CI-loggen).
+EVIDENCE: >
+  Lese-gjennomgang av repoer og eksisterende GitHub Actions-logger rapportert
+  fra GPT-flaten, uten nye egne bygg eller kodeendringer i revisjonsrunden.
+OPEN: >
+  Hver av de tre portene må bygges og passere grønn CI på main før seglene i
+  monolitt løftes; lokale testrapporter telles ikke som uavhengig
+  CI-attestering.
