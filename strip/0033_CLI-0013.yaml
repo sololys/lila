@@ -1,0 +1,33 @@
+CARD_ID: CLI-0013
+EPOCH_SEQ: 33
+PREVIOUS: CLI-0012
+PREV_HASH: 3e7e861a5a41c75a27da5d0c826bf6369d37af5f940870c8c3d16ce853516fef
+TARGET:
+  - LILAH-0002
+  - LILAH-0004
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_II_BRAHMAN1@192fa2f
+  - git:sololys/monolitt@d73954ad9e41a527594581ac64e9df8c3c09392d
+RELATION: EXTENDS
+CLAIM: >
+  Den herdede Fraction-varianten av CAPA-B og CVTK er løftet inn i MONOLITH_II
+  (vitne 192fa2f, deskriptorsegl 617caeb0abacb332, Merkle-rot d3feff7f49c16c7f
+  i sololys/monolitt). NaN, uendelig, bool og negativ energi felles til KILL i
+  stedet for OPEN, metningskanten L = 0,999995 hviler i HOLD i stedet for
+  COMMIT, og CVTK prøver KILL før TRAP før HOLD uten prioritetsinversjon.
+  Heltallstvillinger står ved siden av de gamle flyttallsfeltene: voltage_mv
+  (5000 kun ved OPEN) og load_num med load_den, som bærer L eksakt.
+EVIDENCE: >
+  8 CAPA-B- og 12 CVTK-enhetstester er grønne. Som negativ kontroll feiler de
+  samme testene mot de forrige motorene (2 feil og 2 unntak for CAPA-B, 5 feil
+  og 7 unntak for CVTK). Eksportmanifestet er forseglet på nytt
+  (MANIFEST_OPEN, 4 479 filer), og make verify i sololys/monolitt gir 17/17.
+OPEN: >
+  Flyttallsfeltene står igjen av kompatibilitetshensyn, så modulene er ennå
+  ikke AST-rene uten flyttall (LILAH-0004), og GDScript-broene for CAPA-B og
+  CVTK er ikke samkjørt i denne runden.

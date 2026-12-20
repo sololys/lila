@@ -31,6 +31,10 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0025` | `GEMINI-0003` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: mens den reelle projektorstigen Sym_0(R^d) hopper over 8D og alle skrå hyperplan-projeksjoner av Peres-24 holder 5*D_8^2 >= 144 > 120 med chi <= 5 <= 9, lander komplekse sporløse hermiteske qutrit-projektorer H_0(C^3) direkte i R^8 (3^2 - 1 = 8, blant annet Kochen-Specker-konfigurasjoner som Conway-Kochen-31 og Peres-33) som neste åpne heltallsspor.` |
 | `0028` | `GPT-0010` | `L0_ALGEBRA` | `QUTRIT_8D_NINE_COVER = OPEN: kan de ekstra reparasjonsmengdene rundt de tolv Hesse-MUB-grensetilstandene elimineres slik at hele det kompakte qutrit-rommet X i R^8 dekkes av ni mengder med strengt mindre diameter (BORSUK_8D = OPEN)?` |
 | `0029` | `CLI-0011` | `L0_ALGEBRA` | `QUTRIT_8D_TEN_TO_NINE = OPEN: éncelle-absorpsjon via Parseval senker den analytiske skranken for qutrit-mangfoldigheten X = CP^2 i R^8 fra b(X) <= 11 til b(X) <= 10, mens AG(2,3)-linjeinsidens ({0:72, 1:9}) og kvadratisk randkrumning sperrer syklisk absorpsjon ved 10; siste steg fra 10 ned til Borsuk-grensen 9 står åpent (BORSUK_8D = OPEN).` |
+| `0030` | `GPT-0011` | `L0_ALGEBRA` | `Observasjonen er matematisk og ikke en fysisk naturlov; en fysisk motpart til positiv entropirate uten statistisk tidspil står i HOLD (PHYSICAL = HOLD).` |
+| `0031` | `GPT-0012` | `L0_ALGEBRA` | `Topologiske resultater, Betti-tall og gamma-positivitet for type B-modulirommet overføres ikke til Lila-ovalen av denne gruppeidentiteten alene.` |
+| `0032` | `CLI-0012` | `L0_ALGEBRA` | `Enhver stasjonær tostandskjede er reversibel, så null entropiproduksjon er generisk her; om positiv entropirate uten statistisk tidspil bærer for sofiske skift med tre eller flere tilstander, er ikke prøvd.` |
+| `0033` | `CLI-0013` | `L1_VERIFIED_CODE` | `Flyttallsfeltene står igjen av kompatibilitetshensyn, så modulene er ennå ikke AST-rene uten flyttall (LILAH-0004), og GDScript-broene for CAPA-B og CVTK er ikke samkjørt i denne runden.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

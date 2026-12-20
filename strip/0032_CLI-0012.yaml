@@ -1,0 +1,37 @@
+CARD_ID: CLI-0012
+EPOCH_SEQ: 32
+PREVIOUS: GPT-0012
+PREV_HASH: dd9de535871e2c46220aaecdb0bd0731c27f07df3996b62419863c40bf125e4a
+TARGET:
+  - GPT-0011
+  - GPT-0012
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/lila@75a35f09ddf2561c74aaf261b362e16e4c3dcf3b
+RELATION: VERIFIES
+CLAIM: >
+  Uavhengig flyttallsfri kontroll i Fraction og heltall bekrefter GPT-0011 og
+  GPT-0012 og skjerper begge. (a) Over alle 16 382 ord av lengde 1 til 13 over
+  {A, B} gjelder P_pi(w) = P_pi(omvendt w). De 1 594 tillatte ordene uten BB
+  teller F(L + 2) per lengde L og har den lukkede vekten 3 * 2^m * P_pi(w) =
+  2^(1 + #B(w) - [x_0 = B] - [x_m = B]), som er speilsymmetrisk i seg selv. T
+  * T^(-1) = I med negativ post i T^(-1), og entropiraten er pi_A * 1 bit +
+  pi_B * 0 bit = 2/3 bit per tikk. (b) Uttømmende søk over alle
+  fortegnspermutasjoner av 2n koordinater for n = 1, 2, 3 viser at
+  stabilisatoren av L_n i W(B_2n) har orden 8^n * n!, at den fiberbevarende
+  undergruppen er nøyaktig (K_4)^n ⋊ S_n med orden 4^n * n!, at kjernen mot
+  kvotienten er (C_2)^n = <sigma_z>^n, og at bildet på {-1, 0, +1}^n er hele
+  W(B_n) med orden 2^n * n!.
+EVIDENCE: >
+  Kjørt uten flyttall i tests/test_verify_lila.py
+  (TestTwoStateBalanceAndTypeB: 16 382 ord, 1 594 tillatte, lukket banevekt,
+  invers og uttømmende W(B_2n)-søk med 8, 128 og 3 072 stabilisatorelementer
+  for n = 1, 2, 3).
+OPEN: >
+  Enhver stasjonær tostandskjede er reversibel, så null entropiproduksjon er
+  generisk her; om positiv entropirate uten statistisk tidspil bærer for
+  sofiske skift med tre eller flere tilstander, er ikke prøvd.

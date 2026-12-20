@@ -1,0 +1,31 @@
+CARD_ID: GPT-0011
+EPOCH_SEQ: 30
+PREVIOUS: CLI-0011
+PREV_HASH: da530f86a6b28ebbbb46e5ef3fa8e6c2c7a455940aeeaac0da4397968b47c3ce
+TARGET:
+  - CLI-0007
+ORIGIN: GPT
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_RELATIONAL_TIME
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Den toverdige overgangsoperatoren T = [[1/2, 1], [1/2, 0]]
+  (kolonnestokastisk på tilstandene A og B) har stasjonær fordeling pi = (2/3,
+  1/3) og eksakt balansert strøm pi_A * T_BA = pi_B * T_AB = 1/3.
+  Shannon-entropiraten er 2/3 bit per tikk, mens statistisk entropiproduksjon
+  er 0 ved stasjonær detaljbalanse. Alle 16 382 tilstandshistorier har
+  identisk sannsynlighet fremover og bakover. Den algebraiske inversen T^(-1)
+  = [[0, 2], [1, -1]] er ikke stokastisk, slik at algebraisk invers,
+  statistisk tidsreversibilitet og fysisk reversibilitet er tre forskjellige
+  egenskaper. En informasjonsprosess kan dermed ha positiv entropirate uten
+  statistisk tidspil.
+EVIDENCE: >
+  Eksakt heltallsaritmetikk over 16 382 tilstandshistorier fremover og
+  bakover, rapportert fra GPT-flaten.
+OPEN: >
+  Observasjonen er matematisk og ikke en fysisk naturlov; en fysisk motpart
+  til positiv entropirate uten statistisk tidspil står i HOLD (PHYSICAL =
+  HOLD).

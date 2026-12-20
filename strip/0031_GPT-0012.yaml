@@ -1,0 +1,30 @@
+CARD_ID: GPT-0012
+EPOCH_SEQ: 31
+PREVIOUS: GPT-0011
+PREV_HASH: b383a0e334ff18a9a38f0f84414e8119233c92a1383302cf3513306cca3dfa97
+TARGET:
+  - CLI-0003
+  - CLI-0006
+ORIGIN: GPT
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Når ombytting av akser tillates, er den synlige symmetrigruppen til
+  Lila-ovalen ((K_4)^n ⋊ S_n) / (C_2)^n ≅ (C_2)^n ⋊ S_n = W(B_n), den
+  fortegnsbærende permutasjonsgruppen av Coxeter-type B med orden 2^n * n!: 2,
+  8, 48 og 384 for n = 1 til 4 og 185 794 560 for n = 9. Dette gir en eksakt
+  algebraisk forbindelse til symmetrigrunnlaget for type B-analogen av
+  M_(0,n+1) hos Ferroni, Pagaria og Vecchi (Moduli 3, e18, 2026,
+  doi:10.1017/S2949764726100320), der signerte partisjoner med en
+  selvkonjugert nullblokk Z svarer til nullakser i ovalen.
+EVIDENCE: >
+  Gruppeteoretisk utledning fra K_4-normalisatoren i CLI-0003 og kvotienten
+  {-1, 0, +1}^n i CLI-0006, rapportert fra GPT-flaten.
+OPEN: >
+  Topologiske resultater, Betti-tall og gamma-positivitet for type
+  B-modulirommet overføres ikke til Lila-ovalen av denne gruppeidentiteten
+  alene.

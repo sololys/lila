@@ -7,9 +7,10 @@ Pure Python 3.10+ stdlib, exact integer arithmetic (zero non-int AST nodes).
 
 from __future__ import annotations
 
+from fractions import Fraction
 import hashlib
-from itertools import combinations, product
-from math import gcd
+from itertools import combinations, permutations, product
+from math import factorial, gcd
 from pathlib import Path
 import shutil
 import sys
@@ -285,6 +286,112 @@ class TestCliffordTorusAndObservability(unittest.TestCase):
                     self.assertEqual(u2[1] + u0[1], 0)
                     traj_count += 1
         self.assertEqual(traj_count, 64)
+
+
+class TestTwoStateBalanceAndTypeB(unittest.TestCase):
+    """CLI-0012: exact checks of GPT-0011 (two-state balance) and GPT-0012 (W(B_n))."""
+
+    P = {
+        ("A", "A"): Fraction(1, 2),
+        ("A", "B"): Fraction(1, 2),
+        ("B", "A"): Fraction(1),
+        ("B", "B"): Fraction(0),
+    }
+    PI = {"A": Fraction(2, 3), "B": Fraction(1, 3)}
+
+    def _prob(self, word: tuple[str, ...]) -> Fraction:
+        p = self.PI[word[0]]
+        for a, b in zip(word, word[1:]):
+            p *= self.P[(a, b)]
+        return p
+
+    def test_stationary_balance_and_inverse(self) -> None:
+        pi, P = self.PI, self.P
+        self.assertEqual(pi["A"] * P[("A", "A")] + pi["B"] * P[("B", "A")], pi["A"])
+        self.assertEqual(pi["A"] * P[("A", "B")], Fraction(1, 3))
+        self.assertEqual(pi["B"] * P[("B", "A")], Fraction(1, 3))
+        # Column-stochastic T and its algebraic inverse [[0, 2], [1, -1]].
+        T = [[Fraction(1, 2), Fraction(1)], [Fraction(1, 2), Fraction(0)]]
+        Tinv = [[Fraction(0), Fraction(2)], [Fraction(1), Fraction(-1)]]
+        prod = [[sum(T[i][k] * Tinv[k][j] for k in range(2)) for j in range(2)] for i in range(2)]
+        self.assertEqual(prod, [[1, 0], [0, 1]])
+        self.assertTrue(any(v < 0 for row in Tinv for v in row))
+        # Entropy rate: row A is a fair binary choice (exactly 1 bit), row B is
+        # deterministic (exactly 0 bit), so H = pi_A * 1 + pi_B * 0 = 2/3 bit per tick.
+        self.assertEqual(pi["A"] * 1 + pi["B"] * 0, Fraction(2, 3))
+        # M = 2T has characteristic roots 2 and -1: lambda^2 - lambda - 2 = 0.
+        for lam in (2, -1):
+            self.assertEqual(lam * lam - lam - 2, 0)
+
+    def test_all_16382_histories_time_symmetric_with_closed_weight(self) -> None:
+        total = 0
+        legal = 0
+        fib = [0, 1]
+        while len(fib) < 20:
+            fib.append(fib[-1] + fib[-2])
+        for length in range(1, 14):
+            legal_len = 0
+            for word in product("AB", repeat=length):
+                total += 1
+                pw = self._prob(word)
+                self.assertEqual(pw, self._prob(word[::-1]))
+                if pw == 0:
+                    self.assertIn("BB", "".join(word))
+                    continue
+                legal_len += 1
+                m = length - 1
+                e = 1 + word.count("B") - (word[0] == "B") - (word[-1] == "B")
+                self.assertEqual(3 * (2 ** m) * pw, 2 ** e)
+            self.assertEqual(legal_len, fib[length + 2])
+            legal += legal_len
+        self.assertEqual(total, 16382)
+        self.assertEqual(legal, 1594)
+
+    def test_fiber_preserving_stabilizer_is_k4_wreath_and_quotient_is_w_bn(self) -> None:
+        axis_points = ((1, 0), (-1, 0), (0, 1), (0, -1))
+        for n in (1, 2, 3):
+            dim = 2 * n
+            pts = []
+            for axes in product(axis_points, repeat=n):
+                vec: list[int] = []
+                for d, z in axes:
+                    vec += [d, z]
+                pts.append(tuple(vec))
+            on_torus = set(pts)
+            stab = fiber = kernel = 0
+            images: set[tuple[tuple[tuple[int, ...], tuple[int, ...]], ...]] = set()
+            for perm in permutations(range(dim)):
+                for signs in product((1, -1), repeat=dim):
+                    def act(v: tuple[int, ...]) -> tuple[int, ...]:
+                        out = [0] * dim
+                        for i in range(dim):
+                            out[perm[i]] = signs[i] * v[i]
+                        return tuple(out)
+                    if any(act(v) not in on_torus for v in pts):
+                        continue
+                    stab += 1
+                    induced: dict[tuple[int, ...], tuple[int, ...]] = {}
+                    consistent = True
+                    for v in pts:
+                        src = tuple(v[2 * i] for i in range(n))
+                        w = act(v)
+                        dst = tuple(w[2 * i] for i in range(n))
+                        if induced.setdefault(src, dst) != dst:
+                            consistent = False
+                            break
+                    if not consistent:
+                        continue
+                    fiber += 1
+                    images.add(tuple(sorted(induced.items())))
+                    if all(a == b for a, b in induced.items()):
+                        kernel += 1
+            n_fact = factorial(n)
+            self.assertEqual(stab, (8 ** n) * n_fact)
+            self.assertEqual(fiber, (4 ** n) * n_fact)
+            self.assertEqual(kernel, 2 ** n)
+            self.assertEqual(len(images), (2 ** n) * n_fact)
+        orders = [(2 ** n) * factorial(n) for n in (1, 2, 3, 4, 9)]
+        self.assertEqual(orders, [2, 8, 48, 384, 185794560])
 
 
 class TestLiveRepoAndFaultInjection(unittest.TestCase):
