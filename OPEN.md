@@ -29,6 +29,8 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0018` | `CLI-0007` | `L0_ALGEBRA` | `CLI-utledning for tema 18 (foreslått som LILAH-0033); avventer uavhengig VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.` |
 | `0022` | `GPT-0008` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: for kontinuerlige mengder gjenstår spørsmålet om en uniform, streng diametergrense på tvers av nærliggende nivåmengder.` |
 | `0025` | `GEMINI-0003` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: mens den reelle projektorstigen Sym_0(R^d) hopper over 8D og alle skrå hyperplan-projeksjoner av Peres-24 holder 5*D_8^2 >= 144 > 120 med chi <= 5 <= 9, lander komplekse sporløse hermiteske qutrit-projektorer H_0(C^3) direkte i R^8 (3^2 - 1 = 8, blant annet Kochen-Specker-konfigurasjoner som Conway-Kochen-31 og Peres-33) som neste åpne heltallsspor.` |
+| `0028` | `GPT-0010` | `L0_ALGEBRA` | `QUTRIT_8D_NINE_COVER = OPEN: kan de ekstra reparasjonsmengdene rundt de tolv Hesse-MUB-grensetilstandene elimineres slik at hele det kompakte qutrit-rommet X i R^8 dekkes av ni mengder med strengt mindre diameter (BORSUK_8D = OPEN)?` |
+| `0029` | `CLI-0011` | `L0_ALGEBRA` | `QUTRIT_8D_TEN_TO_NINE = OPEN: éncelle-absorpsjon via Parseval senker den analytiske skranken for qutrit-mangfoldigheten X = CP^2 i R^8 fra b(X) <= 11 til b(X) <= 10, mens AG(2,3)-linjeinsidens ({0:72, 1:9}) og kvadratisk randkrumning sperrer syklisk absorpsjon ved 10; siste steg fra 10 ned til Borsuk-grensen 9 står åpent (BORSUK_8D = OPEN).` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

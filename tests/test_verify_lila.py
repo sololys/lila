@@ -8,6 +8,8 @@ Pure Python 3.10+ stdlib, exact integer arithmetic (zero non-int AST nodes).
 from __future__ import annotations
 
 import hashlib
+from itertools import combinations, product
+from math import gcd
 from pathlib import Path
 import shutil
 import sys
@@ -468,6 +470,298 @@ class TestLiveRepoAndFaultInjection(unittest.TestCase):
                 any("consensus block out of sync" in e for e in errs),
                 errs,
             )
+
+
+class TestHesseQutrit8D(unittest.TestCase):
+    """Exact zero-float Eisenstein Z[omega] checks for Hesse SIC-9 & MUB-12 in H_0(C^3)."""
+
+    ZERO = (0, 0)
+    ONE = (1, 0)
+    W = (0, 1)
+    W2 = (-1, -1)
+
+    @staticmethod
+    def zw_add(x: tuple[int, int], y: tuple[int, int]) -> tuple[int, int]:
+        return (x[0] + y[0], x[1] + y[1])
+
+    @staticmethod
+    def zw_neg(x: tuple[int, int]) -> tuple[int, int]:
+        return (-x[0], -x[1])
+
+    @staticmethod
+    def zw_conj(x: tuple[int, int]) -> tuple[int, int]:
+        return (x[0] - x[1], -x[1])
+
+    @staticmethod
+    def zw_mul(x: tuple[int, int], y: tuple[int, int]) -> tuple[int, int]:
+        a1, b1 = x
+        a2, b2 = y
+        return (a1 * a2 - b1 * b2, a1 * b2 + b1 * a2 - b1 * b2)
+
+    @staticmethod
+    def zw_norm2(x: tuple[int, int]) -> int:
+        a, b = x
+        return a * a - a * b + b * b
+
+    @classmethod
+    def zw_dot3(
+        cls,
+        u: tuple[tuple[int, int], tuple[int, int], tuple[int, int]],
+        v: tuple[tuple[int, int], tuple[int, int], tuple[int, int]],
+    ) -> tuple[int, int]:
+        acc = cls.ZERO
+        for k in range(3):
+            acc = cls.zw_add(acc, cls.zw_mul(cls.zw_conj(u[k]), v[k]))
+        return acc
+
+    @classmethod
+    def zw_norm2_3(
+        cls, u: tuple[tuple[int, int], tuple[int, int], tuple[int, int]]
+    ) -> int:
+        d = cls.zw_dot3(u, u)
+        if d[1] != 0:
+            raise AssertionError(f"Non-real squared norm {d}")
+        return d[0]
+
+    @classmethod
+    def hesse_sic_9(
+        cls,
+    ) -> list[tuple[tuple[int, int], tuple[int, int], tuple[int, int]]]:
+        omegas = (cls.ONE, cls.W, cls.W2)
+        rays = []
+        for wk in omegas:
+            nw = cls.zw_neg(wk)
+            rays.append((cls.ZERO, cls.ONE, nw))
+        for wk in omegas:
+            nw = cls.zw_neg(wk)
+            rays.append((nw, cls.ZERO, cls.ONE))
+        for wk in omegas:
+            nw = cls.zw_neg(wk)
+            rays.append((cls.ONE, nw, cls.ZERO))
+        return rays
+
+    @classmethod
+    def hesse_mub_bases(
+        cls,
+    ) -> list[list[tuple[tuple[int, int], tuple[int, int], tuple[int, int]]]]:
+        z, o, w, w2 = cls.ZERO, cls.ONE, cls.W, cls.W2
+        return [
+            [(o, z, z), (z, o, z), (z, z, o)],
+            [(o, o, o), (o, w, w2), (o, w2, w)],
+            [(w, o, o), (o, w, o), (o, o, w)],
+            [(w2, o, o), (o, w2, o), (o, o, w2)],
+        ]
+
+    @classmethod
+    def ray_to_h0_8d(
+        cls, u: tuple[tuple[int, int], tuple[int, int], tuple[int, int]]
+    ) -> list[int]:
+        n2 = cls.zw_norm2_3(u)
+        mat = [
+            [
+                cls.zw_add(
+                    cls.zw_mul((3, 0), cls.zw_mul(u[i], cls.zw_conj(u[j]))),
+                    (-n2, 0) if i == j else cls.ZERO,
+                )
+                for j in range(3)
+            ]
+            for i in range(3)
+        ]
+        # Diagonal entries must be purely real and traceless.
+        assert mat[0][0][1] == 0 and mat[1][1][1] == 0 and mat[2][2][1] == 0
+        assert mat[0][0][0] + mat[1][1][0] + mat[2][2][0] == 0
+        a01, b01 = mat[0][1]
+        a02, b02 = mat[0][2]
+        a12, b12 = mat[1][2]
+        return [
+            mat[0][0][0],
+            mat[1][1][0],
+            2 * a01 - b01,
+            2 * a02 - b02,
+            2 * a12 - b12,
+            b01,
+            b02,
+            b12,
+        ]
+
+    @staticmethod
+    def int_matrix_rank(rows: list[list[int]]) -> int:
+        if not rows:
+            return 0
+        work = [list(r) for r in rows]
+        m = len(work)
+        n = len(work[0])
+        rank = 0
+        for col in range(n):
+            pivot_row = None
+            for r in range(rank, m):
+                if work[r][col] != 0:
+                    pivot_row = r
+                    break
+            if pivot_row is None:
+                continue
+            work[rank], work[pivot_row] = work[pivot_row], work[rank]
+            piv = work[rank][col]
+            for r in range(rank + 1, m):
+                fac = work[r][col]
+                if fac == 0:
+                    continue
+                new_row = [piv * work[r][c] - fac * work[rank][c] for c in range(n)]
+                g = 0
+                for val in new_row:
+                    av = val if val >= 0 else -val
+                    g = gcd(g, av)
+                if g > 1:
+                    new_row = [val // g for val in new_row]
+                work[r] = new_row
+            rank += 1
+            if rank == m:
+                break
+        return rank
+
+    def test_h0_c3_split_5_plus_3_real_collapse_vs_hesse_rank_8(self) -> None:
+        # Purely real Z^3 rays (including Conway-Kochen-style (1,2,0) rays)
+        # collapse identically into S^2_0(R^3) (imaginary so(3) coords == 0, rank 5).
+        real_rays_int = [
+            (1, 0, 0), (0, 1, 0), (0, 0, 1),
+            (1, 1, 0), (1, -1, 0), (1, 0, 1), (1, 0, -1), (0, 1, 1), (0, 1, -1),
+            (1, 1, 1), (1, 1, -1), (1, -1, 1), (-1, 1, 1),
+            (1, 2, 0), (2, 1, 0), (1, -2, 0), (0, 1, 2), (2, 0, 1),
+        ]
+        real_rows = []
+        for x, y, z in real_rays_int:
+            vec = self.ray_to_h0_8d(((x, 0), (y, 0), (z, 0)))
+            self.assertEqual(vec[5:], [0, 0, 0])
+            real_rows.append(vec)
+        self.assertEqual(self.int_matrix_rank(real_rows), 5)
+
+        # The 9 Hesse SIC rays over Z[omega] span the full 8D space H_0(C^3).
+        sic = self.hesse_sic_9()
+        sic_rows = [self.ray_to_h0_8d(s) for s in sic]
+        self.assertTrue(any(row[5:] != [0, 0, 0] for row in sic_rows))
+        self.assertEqual(self.int_matrix_rank(sic_rows), 8)
+
+    def test_hesse_sic_9_and_mub_12_exact_2design_and_overlaps(self) -> None:
+        sic = self.hesse_sic_9()
+        self.assertEqual(len(sic), 9)
+        for s in sic:
+            self.assertEqual(self.zw_norm2_3(s), 2)
+
+        # All 36 SIC-SIC pairs satisfy |<s_i, s_j>|^2 = 1/4 (unnormed norm2 == 1, denom 4).
+        sic_pairs = 0
+        for i, j in combinations(range(9), 2):
+            n2 = self.zw_norm2(self.zw_dot3(sic[i], sic[j]))
+            self.assertEqual(4 * n2, 4)
+            sic_pairs += 1
+        self.assertEqual(sic_pairs, 36)
+
+        # Exact 1-design operator identity: sum_i s_i s_i^dag == 6 * I_3 (sum p_i = 3).
+        s_mats = [
+            [[self.zw_mul(s[a], self.zw_conj(s[b])) for b in range(3)] for a in range(3)]
+            for s in sic
+        ]
+        for a in range(3):
+            for b in range(3):
+                acc = self.ZERO
+                for m in s_mats:
+                    acc = self.zw_add(acc, m[a][b])
+                expected = (6, 0) if a == b else self.ZERO
+                self.assertEqual(acc, expected)
+
+        # Exact 2-design operator identity: sum_i (s_i s_i^dag) x (s_i s_i^dag) == 3 * (I_9 + F_9).
+        for a, b, c, d in product(range(3), repeat=4):
+            acc = self.ZERO
+            for m in s_mats:
+                acc = self.zw_add(acc, self.zw_mul(m[a][c], m[b][d]))
+            id_term = 1 if (a == c and b == d) else 0
+            swap_term = 1 if (a == d and b == c) else 0
+            self.assertEqual(acc, (3 * (id_term + swap_term), 0))
+
+        bases = self.hesse_mub_bases()
+        mubs = [vec for basis in bases for vec in basis]
+        self.assertEqual(len(mubs), 12)
+        mub_norms = [self.zw_norm2_3(m) for m in mubs]
+        self.assertEqual(mub_norms, [1, 1, 1] + [3] * 9)
+
+        # All 108 SIC-MUB overlaps: 36 zeros and 72 halves (8 half, 4 zero per SIC cell).
+        zero_cnt = 0
+        half_cnt = 0
+        for s in sic:
+            cell_zeros = 0
+            cell_halfs = 0
+            for idx, m in enumerate(mubs):
+                ov2 = self.zw_norm2(self.zw_dot3(s, m))
+                denom = 2 * mub_norms[idx]
+                if ov2 == 0:
+                    zero_cnt += 1
+                    cell_zeros += 1
+                else:
+                    self.assertEqual(2 * ov2, denom)
+                    half_cnt += 1
+                    cell_halfs += 1
+            self.assertEqual((cell_zeros, cell_halfs), (4, 8))
+        self.assertEqual((zero_cnt, half_cnt), (36, 72))
+
+        # All 66 MUB-MUB pairs: 12 orthogonal (4 * K_3) and 54 cross-basis at overlap 1/3.
+        orth_pairs = 0
+        cross_pairs = 0
+        for a, b in combinations(range(12), 2):
+            ov2 = self.zw_norm2(self.zw_dot3(mubs[a], mubs[b]))
+            denom = mub_norms[a] * mub_norms[b]
+            same_basis = (a // 3) == (b // 3)
+            if same_basis:
+                self.assertEqual(ov2, 0)
+                orth_pairs += 1
+            else:
+                self.assertEqual(3 * ov2, denom)
+                cross_pairs += 1
+        self.assertEqual((orth_pairs, cross_pairs), (12, 54))
+
+    def test_single_cell_absorption_11_to_10_and_ag23_concurrency_lock(self) -> None:
+        sic = self.hesse_sic_9()
+        bases = self.hesse_mub_bases()
+        mubs = [vec for basis in bases for vec in basis]
+
+        # Focus on cell s_9 (index 8): split each basis into 1 zero-overlap state and 2 half-overlap states.
+        s9 = sic[8]
+        i1: list[int] = []
+        i2: list[int] = []
+        for r, basis in enumerate(bases):
+            zeros = []
+            halfs = []
+            for k, vec in enumerate(basis):
+                ov2 = self.zw_norm2(self.zw_dot3(s9, vec))
+                idx = 3 * r + k
+                if ov2 == 0:
+                    zeros.append(idx)
+                else:
+                    self.assertEqual(2 * ov2, 2 * self.zw_norm2_3(vec))
+                    halfs.append(idx)
+            self.assertEqual(len(zeros), 1)
+            self.assertEqual(len(halfs), 2)
+            i1.append(halfs[0])
+            i2.append(halfs[1])
+
+        # Both I_1 and I_2 are independent sets of size 4; every orthogonality edge inside
+        # cell s_9 links one member of I_1 to its basis partner in I_2.
+        for grp in (i1, i2):
+            for a, b in combinations(grp, 2):
+                ov2 = self.zw_norm2(self.zw_dot3(mubs[a], mubs[b]))
+                self.assertGreater(ov2, 0)
+        for r in range(4):
+            self.assertEqual(self.zw_dot3(mubs[i1[r]], mubs[i2[r]]), self.ZERO)
+
+        # Exhaustive check over all 3^4 = 81 8-state vertex covers of 4 * K_3:
+        # histogram of how many SIC cells contain all 4 omitted states as zero-overlap.
+        hist: dict[int, int] = {}
+        for omitted in product(range(3), repeat=4):
+            o_vecs = [bases[r][omitted[r]] for r in range(4)]
+            count = 0
+            for s in sic:
+                if all(self.zw_dot3(s, ov) == self.ZERO for ov in o_vecs):
+                    count += 1
+            hist[count] = hist.get(count, 0) + 1
+        self.assertEqual(hist, {0: 72, 1: 9})
 
 
 if __name__ == "__main__":

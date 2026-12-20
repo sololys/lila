@@ -1,0 +1,36 @@
+CARD_ID: GPT-0010
+EPOCH_SEQ: 28
+PREVIOUS: GEMINI-0004
+PREV_HASH: a441213ec00da3a6b5ad23a5dd623c87145201d303cbc0c7df15009030e8cc11
+TARGET:
+  - GEMINI-0003
+  - CLI-0010
+  - GEMINI-0004
+ORIGIN: GPT
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@c84a45098dbf3729f6f77b2b199dffef33f430b1
+RELATION: EXTENDS
+CLAIM: >
+  Hesse-SIC (9 projektorer) og de 12 tilhørende MUB-grensetilstandene over
+  Z[omega] (omega^2 + omega + 1 = 0) gir en eksplisitt øvre dekningsgrense på
+  det kompakte qutrit-rommet X = {u*u^dag - I_3/3 : u i C^3, ||u|| = 1} i R^8.
+  Med p_i = |<s_i, u>|^2 tvinger sum(p_i) = 3 og sum(p_i^2) = 3/2 frem max_i
+  p_i >= 1/2, med likhet nøyaktig ved de 12 MUB-tilstandene (fire gjensidig
+  ubiaserte baser). På de 9 maksimumscellene opptrer diameterkanter bare
+  mellom disse 12 grensetilstandene, med ortogonalitetsgraf G = K_3 + K_3 +
+  K_3 + K_3 (8 grensetilstander og 4 diameterkanter per celle). Ved å samle
+  nabolag rundt 8 av grensetilstandene i to diameterfrie mengder oppnås den
+  analytiske grensen b(X) <= 11.
+EVIDENCE: >
+  Uavhengig flyttallsfri ringaritmetikk i Z[omega] kontrollert over 108/108
+  SIC-MUB-overlapp og 66/66 par av grensetilstander (12 ortogonale par, 0
+  flyttallsoperasjoner).
+OPEN: >
+  QUTRIT_8D_NINE_COVER = OPEN: kan de ekstra reparasjonsmengdene rundt de tolv
+  Hesse-MUB-grensetilstandene elimineres slik at hele det kompakte
+  qutrit-rommet X i R^8 dekkes av ni mengder med strengt mindre diameter
+  (BORSUK_8D = OPEN)?

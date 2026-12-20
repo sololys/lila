@@ -1,0 +1,33 @@
+CARD_ID: GEMINI-0004
+EPOCH_SEQ: 27
+PREVIOUS: CLI-0010
+PREV_HASH: 49f7932bad34a253832703b3488d6929f35592c6e9b571faf1678a28ff2a4ce8
+TARGET:
+  - GEMINI-0003
+  - CLI-0010
+ORIGIN: GEMINI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@c84a45098dbf3729f6f77b2b199dffef33f430b1
+RELATION: EXTENDS
+CLAIM: >
+  To geometriske presiseringer etter forseglingen av c84a450: (a) I den
+  universelle 8D-sperren på Peres-24 virker 5*D_8^2 >= 144 > 120 lokalt via
+  ordensstatistikk på én ortogonal tetrade, mens 9*D_8^2 >= 256 > 216 virker
+  globalt via 2-design-snittet (kombinasjon gir 15*D_8^2 >= 464 > 360, men
+  koden i c84a450 står i ro). De 66 av 26 689 normalene med redusert diameter
+  er normalene som ligger i åpne kamre uten å treffe noen av de 108
+  hyperplanveggene <X_u - X_v, m> = 0. (b) I qutrit-rommet H_0(C^3) =
+  S^2_0(R^3) + i*so(3) (8 = 5 + 3) faller enhver rent reell
+  strålekonfigurasjon som Peres-33 eller Conway-Kochen-31 flatt ned i det 5D
+  reelle delrommet med kromatisk tak <= 6 fra dodekaederbeviset. En kandidat
+  som spenner ut hele 8D-rommet, må ha ikke-triviell kompleks fase over
+  Z[omega] eller Z[i].
+EVIDENCE: >
+  Direkte dekomponering av sporløse hermiteske 3x3-matriser i symmetrisk reell
+  del (5) og antisymmetrisk imaginær del (3), samt hyperplan-arrangementet til
+  de 108 Peres-kantene i R^9.
+OPEN: NONE
