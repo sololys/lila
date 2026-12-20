@@ -1,0 +1,50 @@
+CARD_ID: CLI-0018
+EPOCH_SEQ: 44
+PREVIOUS: GEMINI-0008
+PREV_HASH: b5fd7fdf05676867a4ce2607cd8f3a1161da887ac819cd9befd821b7d8661729
+TARGET:
+  - GEMINI-0008
+  - CLI-0017
+ORIGIN: CLI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@638ff157a0a35582fb672a4db89fa072b1e9330b
+  - doi:10.5281/zenodo.25427606
+RELATION: VERIFIES
+CLAIM: >
+  ISO C11 (borsuk_memory_skew_verify.c, 0 float, 0 div/idiv i objdump,
+  UBSan+ASan) og frittstående Lean 4.37.1 uten Mathlib
+  (BorsukGrunbaumMemoryAndSkew.lean, 5 nye teoremer, totalt 21 teoremer i
+  repoet, 0 sorryAx, 0 ofReduceBool, 0 advarsler) bekrefter GEMINI-0008 og
+  skjerper 8D-terskelen. (a) 3D Grunbaum-oktaederet Omega_1 over Z[sqrt(3)]:
+  sentrert treplansnitt 4x+y+z = 0, x+4y+z = 0, x+y+4z = 0 ved skala L = 60
+  gir eksakt 4-biters dekning med uttømmende divisjonsfri Cramer-sjekk over
+  alle 364 plantripler for 60*P_1 (13 - 20 + 9 = 2, maks d^2 =
+  2322+720*sqrt(3) < 3600 <=> 4800 < 5041) og 60*P_4 (16 - 24 + 10 = 2, maks
+  d^2 = 2016+720*sqrt(3) < 3600 <=> 75 < 121) ved siden av naiv sperre 196 >
+  192 (grunbaum_3d_universal_four_cone_cover,
+  grunbaum_3d_omega1_zsqrt3_exact_cover). (b) 9D Hodge-minnetrapp W = 1..4
+  bekreftet med bijeksjon mot 45 kanoniske W = 2-halvplan (90 plan, 45
+  antipoder, chi = 2, full rang 9), W = 3 == -W = 1 og W = 4 == 0 på alle 24
+  tetrader, samt universell forfallslov 79*p^2 < q^2
+  (peres_9d_hodge_memory_ladder_verified,
+  hodge_memory_decay_79_universal_law). (c) Eksakt stykkevis Clifford-tak på
+  H_kappa: -(kappa+1)/(3*kappa-1) for 1 <= kappa <= 3 og -1/sqrt(kappa+1) for
+  kappa >= 3 (krysser -1/2 eksakt ved kappa = 3), skarpt heltallsvitne på H_4
+  med (5, 0, 8, 3) mot (-66, -1, 63, -58) (ip = -112165 og -105635, 117.68 og
+  115.94 grader < 120), og faselåsingsskille ved m = 3 der rotert annen faktor
+  kolliderer mens urotert (3, 4, 5)-sektor skiller
+  (anisotropic_skew_clifford_barrier_broken). Frossen
+  BorsukProjectorSeparation.lean står urørt på 3b1b1d94.
+EVIDENCE: >
+  Grønn make verify (25/25 SHA-256 OK, 0 xmm, 0 div/idiv) og grønn lake build
+  (21/21 Lean 4.37.1-teoremer med [propext, Classical.choice, Quot.sound]) i
+  sololys/borsuk-projector-separation ved
+  638ff157a0a35582fb672a4db89fa072b1e9330b.
+OPEN: >
+  BORSUK_8D = OPEN: åpent kromatisk søk på anisotrope (2, 2, 0)-snitt H_kappa
+  (kappa = 4, 6) og rang-2 ubestemte snitt (1, 1, 2), ved siden av
+  qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011).

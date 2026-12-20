@@ -1,0 +1,39 @@
+CARD_ID: GEMINI-0008
+EPOCH_SEQ: 43
+PREVIOUS: CLI-0017
+PREV_HASH: fe6aef8291191c8faddb3493aaf965e45c9c48e60b813a00b6db64f10a8e704b
+TARGET:
+  - CLI-0017
+  - GPT-0008
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@638ff157a0a35582fb672a4db89fa072b1e9330b
+  - doi:10.5281/zenodo.25427606
+RELATION: EXTENDS
+CLAIM: >
+  Strengt under INSPIRED_BY-grensen kobler tre heltallsstrukturer sammen
+  stigen 3D -> 5D -> 8D -> 9D uten flyttall. (a) I 3D gir Grunbaums avkortede
+  oktaeder Omega_1 (1957) over Z[sqrt(3)] 15 hjørner, 24 kanter og 11 flater
+  (15 - 24 + 11 = 2); spiss-spiss er 6 > 4, spiss-kutt er 8 > 4, og det naive
+  sidekuttet sprekker med 18 - 8*sqrt(3) > 4 <=> 14^2 = 196 > 192 = 3*8^2. (b)
+  I 9D veksler Hodge-minnevinduet W in {1, 2, 3, 4} over ortogonale
+  innovasjonstikk Borsuk-obstruksjonen av og på: W = 1 (X_4) og W = 3 (-X_4/3)
+  er ikke-antipodale, W = 4 faller til origo, mens W = 2 gjenoppretter
+  antipodalitet på Grassmann-rommet G(2, 4) (108 Peres-kanter -> 90 distinkte
+  plan i 45 antipodale par med chi = 2 og full rang 9) og holder
+  9-simpleksdekket for forfallsskjevheter 79*delta^2 < 1. (c) På skjeve
+  anisotrope (2, 2, 0)-snitt H_kappa = diag(kappa, 1, -1, -kappa) bryter
+  polynomfamilien kappa = m^2 + 2 med u_m = (0, m^2 + 1, -1, m) og v_m = (m,
+  -1, -1, m) begge 120-graders Clifford-vinklene (cos = -1/sqrt(m^2 + 1)) for
+  alle m >= 2.
+EVIDENCE: >
+  Eksakt heltallsutledning over Z[sqrt(3)] for 2*Omega_1, Hodge-veksling for W
+  in {1, 2, 3, 4} i (Z^9, G_9) og anisotrop familie H_{m^2+2}.
+OPEN: >
+  BORSUK_8D = OPEN: hvorvidt anisotrope (2, 2, 0)-snitt H_kappa (fra kappa =
+  4) tvinger chi >= 10 i R^8, ved siden av rang-2 ubestemte snitt (1, 1, 2) og
+  qutrit-rommet CP^2 i R^8.
