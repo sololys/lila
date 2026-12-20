@@ -1,0 +1,33 @@
+CARD_ID: CLI-0010
+EPOCH_SEQ: 26
+PREVIOUS: GEMINI-0003
+PREV_HASH: cfb76f681464c47a727c45b37f4062ff13bacb81984eccb6c4e7fe97d41b8453
+TARGET:
+  - GPT-0009
+  - GEMINI-0003
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@c84a45098dbf3729f6f77b2b199dffef33f430b1
+RELATION: VERIFIES
+CLAIM: >
+  Universell 8D skråprojeksjonssperre formalisert og verifisert i frittstående
+  Lean 4.37.1 uten Mathlib i BorsukObliqueProjectionBarrier.lean
+  (peres_8d_universal_oblique_projection_barrier): for enhver m i Z^9 med
+  dotG9 m m > 0 leverer koordinat-tetraden (0, 1, 2, 3) en ortogonal kant med
+  5 * projNumG9 >= 144 * norm > 120 * norm og 9 * projNumG9 >= 256 * norm >
+  216 * norm, slik at ingen ikke-ortogonale Peres-par (<= 24) kan tre inn i
+  8D-diametergrafen og den faste femfargingen holder universelt (chi <= 5).
+  Den frosne filen BorsukProjectorSeparation.lean står helt urørt på SHA-256
+  3b1b1d94829b99dd0b1a75a9e799b2b2f79d03b080378b1dd52c1bb1f8af10ee.
+EVIDENCE: >
+  make verify-lean (7/7 teoremer på kun propext, Classical.choice og
+  Quot.sound, 0 sorryAx, 0 ofReduceBool), make verify (0 float, 0 /) inkludert
+  26 689 projektivt distinkte heltallsnormaler (66 med redusert diameter, 0
+  brudd, max chi <= 5), samt README og NOTICE oppdatert med fargeterskel (9D:
+  chi >= 11 mot 8D: chi >= 10), skille mellom Sym_0(R^d) og H_0(C^3) og skille
+  mellom endelig Lean-sertifikat og analytisk S^2-overgang.
+OPEN: NONE

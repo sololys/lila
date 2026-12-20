@@ -1,0 +1,33 @@
+CARD_ID: GPT-0009
+EPOCH_SEQ: 24
+PREVIOUS: CLI-0009
+PREV_HASH: 910df2dfe07e1aaf1b23af3e97a127d9f4d8378f5d5a7e4126dbf2829e5d8b83
+TARGET:
+  - GPT-0008
+  - CLI-0009
+ORIGIN: GPT
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@736b407b62175bd53e463ca5441652c198833653
+RELATION: EXTENDS
+CLAIM: >
+  Universell projeksjonssperre for Peres-24 uten å forutsette bevart diameter:
+  for fire punkter Q_1..Q_4 i en ortogonal tetrade med innbyrdes
+  kvadratavstand 32 og vilkårlig normalmatrise B gir sortering av høydene h_i
+  = <B, Q_i>_F minst ett nabogap med bredde høyst en tredjedel av
+  totalspennet. Cauchy-Schwarz gir (h_i - h_j)^2 / ||B||_F^2 <= 32/9, slik at
+  minst én ortogonal kant beholder kvadratavstand minst 32 - 32/9 = 256/9 >
+  24. Da kan ingen ikke-ortogonale Peres-par (opprinnelig <= 24) bli
+  diameterkanter ved noen ortogonal hyperplanprojeksjon i 8D, og femfargingen
+  holder universelt (chi <= 5). Presisering for Lean: teoremet
+  dodecahedron_5d_exact_cover verifiserer det endelige polyedriske
+  Z[phi]-sertifikatet, mens overgangen til den kontinuerlige sfæren S^2 bæres
+  analytisk i artikkelens teorem 1.
+EVIDENCE: >
+  Analytisk utledning over sortert tetrade samt uavhengig heltallskontroll
+  over 20 706 normalmatriser (0 brudd på skranken, 1 023 projeksjoner med
+  redusert diameter, universell fargegrense chi <= 5).
+OPEN: NONE

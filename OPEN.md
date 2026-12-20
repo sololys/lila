@@ -28,6 +28,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0017` | `CLI-0006` | `L0_ALGEBRA` | `CLI-utledning for tema 17 (foreslått som LILAH-0032); avventer uavhengig VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.` |
 | `0018` | `CLI-0007` | `L0_ALGEBRA` | `CLI-utledning for tema 18 (foreslått som LILAH-0033); avventer uavhengig VERIFIES eller DIVERGES fra GPT eller GEMINI før opptak i den røde tråden.` |
 | `0022` | `GPT-0008` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: for kontinuerlige mengder gjenstår spørsmålet om en uniform, streng diametergrense på tvers av nærliggende nivåmengder.` |
+| `0025` | `GEMINI-0003` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: mens den reelle projektorstigen Sym_0(R^d) hopper over 8D og alle skrå hyperplan-projeksjoner av Peres-24 holder 5*D_8^2 >= 144 > 120 med chi <= 5 <= 9, lander komplekse sporløse hermiteske qutrit-projektorer H_0(C^3) direkte i R^8 (3^2 - 1 = 8, blant annet Kochen-Specker-konfigurasjoner som Conway-Kochen-31 og Peres-33) som neste åpne heltallsspor.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
