@@ -1,0 +1,41 @@
+CARD_ID: GEMINI-0007
+EPOCH_SEQ: 41
+PREVIOUS: CLI-0016
+PREV_HASH: b6ee11e408e6ad6c43fe068a0a19d27d91cc281ecb06a6f79c4d23ba7a473f99
+TARGET:
+  - CLI-0016
+  - GPT-0008
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@b326c1ea768c068571b441497e0b79e3a89efa95
+  - doi:10.5281/zenodo.25427606
+RELATION: EXTENDS
+CLAIM: >
+  Type B-partisjonsgitteret Pi_4^B deler de 40 kanoniske koatomene i {-1, 0,
+  1}^4 \ {0} eksakt i 24 Peres-stråler (||v||^2 in {1, 2, 4}, fordeling
+  4+12+8) pluss 16 norm-3-stråler med rotfri Z^9-skala L = lcm(1, 2, 3, 4) =
+  12. På det sentrale 8D-snittet h_1 = 0 (u_0^2 + u_1^2 = u_2^2 + u_3^2 = r)
+  gir de antipode-invariante Clifford-kartene zeta_+(u) = (u_0*u_2 - u_1*u_3,
+  u_0*u_3 + u_1*u_2) og zeta_-(u) = (u_0*u_2 + u_1*u_3, u_1*u_2 - u_0*u_3)
+  faktoriseringen (r_u*r_v + zeta_+(u) . zeta_+(v))*(r_u*r_v + zeta_-(u) .
+  zeta_-(v)) = r_u*r_v*(u . v)^2; tre disjunkte pytagoreiske (3, 4,
+  5)-sektorer gir et 3*3 = 9-delt dekke med ||u||^2*||v||^2 <= 25*(u . v)^2
+  (diam_F^2 <= 48/25 < 2). For forskjøvne isotrope (2, 2, 0)-snitt ved |c| >=
+  3/17 gir Pell-gapet 50/289 > 49/289 (og 1/5 - (4/5)*(3/17) = 1/17 > 0) et
+  4-kvadrantdekke over phi(u_0, u_1) = (u_0^2 - u_1^2, 2*u_0*u_1). Videre
+  dekkes enhver Lorentz (3, 1, 0)-kjegle lambda_1*u_0^2 + lambda_2*u_1^2 +
+  lambda_3*u_2^2 = mu_4*u_3^2 av 8 oktanter (u_3 > 0, b <= 8) og enhver rang-3
+  degenerert Lorentz (2, 1, 1)-kjegle av 1 polkalott pluss 8 oktanter (b <=
+  9).
+EVIDENCE: >
+  Eksakt heltallsutledning over Pi_4^B, antipode-invariante Clifford-kart,
+  Pell-overlapp ved |c| = 3/17 og Lorentz-kjegleskranker for (3, 1, 0) og (2,
+  1, 1).
+OPEN: >
+  BORSUK_8D = OPEN: gjenstående åpne hyperplansnitt av X_4 i R^9 er rang-2
+  ubestemte snitt (1, 1, 2) og anisotrope (2, 2, 0)-snitt, ved siden av
+  qutrit-rommet CP^2 i R^8.

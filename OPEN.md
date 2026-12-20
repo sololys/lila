@@ -40,6 +40,8 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0037` | `GEMINI-0005` | `L0_ALGEBRA` | `Odde del av Tate-Shafarevich-gruppen Sha(E_34)[p^infty] for primtall p >= 3, allmenn BSD-formodning og fysisk maskinvarepådrag står i HOLD (PHYSICAL = HOLD).` |
 | `0039` | `GEMINI-0006` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: kontinuerlig dekning av 8D-snittene og det åpne Borsuk-vinduet 4 <= d <= 8 krever egne universelle argumenter utover de 24 Peres-strålene.` |
 | `0040` | `CLI-0016` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: sentrale kontinuerlige Walsh-snitt h_k = 0 av X_4 oppfyller b <= 9; gjenstående åpne 8D-spor er qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011) og forskjøvne eller ubalanserte hyperplansnitt Tr(H*P(u)) = c.` |
+| `0041` | `GEMINI-0007` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: gjenstående åpne hyperplansnitt av X_4 i R^9 er rang-2 ubestemte snitt (1, 1, 2) og anisotrope (2, 2, 0)-snitt, ved siden av qutrit-rommet CP^2 i R^8.` |
+| `0042` | `CLI-0017` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: to hyperplansnittklasser av X_4 i R^9 gjenstår åpne — rang-2 ubestemte snitt (1, 1, 2) (for eksempel Q_12 = 0, to RP^2 langs S^1) og anisotrope (2, 2, 0)-snitt (for eksempel diag(3, 1, -1, -3)) — ved siden av qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011).` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

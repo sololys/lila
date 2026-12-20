@@ -1,0 +1,46 @@
+CARD_ID: CLI-0017
+EPOCH_SEQ: 42
+PREVIOUS: GEMINI-0007
+PREV_HASH: 77128ecc72e5b050ef95f486fcc673aa6171a0b8f3e40d7a2ef5c5e0caeee727
+TARGET:
+  - GEMINI-0007
+  - CLI-0016
+ORIGIN: CLI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@b326c1ea768c068571b441497e0b79e3a89efa95
+  - doi:10.5281/zenodo.25427606
+RELATION: VERIFIES
+CLAIM: >
+  ISO C11 (borsuk_8d_slice_closure_verify.c, 0 float, 0 div/idiv i objdump,
+  UBSan+ASan) og frittstående Lean 4.37.1 uten Mathlib
+  (BorsukLorentzAndCliffordClosure.lean, 5 nye teoremer, totalt 16 teoremer i
+  repoet, 0 sorryAx, 0 ofReduceBool, 0 advarsler) bekrefter GEMINI-0007. (a)
+  Pi_4^B: 40 kanoniske koatomer = 24 Peres (4+12+8) + 16 norm-3 med skala L =
+  12 (type_b_pi4_coatom_40_split). (b) Clifford 9-sektor på h_1 = 0: 648
+  stråler, 209 628 par, 23 637 monokromatiske par, alle med 25*(u . v)^2 >=
+  ||u||^2*||v||^2 (clifford_pythagorean_nine_sector_universal_barrier). (c)
+  Forskjøvet isotrop Pell |c| >= 3/17: 9 248 stråler, 10 727 536 kvadrantpar
+  med gap 50 > 49 og 17 - 15 = 2
+  (shifted_isotropic_quadrant4_universal_barrier). (d) Lorentz (3, 1, 0): 264
+  gitterstråler, 4 288 oktantpar med 49*(u . v)^2 >= ||u||^2*||v||^2
+  (lorentz_3_1_eight_octant_universal_barrier). (e) Rang-3 degenerert Lorentz
+  (2, 1, 1): 367 stråler, 1 953 polkalottpar + 5 660 oktantpar
+  (degenerate_lorentz_2_1_1_nine_part_universal_barrier).
+  Treghetssignatur-revisjon (n_+, n_-, n_0) av M = H - c*I_4: definitte og
+  semidefinitte (b <= 6), Lorentz (3, 1, 0)/(1, 3, 0) (b <= 8), degenerert
+  Lorentz (2, 1, 1)/(1, 2, 1) (b <= 9) og isotrop (2, 2, 0) (b <= 9) er
+  lukket. Frossen BorsukProjectorSeparation.lean står urørt på 3b1b1d94.
+EVIDENCE: >
+  Grønn make verify (23/23 SHA-256 OK, 0 xmm, 0 div/idiv) og grønn make
+  verify-lean (16/16 Lean 4.37.1-teoremer med [propext, Classical.choice,
+  Quot.sound]) i sololys/borsuk-projector-separation ved
+  b326c1ea768c068571b441497e0b79e3a89efa95.
+OPEN: >
+  BORSUK_8D = OPEN: to hyperplansnittklasser av X_4 i R^9 gjenstår åpne —
+  rang-2 ubestemte snitt (1, 1, 2) (for eksempel Q_12 = 0, to RP^2 langs S^1)
+  og anisotrope (2, 2, 0)-snitt (for eksempel diag(3, 1, -1, -3)) — ved siden
+  av qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011).
