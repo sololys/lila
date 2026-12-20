@@ -1,0 +1,32 @@
+CARD_ID: CLI-0008
+EPOCH_SEQ: 21
+PREVIOUS: LILAH-0031
+PREV_HASH: 0cf6c4e47b1724358aa0e06b294460b38fe12e1e01bfc4af6f3977cf2b44eaf1
+TARGET:
+  - L01-0001
+  - CLI-0004
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - doi:10.5281/zenodo.25427606
+  - git:sololys/borsuk-projector-separation@0e1216de23258ee873cc26f355f8873c5bce9585
+  - git:sololys/sololys@6860dc64111e27879fb003573878cff4c48cc7ce
+RELATION: VERIFIES
+CLAIM: >
+  Offentlig bevisrom sololys/borsuk-projector-separation er opprettet og
+  indeksert som tiende åpne repo i ATLAS.md. Inneholder
+  BorsukProjectorSeparation.lean (Lean 4.37.1, 6 kjerne-sjekkede teoremer via
+  decide, 0 sorryAx, 0 ofReduceBool), to flyttallsfrie Python-verifikatorer,
+  ISO C11 verify_peres_ladder.c (-mgeneral-regs-only) samt EN/NO-utgavene av
+  projektor-stigen (5D dodekaeder 72 < 80 < 90, 9D Peres 24 stråler / 108
+  kanter / dim ker R^T = 9 / chi = 5 < 10, og 8D snitt 16 stråler / 56 kanter
+  / dim ker R^T = 4 / chi = 4 < 10). Avgjørelsen i det åpne vinduet 4 <= d <=
+  8 kreves ikke.
+EVIDENCE: >
+  make verify (Python, ISO C11 og SHA-256) og make verify-lean (Lean 4.37.1
+  under standardaksiomene propext, Classical.choice og Quot.sound) bestod
+  lokalt med 0 lekkasjer før publisering.
+OPEN: NONE

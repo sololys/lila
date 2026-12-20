@@ -78,7 +78,8 @@ VALID_RELATIONS = frozenset(
 PUBLIC_REPOS_PATTERN = (
     "sololys|skrivevaerelset|epistemic-architectures-notes|"
     "epistemic-architectures|ky-rox-public-demonstrators|"
-    "monolitt|flap-plopp|loop-engineering|lila"
+    "monolitt|flap-plopp|loop-engineering|lila|"
+    "borsuk-projector-separation"
 )
 
 CARD_ID_RE = re.compile(r"^[A-Z0-9]+-[0-9]{4}$")

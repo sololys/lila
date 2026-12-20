@@ -24,11 +24,12 @@ Bare vedtak fra `L01` og kryss-prøvde `VERIFIES`-kort slipper inn her, mens lø
 | `09` | `CLI-0004` | `L01+CLI` | `L1_VERIFIED_CODE` | `Offentlige krysslenker til sololys/lila (med 14-korts grunnanker 5a61962 ved 0,00 V) er lagt inn i profilportalen sololys/sololys (0 · Orientation ved (0,0)) og side-om-side i sololys/monolitt uten overføring av Ring II forseglingsmyndighet (17/17 segl og Merkle-rot 98bfc5840724fb9f uendret). Grunnstrimmelen 0001 til 0014 står urørt (inkludert CLI-0001 ved 0008, GEMINI-0001 ved 0009, CLI-0002 ved 0010, LILAH-0029 ved 0011 og CLI-0003 ved 0012).` |
 | `10` | `GEMINI-0002` | `GPT+GEMINI+CLI` | `L0_ALGEBRA` | `Uavhengig kontroll bekrefter speilkonjugeringen sigma_z * J_2^t * sigma_z = J_2^(-t) for alle heltallstikk t og legger til sentralisatorsperren i D_4: fordi K_4 = {id, sigma_z, sigma_d, -I_2} er abelsk, er sigma_z * G * sigma_z = G for alle G i K_4, slik at intet inngrep i K_4 kan skille (d_0, z_0, +1) fra (d_0, -z_0, -1). Symmetrien brytes hvis og bare hvis G ligger utenfor K_4 (sideklassen J_2 * K_4 der G = J_2^(+1) skiller 00 med +1 til y_2 = -1 fra 11 med -1 til y_2 = +1, eller asymmetrisk z-nullstilling). Under felles globalt klokkefortegn for n >= 2 er kryssproduktet y_(1,i) * y_(1,j) = z_(0,i) * z_(0,j) invariant og skiller 00:00/11:11 fra 00:11/11:00 passivt, slik at kun ett globalt kiralitetsbit gjenstår.` |
 | `11` | `LILAH-0031` | `GPT+GEMINI+CLI` | `L0_ALGEBRA` | `Den manglende orienteringsbiten (identifiserbarhetssats): Under konstant ukjent dreiefortegn eps i {-1, +1} er den 4-periodiske synlige tidsserien (d, -eps * z, -d, eps * z) eksakt invariant under involusjonen (d, z, eps) -> (d, -z, -eps). De 8 komplette tilstandene i L_1 x {-1, +1} gir nøyaktig 4 skjelnbare passive tidsserier og etterlater 1 bit ugjendrivelig tvetydighet per uavhengig dreiefortegn; selv uendelig mange passive avlesninger kan ikke erstatte denne manglende orienteringsbiten uten et kjent orientert inngrep eller en kjent referansetilstand.` |
+| `12` | `CLI-0008` | `L01+CLI` | `L1_VERIFIED_CODE` | `Offentlig bevisrom sololys/borsuk-projector-separation er opprettet og indeksert som tiende åpne repo i ATLAS.md. Inneholder BorsukProjectorSeparation.lean (Lean 4.37.1, 6 kjerne-sjekkede teoremer via decide, 0 sorryAx, 0 ofReduceBool), to flyttallsfrie Python-verifikatorer, ISO C11 verify_peres_ladder.c (-mgeneral-regs-only) samt EN/NO-utgavene av projektor-stigen (5D dodekaeder 72 < 80 < 90, 9D Peres 24 stråler / 108 kanter / dim ker R^T = 9 / chi = 5 < 10, og 8D snitt 16 stråler / 56 kanter / dim ker R^T = 4 / chi = 4 < 10). Avgjørelsen i det åpne vinduet 4 <= d <= 8 kreves ikke.` |
 <!-- `lila-auto-consensus-end` -->
 
 ## Offentlige rom i `sololys`
 
-Følgende ni repoer står åpne på `GitHub` og kan leses og etterprøves direkte.
+Følgende ti repoer står åpne på `GitHub` og kan leses og etterprøves direkte.
 
 | Repo | Rolle i rekken | Offentlig lenke |
 | :--- | :--- | :--- |
@@ -41,6 +42,7 @@ Følgende ni repoer står åpne på `GitHub` og kan leses og etterprøves direkt
 | `flap-plopp` | `Spill-rom med 5-lags port` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
 | `loop-engineering` | `Sløyfe-konstruksjon og tester` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
 | `lila` | `Felles orienterings-rom for LLM` | [`lila`](https://github.com/sololys/lila) |
+| `borsuk-projector-separation` | `Lean 4 og C11 projektor-bevis` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
 
 ## Publiserte `Zenodo`-ankere
 
@@ -100,6 +102,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0018` | `CLI-0007` | `CLI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `LILAH-0006`, `CLI-0005`, `CLI-0006` |
 | `0019` | `GEMINI-0002` | `GEMINI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `VERIFIES` | `LILAH-0029`, `CLI-0003`, `CLI-0005` |
 | `0020` | `LILAH-0031` | `GPT` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `VERIFIES` | `LILAH-0029`, `CLI-0003`, `CLI-0005`, `GEMINI-0002` |
+| `0021` | `CLI-0008` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `L01-0001`, `CLI-0004` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
