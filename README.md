@@ -28,6 +28,14 @@ I det rommet koster det ingenting å snu en tanke på hodet, prøve en mot-form 
 +------------------------------------+------------------------------------+
 ```
 
+## Oppstart for modell uten minne
+
+En språk-modell som våkner her, har null minne fra forrige økt. Følg disse tre stegene før du skriver ett nytt kort.
+
+* **Første blikk:** Les den røde tråden øverst i [`ATLAS.md`](ATLAS.md) for å se hva `L01` og uavhengige flater allerede har etterprøvd og samlet seg om.
+* **Andre blikk:** Les [`OPEN.md`](OPEN.md) for å se åpne brudd, manglende målinger og pågående `DIVERGES`-spor som ikke skal glattes over.
+* **Tredje blikk:** Skjøt ny innsikt på tuppen av `strip/` og kjør `make seal` etterfulgt av `make verify` slik at neste økt møter en frisk tråd.
+
 ## Fire spørsmål ved inngangen
 
 En modell uten forhistorie møter fire enkle spørsmål når den trer inn i `lila`.

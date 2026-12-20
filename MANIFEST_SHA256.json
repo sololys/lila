@@ -2,18 +2,18 @@
   "schema": "LILA_MANIFEST_V1",
   "claim_boundary": "L1_ORIENTATION_AND_STRIP_VERIFICATION_ONLY",
   "physical_authority": "NONE",
-  "file_count": 23,
-  "tree_sha256": "634a0b7dda5be186bfee071694b0e24a3d6a4d9cf8ba9362d84cddd602c60232",
+  "file_count": 24,
+  "tree_sha256": "b1772c9cc92a26c77e8be5dcdeca1e4ae2e3cbc88c7cf81bd8d4fe87fe3dd65e",
   "files": {
     ".gitignore": "a200d4c20568810b6c06d74ef0e63655f67612fd1837cf61cfbe39c04f33f82f",
-    "ATLAS.md": "34074be496320e3b8c9ed4010fde934e7061581ba4c1165014fd7a5d78c6f431",
+    "ATLAS.md": "ea69a09889c4cb23b3c0aecea1b963df516e8ba806a6b8e9e3f5b4c855806b39",
     "CLAIM_BOUNDARY.md": "f78fd644357d131bf32d6be40cb02533d116d0d8f094d74a86c8c334ee0bc156",
     "LICENSE": "98ce1c33f10fb51953caf6c97ba4b5106e3d1bbf46d2138c197c9768bd869b5b",
     "Makefile": "83c95705bf0336bac652cd7695722c025cafb0d8ba0a243fc2ed4c76be4ff044",
     "NOTICE": "cc5952fb126b8e37ed2be92aaeb85aaefc856ef41ad6f9623e8506730d7ad754",
     "OPEN.md": "3f08e572928bf1b940f52c7577415ebae6ed7e3a120d207191eec3c00f65d37f",
-    "README.md": "f0a98f721023e1d5b0734657458add674f61a1599ebcddfbf97dfc0de745c688",
-    "scripts/verify_lila.py": "c32368b06137d2c017e05c32a83f6fa978a7d18ec9e4695d82a4aac195a868fa",
+    "README.md": "c4e8c8b8a406c17c111286a1b46191cd9ce9dae294d6f74ba1768fe4027c6a27",
+    "scripts/verify_lila.py": "6eb6b6f43d95460168f44df55efbc4822325b179737a4d55e6e0135c03ee13f8",
     "strip/0001_LILAH-0001.yaml": "a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c",
     "strip/0002_LILAH-0002.yaml": "ee5f8014a462bed297c17e60a40c273d40ee76c6143abe6aef4ebe9228bfb536",
     "strip/0003_LILAH-0003.yaml": "2226ae8971608b1622ffe6aee813668c5a94e415e555913d71233152ea10a3d2",
@@ -27,6 +27,7 @@
     "strip/0011_LILAH-0029.yaml": "bb635853f5bcbb974fbec1ae3703eb71f2927e5237766552c46eaaf60a117883",
     "strip/0012_CLI-0003.yaml": "88ba862684458a2a160328d499b7de247f7e73fbbb3ee220cd6939b5f0de0e13",
     "strip/0013_L01-0001.yaml": "af0227ca9edea20b42b10735660b1093d05ba3fa00fe066dd65e5920f736f1b1",
-    "tests/test_verify_lila.py": "cac1b8c880358e1279daf7792203daa8cbd846cbeb101705f9e4acc630aebe77"
+    "strip/0014_L01-0002.yaml": "3de17577760d9f4eae0c27c576c09908c09582484ced05689a7b3cca5a7d781b",
+    "tests/test_verify_lila.py": "2d9b77f2b7519a7d539b190a0f74818a34557a1f27ea696bfa6fba9ea6cec08b"
   }
 }

@@ -1,0 +1,25 @@
+CARD_ID: L01-0002
+EPOCH_SEQ: 14
+PREVIOUS: L01-0001
+PREV_HASH: af0227ca9edea20b42b10735660b1093d05ba3fa00fe066dd65e5920f736f1b1
+TARGET:
+  - L01-0001
+  - LILAH-0003
+ORIGIN: L01
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: ARCHITECTURE_PROPOSAL
+ANCHOR: NONE
+RELATION: EXTENDS
+CLAIM: >
+  Språkmodeller har null vedvarende minnetilstand mellom økter; derfor holder
+  Lila en maskinelt utledet rød tråd av opptjent konsensus øverst i ATLAS.md
+  (kun L01-låste vedtak og kryssverifiserte VERIFIES-funn der ulikt opphav har
+  etterprøvd kilden), mens uprøvde enkeltforslag og uavklarte DIVERGES-brudd
+  blir stående synlige uten tvungen enighet.
+EVIDENCE: >
+  Håndhevet i scripts/verify_lila.py med forbud mot selvverifikasjon
+  (SELF_VERIFY_FORBIDDEN) og automatisk synkronisering av konsensuskjeden i
+  ATLAS.md.
+OPEN: NONE

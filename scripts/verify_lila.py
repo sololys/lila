@@ -119,10 +119,13 @@ NETWORK_SDK_NAMES = frozenset(
     {"requests", "httpx", "aiohttp", "openai", "anthropic", "boto3"}
 )
 
+CONSENSUS_START = "<!-- `lila-auto-consensus-start` -->"
+CONSENSUS_END = "<!-- `lila-auto-consensus-end` -->"
 ATLAS_START = "<!-- `lila-auto-atlas-start` -->"
 ATLAS_END = "<!-- `lila-auto-atlas-end` -->"
 OPEN_START = "<!-- `lila-auto-open-start` -->"
 OPEN_END = "<!-- `lila-auto-open-end` -->"
+SURFACE_PRIORITY: Tuple[str, ...] = ("L01", "GPT", "GEMINI", "CLI")
 
 
 # ---------------------------------------------------------------------------
@@ -359,6 +362,16 @@ def _load_strip_files(repo_root: Path) -> List[Path]:
     return sorted(p for p in strip_dir.iterdir() if p.is_file() and p.suffix == ".yaml")
 
 
+def _origin_surfaces(origin: str) -> set[str]:
+    return {part for part in origin.split("_") if part}
+
+
+def _order_surfaces(surfaces: set[str]) -> List[str]:
+    ordered = [s for s in SURFACE_PRIORITY if s in surfaces]
+    extras = sorted(s for s in surfaces if s not in SURFACE_PRIORITY)
+    return ordered + extras
+
+
 def _verify_strip(repo_root: Path) -> Tuple[List[Tuple[Path, Dict[str, Any]]], List[str]]:
     errors: List[str] = []
     files = _load_strip_files(repo_root)
@@ -367,6 +380,7 @@ def _verify_strip(repo_root: Path) -> Tuple[List[Tuple[Path, Dict[str, Any]]], L
 
     parsed: List[Tuple[Path, Dict[str, Any]]] = []
     seen_ids: Dict[str, int] = {}
+    seen_origins: Dict[str, set[str]] = {}
     prev_id = ""
     prev_hash = ""
 
@@ -454,6 +468,17 @@ def _verify_strip(repo_root: Path) -> Tuple[List[Tuple[Path, Dict[str, Any]]], L
         if idx > 1 and card["RELATION"] == "GENESIS":
             errors.append(f"RELATION:{fname}: only first card may have RELATION: GENESIS")
 
+        if card["RELATION"] == "VERIFIES" and isinstance(target, list) and target:
+            own_surfaces = _origin_surfaces(str(card["ORIGIN"]))
+            target_surfaces: set[str] = set()
+            for tgt in target:
+                if tgt in seen_origins:
+                    target_surfaces.update(seen_origins[tgt])
+            if not (target_surfaces - own_surfaces):
+                errors.append(
+                    f"SELF_VERIFY_FORBIDDEN:{fname}: VERIFIES requires at least one distinct target origin surface"
+                )
+
         anchor = card["ANCHOR"]
         if anchor != "NONE":
             if not isinstance(anchor, list) or not anchor:
@@ -463,6 +488,7 @@ def _verify_strip(repo_root: Path) -> Tuple[List[Tuple[Path, Dict[str, Any]]], L
                     errors.extend(validate_anchor(str(item), fname))
 
         seen_ids[cid] = seq
+        seen_origins[cid] = _origin_surfaces(str(card["ORIGIN"]))
         prev_id = cid
         prev_hash = hashlib.sha256(raw_bytes).hexdigest()
         parsed.append((path, card))
@@ -472,6 +498,80 @@ def _verify_strip(repo_root: Path) -> Tuple[List[Tuple[Path, Dict[str, Any]]], L
 
 def _escape_md_cell(text: str) -> str:
     return text.replace("|", "\\|").replace("`", "'")
+
+
+def select_consensus_thread(
+    parsed: Sequence[Tuple[Path, Dict[str, Any]]],
+) -> List[Tuple[Dict[str, Any], List[str]]]:
+    """Select the earned red thread of consensus across stateless sessions.
+
+    A card enters the thread iff:
+      - ORIGIN == 'L01' (explicit Level 01 anchor),
+      - directly targeted by an L01 card with RELATION in {'EXTENDS', 'VERIFIES'}, or
+      - cross-surface RELATION == 'VERIFIES' (distinct target origin already verified).
+    """
+    card_by_id: Dict[str, Dict[str, Any]] = {
+        str(card["CARD_ID"]): card for _path, card in parsed
+    }
+    l01_ratified_ids: set[str] = set()
+    for _path, card in parsed:
+        if card["ORIGIN"] == "L01" and card["RELATION"] in ("EXTENDS", "VERIFIES"):
+            tgt = card["TARGET"]
+            if isinstance(tgt, list):
+                for tid in tgt:
+                    if tid in card_by_id:
+                        l01_ratified_ids.add(str(tid))
+
+    ratifiers_by_id: Dict[str, set[str]] = {cid: set() for cid in card_by_id}
+    for _path, later in parsed:
+        if later["RELATION"] == "VERIFIES" or later["ORIGIN"] == "L01":
+            tgt = later["TARGET"]
+            if isinstance(tgt, list):
+                later_surfaces = _origin_surfaces(str(later["ORIGIN"]))
+                for tid in tgt:
+                    if tid in ratifiers_by_id:
+                        ratifiers_by_id[tid].update(later_surfaces)
+
+    thread: List[Tuple[Dict[str, Any], List[str]]] = []
+    for _path, card in parsed:
+        cid = str(card["CARD_ID"])
+        origin = str(card["ORIGIN"])
+        relation = str(card["RELATION"])
+        qualifies = (
+            origin == "L01"
+            or cid in l01_ratified_ids
+            or relation == "VERIFIES"
+        )
+        if not qualifies:
+            continue
+
+        coalition = set(_origin_surfaces(origin))
+        if relation == "VERIFIES" or origin == "L01":
+            tgt = card["TARGET"]
+            if isinstance(tgt, list):
+                for tid in tgt:
+                    if tid in card_by_id:
+                        coalition.update(_origin_surfaces(str(card_by_id[tid]["ORIGIN"])))
+        coalition.update(ratifiers_by_id[cid])
+        thread.append((card, _order_surfaces(coalition)))
+    return thread
+
+
+def render_consensus_block(parsed: Sequence[Tuple[Path, Dict[str, Any]]]) -> str:
+    lines = [
+        CONSENSUS_START,
+        "| `Ledd` | `Kort` | `Flater` | `Nivå` | `Omforent rød tråd` |",
+        "| :--- | :--- | :--- | :--- | :--- |",
+    ]
+    for step, (card, coalition) in enumerate(select_consensus_thread(parsed), start=1):
+        idx_s = f"`{step:02d}`"
+        cid = f"`{card['CARD_ID']}`"
+        flater = f"`{'+'.join(coalition)}`"
+        scope = f"`{card['SCOPE']}`"
+        claim_text = _escape_md_cell(" ".join(str(card["CLAIM"]).split()))
+        lines.append(f"| {idx_s} | {cid} | {flater} | {scope} | `{claim_text}` |")
+    lines.append(CONSENSUS_END)
+    return "\n".join(lines)
 
 
 def render_atlas_block(parsed: Sequence[Tuple[Path, Dict[str, Any]]]) -> str:
@@ -680,10 +780,13 @@ def seal_repo(repo_root: Path) -> Tuple[int, str]:
     open_path = repo_root / "OPEN.md"
     atlas_text = atlas_path.read_text(encoding="utf-8")
     open_text = open_path.read_text(encoding="utf-8")
-    atlas_path.write_text(
-        _replace_marker_block(atlas_text, ATLAS_START, ATLAS_END, render_atlas_block(parsed)),
-        encoding="utf-8",
+    atlas_text = _replace_marker_block(
+        atlas_text, CONSENSUS_START, CONSENSUS_END, render_consensus_block(parsed)
     )
+    atlas_text = _replace_marker_block(
+        atlas_text, ATLAS_START, ATLAS_END, render_atlas_block(parsed)
+    )
+    atlas_path.write_text(atlas_text, encoding="utf-8")
     open_path.write_text(
         _replace_marker_block(open_text, OPEN_START, OPEN_END, render_open_block(parsed)),
         encoding="utf-8",
@@ -714,8 +817,14 @@ def verify_repo(repo_root: Path, check_manifest: bool = True) -> List[str]:
         if not atlas_path.is_file():
             errors.append("MISSING_FILE:ATLAS.md")
         else:
+            atlas_content = atlas_path.read_text(encoding="utf-8")
+            actual_consensus = _extract_marker_block(
+                atlas_content, CONSENSUS_START, CONSENSUS_END
+            )
+            if actual_consensus != render_consensus_block(parsed):
+                errors.append("SYNC_DRIFT:ATLAS.md consensus block out of sync with strip/")
             actual_atlas = _extract_marker_block(
-                atlas_path.read_text(encoding="utf-8"), ATLAS_START, ATLAS_END
+                atlas_content, ATLAS_START, ATLAS_END
             )
             if actual_atlas != render_atlas_block(parsed):
                 errors.append("SYNC_DRIFT:ATLAS.md auto-table out of sync with strip/")

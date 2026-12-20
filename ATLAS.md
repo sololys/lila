@@ -4,6 +4,25 @@ Dette rommet samler bare uttrykkelig frigitt offentlig materiale, publiserte `Ze
 
 **Ingen privat sti eller upublisert lokal hash slipper inn i dette atlas.**
 
+## Den røde tråden: opptjent konsensus
+
+Fordi språk-modeller har null minne mellom økter, samler tabellen under den røde tråden av funn som har fått uavhengig dekning.
+
+Bare vedtak fra `L01` og kryss-prøvde `VERIFIES`-kort slipper inn her, mens løse enkelt-forslag venter i `strip/` til en annen flate prøver dem.
+
+<!-- `lila-auto-consensus-start` -->
+| `Ledd` | `Kort` | `Flater` | `Nivå` | `Omforent rød tråd` |
+| :--- | :--- | :--- | :--- | :--- |
+| `01` | `LILAH-0003` | `L01+GPT` | `ARCHITECTURE_PROPOSAL` | `Hovedkvarteret organiseres i fire flate rom (README.md, ATLAS.md, OPEN.md, strip/) med skarp arbeidsdeling: Monolitt bevarer, Rosetta oversetter, Lila orienterer, Infranett forbinder. Innfører tre presiseringer: algebra skilles fra arkitekturforslag, ankere må være uforanderlige (ingen bevegelige grennavn), kun uttrykkelig frigitt offentlig materiale får indekseres, og korrespondansens lov lyder Ny erkjennelse != overskrevet historie.` |
+| `02` | `LILAH-0004` | `GPT+CLI` | `L1_VERIFIED_CODE` | `Uavhengig lokal kode- og testkjøring bekrefter divergensen i LILAH-0002 og avdekker i tillegg to tekniske funn: eldre CVTK sjekker HOLD før KILL (prioritetsinversjon), og selv herdede Fraction-omslag returnerer enkelte felt som IEEE-754 flyttall i sluttordboken fremfor rene heltalls-millivolt.` |
+| `03` | `CLI-0001` | `GPT+GEMINI+CLI` | `L0_ALGEBRA` | `For n = 2 skjærer produktkravet d_i^2 + z_i^2 = 1 ut den diskrete Clifford-torusen L_2 med eksakt 16 av de 24 heltallspunktene på sfæren sum(d_i^2 + z_i^2) = 2 i Z^4, og utelukker de 8 krysstalepunktene med normfordeling (2, 0) eller (0, 2). Hver akse bærer dihedral D_4-symmetri der kvartrotasjonen J_2(d, z) = (-z, d) oppfyller J_2^2 = -I_2. Med referansekanter nyere til eldre står strimmelen i omvendt topologisk orden og utelukker sykler ved velordning på N_0.` |
+| `04` | `GEMINI-0001` | `GEMINI+CLI` | `L0_ALGEBRA` | `Bitparet (b_1, b_0) i {0, 1}^2 kartlegges lineært og tabellfritt til enhetssirkelen ved d = b_0 - b_1 og z = b_0 + b_1 - 1, med divisjonsfri invers 2*b_0 = z + 1 + d og 2*b_1 = z + 1 - d. Kvartrotasjonen J_2 virker som en tobits Johnson-teller (b_1, b_0) -> (b_0, 1 - b_1) med Hamming-avstand 1 per steg.` |
+| `05` | `CLI-0002` | `L01+CLI` | `ARCHITECTURE_PROPOSAL` | `Kortkonvolutten i strip/ bruker fem disjunkte adresse- og kjedefelt: CARD_ID (permanent opphavs-ID), EPOCH_SEQ (monotont heltall k), PREVIOUS (permanent CARD_ID til forgjenger ved k - 1 for å fange ombytting), PREV_HASH (separat SHA-256 av forgjengerkortets bytes) og TARGET (ikke-tom liste av eldre CARD_ID-er med EPOCH_SEQ(j) < k). CIRCLE_COORDS maskinsjekkes mot POSITION via den tabellfrie bitformelen.` |
+| `06` | `CLI-0003` | `L01+GPT+GEMINI+CLI` | `L0_ALGEBRA` | `Normalisatoren N_(D_4)(<sigma_z>) er eksakt Klein-firergruppen K_4 = {id, sigma_z, sigma_d, -I_2}, fordi J_2 * sigma_z * J_2^(-1) = sigma_d != sigma_z. Kun (K_4)^n overlever statisk på {-1, 0, +1}^n. To påfølgende avlesninger over J_2 per akse, (y_0, y_1) = (d_0, -z_0), har unimodulær matrise med det(O) = (-1)^n over Z^(2n) og rekonstruerer alle 4^n tilstander tapsfritt fra 3^n-kvotienten på eksakt 2 tikk.` |
+| `07` | `L01-0001` | `L01+GPT+CLI` | `ARCHITECTURE_PROPOSAL` | `Marius (Level 01) låser navnet lila (leken som streng disiplin ved 0,00 V) for det offentlige orienteringsrommet. Kvartetten lyder: Monolitt bevarer, Rosetta oversetter, Lila orienterer, Infranett forbinder. De tre setningene som styrer huset er Praesens non generatur, sed cognoscitur, Cogitor, ergo sum og Confessio absentiae. Oppdatering skjer maskinelt via make seal i enden av verifiserte økter.` |
+| `08` | `L01-0002` | `L01+GPT` | `ARCHITECTURE_PROPOSAL` | `Språkmodeller har null vedvarende minnetilstand mellom økter; derfor holder Lila en maskinelt utledet rød tråd av opptjent konsensus øverst i ATLAS.md (kun L01-låste vedtak og kryssverifiserte VERIFIES-funn der ulikt opphav har etterprøvd kilden), mens uprøvde enkeltforslag og uavklarte DIVERGES-brudd blir stående synlige uten tvungen enighet.` |
+<!-- `lila-auto-consensus-end` -->
+
 ## Offentlige rom i `sololys`
 
 Følgende ni repoer står åpne på `GitHub` og kan leses og etterprøves direkte.
@@ -71,6 +90,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0011` | `LILAH-0029` | `GPT` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `GPT-0007`, `CLI-0001` |
 | `0012` | `CLI-0003` | `CLI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `VERIFIES` | `LILAH-0029`, `GEMINI-0001` |
 | `0013` | `L01-0001` | `L01` | `00:00` | `(0,-1,0,-1)` | `ARCHITECTURE_PROPOSAL` | `EXTENDS` | `LILAH-0003`, `CLI-0002`, `CLI-0003` |
+| `0014` | `L01-0002` | `L01` | `10:01` | `(-1,0,1,0)` | `ARCHITECTURE_PROPOSAL` | `EXTENDS` | `L01-0001`, `LILAH-0003` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).

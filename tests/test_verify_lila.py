@@ -168,6 +168,108 @@ class TestLiveRepoAndFaultInjection(unittest.TestCase):
         )
         self.assertEqual(c2["PREV_HASH"], hashlib.sha256(c1_bytes).hexdigest())
 
+    def test_self_verification_same_origin_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._copy_repo(root)
+            prev_path = root / "strip" / "0014_L01-0002.yaml"
+            prev_hash = hashlib.sha256(prev_path.read_bytes()).hexdigest()
+            card = {
+                "CARD_ID": "CLI-0099",
+                "EPOCH_SEQ": 15,
+                "PREVIOUS": "L01-0002",
+                "PREV_HASH": prev_hash,
+                "TARGET": ["CLI-0002"],
+                "ORIGIN": "CLI",
+                "POSITION": "10:01",
+                "CIRCLE_COORDS": [-1, 0, 1, 0],
+                "ROOT": "ARCHITECTURE",
+                "SCOPE": "L1_VERIFIED_CODE",
+                "ANCHOR": "NONE",
+                "RELATION": "VERIFIES",
+                "CLAIM": "Selvverifikasjon skal avvises.",
+                "EVIDENCE": "Syntetisk feiltest.",
+                "OPEN": "NONE",
+            }
+            (root / "strip" / "0015_CLI-0099.yaml").write_text(
+                vl.format_card_yaml(card), encoding="utf-8"
+            )
+            errs = vl.verify_repo(root, check_manifest=False)
+            self.assertTrue(any(e.startswith("SELF_VERIFY_FORBIDDEN:") for e in errs), errs)
+
+    def test_unverified_single_surface_card_excluded_from_consensus_thread(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._copy_repo(root)
+            prev_path = root / "strip" / "0014_L01-0002.yaml"
+            prev_hash = hashlib.sha256(prev_path.read_bytes()).hexdigest()
+            proposal = {
+                "CARD_ID": "GPT-0098",
+                "EPOCH_SEQ": 15,
+                "PREVIOUS": "L01-0002",
+                "PREV_HASH": prev_hash,
+                "TARGET": ["L01-0002"],
+                "ORIGIN": "GPT",
+                "POSITION": "01:10",
+                "CIRCLE_COORDS": [1, 0, -1, 0],
+                "ROOT": "EXPLORATION",
+                "SCOPE": "HOLD_HYPOTHESIS",
+                "ANCHOR": "NONE",
+                "RELATION": "EXTENDS",
+                "CLAIM": "Enkeltforslag uten uavhengig kontroll.",
+                "EVIDENCE": "Ingen kryssprove enda.",
+                "OPEN": "Venter paa uavhengig prove.",
+            }
+            p_path = root / "strip" / "0015_GPT-0098.yaml"
+            p_path.write_text(vl.format_card_yaml(proposal), encoding="utf-8")
+            parsed, errs = vl._verify_strip(root)
+            self.assertEqual(errs, [])
+            thread_ids = [str(c["CARD_ID"]) for c, _ in vl.select_consensus_thread(parsed)]
+            self.assertNotIn("GPT-0098", thread_ids)
+
+            verifier = {
+                "CARD_ID": "CLI-0099",
+                "EPOCH_SEQ": 16,
+                "PREVIOUS": "GPT-0098",
+                "PREV_HASH": hashlib.sha256(p_path.read_bytes()).hexdigest(),
+                "TARGET": ["GPT-0098"],
+                "ORIGIN": "CLI",
+                "POSITION": "10:01",
+                "CIRCLE_COORDS": [-1, 0, 1, 0],
+                "ROOT": "EXPLORATION",
+                "SCOPE": "L1_VERIFIED_CODE",
+                "ANCHOR": "NONE",
+                "RELATION": "VERIFIES",
+                "CLAIM": "Uavhengig kontroll bekrefter forslaget.",
+                "EVIDENCE": "Syntetisk kryssprove OK.",
+                "OPEN": "NONE",
+            }
+            (root / "strip" / "0016_CLI-0099.yaml").write_text(
+                vl.format_card_yaml(verifier), encoding="utf-8"
+            )
+            parsed2, errs2 = vl._verify_strip(root)
+            self.assertEqual(errs2, [])
+            thread2 = {str(c["CARD_ID"]): flater for c, flater in vl.select_consensus_thread(parsed2)}
+            self.assertNotIn("GPT-0098", thread2)
+            self.assertIn("CLI-0099", thread2)
+            self.assertEqual(thread2["CLI-0099"], ["GPT", "CLI"])
+
+    def test_consensus_block_drift_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._copy_repo(root)
+            atlas = root / "ATLAS.md"
+            text = atlas.read_text(encoding="utf-8")
+            atlas.write_text(
+                text.replace("`Ledd`", "`Feil`", 1),
+                encoding="utf-8",
+            )
+            errs = vl.verify_repo(root, check_manifest=False)
+            self.assertTrue(
+                any("consensus block out of sync" in e for e in errs),
+                errs,
+            )
+
 
 if __name__ == "__main__":
     unittest.main()
