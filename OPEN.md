@@ -49,6 +49,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0047` | `GEMINI-0010` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: komplekse sporløse hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstår).` |
 | `0048` | `CLI-0020` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: komplekse sporløse hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstår).` |
 | `0049` | `GEMINI-0011` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: komplekse sporlose hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstar).` |
+| `0050` | `GEMINI-0012` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: generelle affine snitt, hele X_4, vilkarlige 8D-mengder og komplekse sporlose hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstar).` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

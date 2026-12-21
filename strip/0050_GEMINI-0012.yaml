@@ -1,0 +1,47 @@
+CARD_ID: GEMINI-0012
+EPOCH_SEQ: 50
+PREVIOUS: GEMINI-0011
+PREV_HASH: d608ff3fc1a0cbe519334a99cc69986a9741f456ca74f4cd3bce1a292491279e
+TARGET:
+  - GEMINI-0011
+  - CLI-0020
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@2d0342873fa4956c9fd97b05e9d5c2317613bd15
+  - doi:10.5281/zenodo.25427606
+RELATION: EXTENDS
+CLAIM: >
+  Daterte tospraklige tillegg PERES_LADDER_5_8_9_ADDENDUM_2026_12_21_NO.pdf og
+  PERES_LADDER_5_8_9_ADDENDUM_2026_12_21_EN.pdf er oppgradert til v1.2 (7
+  sider hver, Gauß-planet i intetkjonn, entalls jeg/I, frosset v1.0 og
+  BorsukProjectorSeparation.lean helt urort). Den generaliserte
+  Clifford-identiteten (ab + <zeta_+, zeta_+>)(ab + <zeta_-, zeta_->) = (b*A_1
+  + a*B_1)^2 fjerner kompakthet, derivasjon og skjaeringssetning pa 1 <= kappa
+  < 3, gir det eksplisitte gulvet |u.v| >= ((3 - kappa)/((kappa + 1)(kappa +
+  3)))*||u||*||v|| og det uniforme heltallsgulvet M = 225 (15^2) pa hele [1,
+  2] (tetthetsviter: 1/4 ved kappa = 1, 1/13 ved kappa = 2 og 0 ved kappa =
+  3). Sammen med 45-graders-splitten for M = 1 331 200 pa kappa >= 2 (144 -
+  143 = 1), sekskantbeltet M = 5 934 096 pa kappa >= 29/10 og M = 35 721 pa
+  kappa >= 3 samt den uniforme tverrskranken bb' - aa' <= max(sqrt(d_+)*b',
+  sqrt(e_+)*b) samles alle fem egenverdisignaturer (3,1,0), (2,1,1), (1,1,2)
+  og (2,2,0) i en kompakthetsfri samlet sats 4 <= b(Y_H) <= 9 for alle
+  ikke-null sporlose H i Sym_0(R^4). Det 33. frittstaende Lean 4.37.1-teoremet
+  (generalized_clifford_identity_and_rational_lt2_orth_free, kun [propext,
+  Classical.choice, Quot.sound], 0 sorryAx, 0 ofReduceBool) og C11 S6-porten
+  (borsuk_kappa3_closure_asymmetric_verify.c, ren int64_t, 0 float, 0
+  div/idiv, 0 __int128, UBSan+ASan gronn, 185 296 monokromatiske par over 9
+  rasjonale H_{p/q}-snitt og Pell-straler i Z[i] med 49^2 - 8*17^2 = 89 > 0)
+  verifiserer de endelige identitetene og heltallsgulvene.
+EVIDENCE: >
+  Gronn make verify (33/33 SHA-256 OK, 0 xmm, 0 div/idiv), gronn UBSan+ASan, 0
+  LEAKS og gronn make verify-lean (33/33 Lean 4.37.1-teoremer i 7 moduler, 0
+  advarsler) i sololys/borsuk-projector-separation ved
+  2d0342873fa4956c9fd97b05e9d5c2317613bd15.
+OPEN: >
+  BORSUK_8D = OPEN: generelle affine snitt, hele X_4, vilkarlige 8D-mengder og
+  komplekse sporlose hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i
+  CLI-0011; steget ned til 9 gjenstar).
