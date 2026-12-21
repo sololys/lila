@@ -2,16 +2,16 @@
   "schema": "LILA_MANIFEST_V1",
   "claim_boundary": "L1_ORIENTATION_AND_STRIP_VERIFICATION_ONLY",
   "physical_authority": "NONE",
-  "file_count": 63,
-  "tree_sha256": "a5c84d83a7139211af8213b7d41d4cdc8c6a5f231ddb6fa7d91c71b3bf4adc85",
+  "file_count": 64,
+  "tree_sha256": "55619e280c21dcec043d31fa4d17f2dc036dce64acbba633050811464950aefe",
   "files": {
     ".gitignore": "a200d4c20568810b6c06d74ef0e63655f67612fd1837cf61cfbe39c04f33f82f",
-    "ATLAS.md": "fe0a0f58ba9f0fad6d0725692401cbae03d135cd8f6968390b1a39f9e0a1964f",
+    "ATLAS.md": "f77692a8f002fd5d69591508f282df4e8bb4855fa5c217f02268aa531e249b47",
     "CLAIM_BOUNDARY.md": "f78fd644357d131bf32d6be40cb02533d116d0d8f094d74a86c8c334ee0bc156",
     "LICENSE": "98ce1c33f10fb51953caf6c97ba4b5106e3d1bbf46d2138c197c9768bd869b5b",
     "Makefile": "83c95705bf0336bac652cd7695722c025cafb0d8ba0a243fc2ed4c76be4ff044",
     "NOTICE": "cc5952fb126b8e37ed2be92aaeb85aaefc856ef41ad6f9623e8506730d7ad754",
-    "OPEN.md": "c76628a3f83ab8e8e0e825bab0fbe669c30b880819753b8bab95b72430b366f3",
+    "OPEN.md": "ef45722484b60e044560fc456fc3911398b55f5f1f4adfa7770aa977c5bca9db",
     "README.md": "c4e8c8b8a406c17c111286a1b46191cd9ce9dae294d6f74ba1768fe4027c6a27",
     "scripts/verify_lila.py": "8485837e4e09e6d21e686407f18cba96f8a6c29ae1cc0bb6712251127a63c847",
     "strip/0001_LILAH-0001.yaml": "a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c",
@@ -67,6 +67,7 @@
     "strip/0051_GEMINI-0013.yaml": "e9f3d541a5b616bee8aeb64ea976c90fb97e32ab026ce53d4113297c0f5b7b55",
     "strip/0052_GEMINI-0014.yaml": "8357dbf6e43880ac44269b3d8192c343f35a00a1dd92475926cb0a45e2037d12",
     "strip/0053_GEMINI-0015.yaml": "876770aed95434734ea0f7de7081b99c90007a07121dc0aed7b8e5cbbfd78b98",
+    "strip/0054_GEMINI-0016.yaml": "0858f980d4c9cd01970b3136d7c181130fda831eaae29367c0a419082cd8021a",
     "tests/test_verify_lila.py": "b2c3c8ac0d317b9b6d7f6fb7bfd3ba0e8638bc4faef37a690f35d054521af014"
   }
 }

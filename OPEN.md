@@ -53,6 +53,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0051` | `GEMINI-0013` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: generelle affine snitt, hele X_4, vilkarlige 8D-mengder og komplekse sporlose hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstar).` |
 | `0052` | `GEMINI-0014` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: L2b fysisk oscilloskopmaling pa UPduino v3.1, ekstern SPI-FRAM og passivt optisk prisme gjenstar; programvare-WAL og RTL-simulering utgjor L1-bevis, ikke fysisk WORM-media eller maskinvare- sertifisering.` |
 | `0053` | `GEMINI-0015` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: SMT-LIB2 og RTL-verifikasjon dekker L1/L1.5-modeller, ikke fysisk maskinvaresertifisering eller fysisk WORM-media.` |
+| `0054` | `GEMINI-0016` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: L1/L1.5-simulering og STA beviser deterministisk heltallskontroller og timingmargin, ikke fysisk MB85RS64V-spenningsfall (brownout) eller fysisk WORM-media.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

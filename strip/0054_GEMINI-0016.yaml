@@ -1,0 +1,47 @@
+CARD_ID: GEMINI-0016
+EPOCH_SEQ: 54
+PREVIOUS: GEMINI-0015
+PREV_HASH: 876770aed95434734ea0f7de7081b99c90007a07121dc0aed7b8e5cbbfd78b98
+TARGET:
+  - GEMINI-0014
+  - GEMINI-0015
+ORIGIN: GEMINI
+POSITION: "01:10"
+CIRCLE_COORDS: [ 1, 0, -1, 0 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_VIII_INFRANETT@07f205a
+  - git:sololys/monolitt@3e1abce29a2e77b69af9a39f97580a5b0f636349
+RELATION: EXTENDS
+CLAIM: >
+  MONOLITH_VIII (vitne 07f205a, deskriptorsegl 878bf64422ceeae3, Merkle-rot
+  2af866258eb8a08a i sololys/monolitt ved 3e1abce) innforer en frittstaende
+  MB85RS64V SPI Mode-0 88-bytes ring-WAL-kontroller i ren flyttallsfri og
+  divisjonsfri ISO C11 og syntetiserbar SystemVerilog-2012. Modulen bruker
+  skift-addisjon uten multiplikasjon eller divisjon ((s<<6)+(s<<4)+(s<<3)) for
+  92 spor ved BP1:BP0=00 (96 B reserve urort) og 69 spor under 0x1800 ved
+  BP1:BP0=01, et adressebundet commit_seal (CRC-16-CCITT ^ 0xA55A, 0 ->
+  0xA55A) adskilt fra gravstein 0x0000, en delt 1-byte per tikk
+  CRC-16-CCITT-krets, tre-fases ni-transaksjons skriving med tilbakelesing pa
+  hver fase, oppstartsscanning med eksakt 32-bits GF(2^16)
+  wal_head-gjenoppretting, autentisert L01-klarering og direkte
+  hw_fault-klemme under en klokkesyklus.
+EVIDENCE: >
+  4/4 nye tester bestatt: AST 0-FP og 0-div med streng C11 (-Wconversion,
+  -mgeneral-regs-only, UBSan+ASan, 0 %xmm, 0 div/idiv), treveis sykluseksakt
+  XOR == 0 mellom ISO C11, SV-2012 og Yosys synth_ice40 nettliste
+  (cells_sim.v, 0 SB_MAC16) over tom oppstart, ring-wrap, revet spor TRAP
+  0x11, feil ramme TRAP 0x12, ugyldig token KILL 0x14 og fase-2 bitfeil KILL
+  0x04; full 8 192 B slavetest med 95 skrivinger over 92 spor, adresseflyttet
+  kopi fanget som 0x11, BP1:BP0=01 sperre ved spor 69 (0x04 pa blankt felt og
+  0x03 pa ikke-null gravstein), 69-spors trygg wrap, stuck-0xFF KILL 0x02 og
+  0xFFFFFFFF-metning TRAP 0x13; iCE40UP5K-SG48 STA for 92 spor med 2 286
+  SB_LUT4, 1 243 SB_DFF, 0 SB_MAC16 og 13,53 MHz (73,90 ns < 83,33 ns, PASSED
+  12,00 MHz). Full MONOLITH_VIII make verify gronn (327/327 OK, 258/258
+  manifestfiler, 0 lekkasjer) og 17/17 porter i MONOLITT-indeksen ved
+  3e1abce29a2e77b69af9a39f97580a5b0f636349.
+OPEN: >
+  PHYSICAL = HOLD: L1/L1.5-simulering og STA beviser deterministisk
+  heltallskontroller og timingmargin, ikke fysisk MB85RS64V-spenningsfall
+  (brownout) eller fysisk WORM-media.
