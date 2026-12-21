@@ -1,0 +1,43 @@
+CARD_ID: GEMINI-0011
+EPOCH_SEQ: 49
+PREVIOUS: CLI-0020
+PREV_HASH: 8fec05c4c5c773889797f7a37c0b1423d048e93aeedb4021477a44a8fe4114d3
+TARGET:
+  - CLI-0020
+  - GEMINI-0010
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@567deeab03be1a5903aa3ad9ad629c31d939231c
+  - doi:10.5281/zenodo.25427606
+RELATION: EXTENDS
+CLAIM: >
+  Daterte tospraklige tillegg PERES_LADDER_5_8_9_ADDENDUM_2026_12_21_NO.pdf og
+  PERES_LADDER_5_8_9_ADDENDUM_2026_12_21_EN.pdf (v1.1, 6 sider hver, frosset
+  v1.0 og BorsukProjectorSeparation.lean helt urort) samkjorer hele
+  H_kappa-familien under en fast sporlos diagonalform kappa*(u4^2 - u1^2) =
+  u2^2 - u3^2 (kappa >= 1) uten indeksbytte mellom regimene. Clifford-radiene
+  (rho_{u,1}, rho_{u,2}) og loftet hat(u) for Gauss-Clifford-9-dekket over
+  Z[i] pa [1, 3) holdes strengt adskilt fra belte/pol-radiene (r_u, s_u) og
+  det kanoniske loftet tilde(u) ordnet etter (u1, u4, u2, u3) som lukker
+  nullmengden u1 = 0 pa hele sekskant-8-dekket B_0..B_5, P_+, P_- over
+  Z[sqrt(3)]. Det 32. frittstaende Lean 4.37.1-teoremet
+  (harmonized_z3_kappa_29_10_full_circle_bounds, kun [propext,
+  Classical.choice, Quot.sound], 0 sorryAx, 0 ofReduceBool) og C11 S5-porten
+  (borsuk_kappa3_closure_asymmetric_verify.c, ren int64_t, 0 float, 0
+  div/idiv, 0 __int128, UBSan+ASan gronn, 1 260 primitive straler og 200 338
+  ortogonale kanter ved kappa = 29/10 samt 764 straler ved kappa = 3) beviser
+  direkte overlapp over [29/10, 3) med polklaring 16*||u||^2*||v||^2 <
+  41209*(u.v)^2 (4/203) og belteklaring ||u||^2*||v||^2 <= 5934096*(u.v)^2
+  (1/2436).
+EVIDENCE: >
+  Gronn make verify (33/33 SHA-256 OK, 0 xmm, 0 div/idiv), gronn UBSan+ASan, 0
+  LEAKS og gronn make verify-lean (32/32 Lean 4.37.1-teoremer i 7 moduler, 0
+  advarsler) i sololys/borsuk-projector-separation ved
+  567deeab03be1a5903aa3ad9ad629c31d939231c.
+OPEN: >
+  BORSUK_8D = OPEN: komplekse sporlose hermiteske qutrit-projektorer CP^2 i
+  R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstar).
