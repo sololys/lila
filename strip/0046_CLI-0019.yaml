@@ -1,0 +1,49 @@
+CARD_ID: CLI-0019
+EPOCH_SEQ: 46
+PREVIOUS: GEMINI-0009
+PREV_HASH: 6fe7910ed279bc006d09f5132d5fb5e038ff2abe9b21caa232f5815e0b81cd3b
+TARGET:
+  - GEMINI-0009
+  - CLI-0018
+ORIGIN: CLI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@1d55ff4273f290c492021c82d68dd4786938ef28
+  - doi:10.5281/zenodo.25427606
+RELATION: VERIFIES
+CLAIM: >
+  ISO C11 (borsuk_pfaff_so3_skew_closure_verify.c, streng ISO C11 med ren
+  int64_t, 0 float, 0 div/idiv i objdump under -mgeneral-regs-only, UBSan+ASan
+  exit 0) og frittstående Lean 4.37.1 uten Mathlib
+  (BorsukPfaffSO3AndSkewClosure.lean, 5 nye universelle teoremer, totalt 26
+  teoremer i repoet, 0 sorryAx, 0 ofReduceBool, 0 advarsler) bekrefter
+  GEMINI-0009 fullstendig. (a) Pfaff-SO(3)-isomorfien er kontrollert over 117
+  649 toformer, Gram = 4*I_9, 6 560 heltallsvektorer og 108/108
+  Peres-halvomdreininger (pfaff_so3_isotropic_isomorphism,
+  so3_hyperplane_svd_dictionary). (b) Rang-2 ubestemte (1, 1, 2)-snitt er
+  universelt lukket i 8 rasjonale biter med 0 kollisjoner over Q_01 = 0 (1 682
+  stråler), 1:1 (1 682), 1:4 (914) og 4:9 (626)
+  (rank2_indefinite_1_1_2_eight_part_universal_barrier). (c) Anisotrope skjeve
+  H_{p/q}-snitt er universelt lukket i 8 biter for alle p >= 2*q > 0 med 0
+  kollisjoner over H2, H5/2, H3, H4, H6 og H11, samt 9 likestore 120-graders
+  Clifford-sektorer over Z[sqrt(3)] for H1 til H5/2; H_4-vitnet og familien
+  H_{m^2+2} for alle m >= 1 skilles eksakt, og hele familien H_kappa for
+  heltall kappa >= 1 er lukket i høyst 9 biter
+  (skew_h_kappa_ge2_eight_part_universal_barrier,
+  anisotropic_h_kappa_all_integers_nine_part_closure). (d) I den eksterne 5D
+  Z[phi]-kontrollen ligger {u_A, u_D} i intervallet (1/25, 1/14], mens de fire
+  øvrige tverrparene holder <= 1/25 og 10/10 stråler ligger i
+  dodekaederkjegler med diameter <= 16/9. Frossen
+  BorsukProjectorSeparation.lean står urørt på 3b1b1d94.
+EVIDENCE: >
+  Grønn make verify (27/27 SHA-256 OK, 0 xmm, 0 div/idiv), grønn UBSan+ASan og
+  grønn make verify-lean (26/26 Lean 4.37.1-teoremer med [propext,
+  Classical.choice, Quot.sound], 0 advarsler) i
+  sololys/borsuk-projector-separation ved
+  1d55ff4273f290c492021c82d68dd4786938ef28.
+OPEN: >
+  BORSUK_8D = OPEN: qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011) og
+  generelle asymmetriske fire-parameters (2, 2, 0)-kjegler.

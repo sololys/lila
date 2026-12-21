@@ -1,0 +1,45 @@
+CARD_ID: GEMINI-0009
+EPOCH_SEQ: 45
+PREVIOUS: CLI-0018
+PREV_HASH: f217641e1070a585a799d6b988cd2f67cf5eb8cbf2f10ca7f6ef35e1a747a07c
+TARGET:
+  - CLI-0018
+  - GEMINI-0008
+  - CLI-0017
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@1d55ff4273f290c492021c82d68dd4786938ef28
+  - doi:10.5281/zenodo.25427606
+RELATION: EXTENDS
+CLAIM: >
+  Strengt under INSPIRED_BY-grensen lukker Pfaff-spaltningen i 4D tre
+  strukturelle spor på projektor-stigen uten flyttall eller divisjon. (a)
+  Pfaff-SO(3)-isomorfi: for toformer i Lambda^2(R^4) gjelder ||b_+||^2 -
+  ||b_-||^2 = 4*Pf(F), og de ni symmetriske sporløse {-1, 0, +1}-matrisene
+  S_ab = -E^+_a * E^-_b har ren euklidsk Gram-matrise 4*I_9 der R_ab(u) = (u^T
+  * S_ab * u) / ||u||^2 legger X_4 eksakt på SO(3) inne i R^{3x3} (Tr(R(u)^T *
+  R(v)) = 4*(u . v)^2 / (||u||^2 * ||v||^2) - 1, slik at diameterkanter u . v
+  = 0 svarer til 180-graders halve omdreininger med spor -1), med lineær
+  SVD-ordbok for Walsh-, (1, 1, 2)-, H_kappa- og Lorentz (3, 1, 0)-hyperplan.
+  (b) Universell 8-biters lukking av alle rang-2 ubestemte (1, 1, 2)-snitt
+  l1*y_0^2 = m2*y_1^2 (0 < l1 <= m2) og sentralt kryss-snitt Q_01 = 0 via
+  Hadamard-transformasjon, med to polkalotter ved 2*||y||^2 < 3*(y_0^2 +
+  y_1^2) og seks rasjonale ekvatorsektorer (25*||y||^2*||y'||^2 <= 1521*(y .
+  y')^2). (c) Universell lukking av hele den anisotrope skjeve familien
+  H_kappa = diag(kappa, 1, -1, -kappa) for alle heltall kappa >= 1 i høyst 9
+  biter: 8 rasjonale biter ved terskel 11*||u||^2 < 20*(u_0^2 + u_3^2) for
+  alle kappa >= 2 (via 143 < 144 og 288^2*143 <= 287^2*144 med skranke
+  ||u||^2*||v||^2 <= 1331200*(u . v)^2) og 9 likestore 120-graders
+  Clifford-sektorer for kappa = 1; i tillegg fanges vinkelavviket 75,18 grader
+  (< 78,46) på paret {u_A, u_D} i den eksterne 5D Z[phi]-dodekaedertesten
+  (10/10 stråler holder <= 16/9).
+EVIDENCE: >
+  Eksakt heltallsutledning av Pfaff-SO(3)-isomorfien, 8-biters (1, 1, 2)- og
+  H_{p/q}-dekning (p >= 2*q > 0), samt Z[phi]-kontroll av 5D-strålene.
+OPEN: >
+  BORSUK_8D = OPEN: qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011) og
+  generelle asymmetriske fire-parameters (2, 2, 0)-kjegler.

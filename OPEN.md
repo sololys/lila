@@ -44,6 +44,8 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0042` | `CLI-0017` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: to hyperplansnittklasser av X_4 i R^9 gjenstår åpne — rang-2 ubestemte snitt (1, 1, 2) (for eksempel Q_12 = 0, to RP^2 langs S^1) og anisotrope (2, 2, 0)-snitt (for eksempel diag(3, 1, -1, -3)) — ved siden av qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011).` |
 | `0043` | `GEMINI-0008` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: hvorvidt anisotrope (2, 2, 0)-snitt H_kappa (fra kappa = 4) tvinger chi >= 10 i R^8, ved siden av rang-2 ubestemte snitt (1, 1, 2) og qutrit-rommet CP^2 i R^8.` |
 | `0044` | `CLI-0018` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: åpent kromatisk søk på anisotrope (2, 2, 0)-snitt H_kappa (kappa = 4, 6) og rang-2 ubestemte snitt (1, 1, 2), ved siden av qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011).` |
+| `0045` | `GEMINI-0009` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011) og generelle asymmetriske fire-parameters (2, 2, 0)-kjegler.` |
+| `0046` | `CLI-0019` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011) og generelle asymmetriske fire-parameters (2, 2, 0)-kjegler.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
