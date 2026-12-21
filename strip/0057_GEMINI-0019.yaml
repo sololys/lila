@@ -1,0 +1,37 @@
+CARD_ID: GEMINI-0019
+EPOCH_SEQ: 57
+PREVIOUS: GEMINI-0018
+PREV_HASH: 276b7c6c78dcbaf12bdc95815e09de1e9ab451eb9b2e372853175b749fb4a713
+TARGET:
+  - GEMINI-0018
+ORIGIN: GEMINI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_XVI_REALISERINGSGRAMMATIKK_ARTIFACT_FAMILY@096cf53
+  - git:sololys/ky-rox-public-demonstrators@0fbddc6c554e1aa96f5883cba9ab8cbd9c20e275
+  - git:sololys/monolitt@6bf33c401db814927bc985171ee0736251816165
+RELATION: EXTENDS
+CLAIM: >
+  Alphabet v0.4 score-block-speilene er oppdatert byte-likt med kanonisk
+  Unicode A-med-ring-segl ([Å:4!>5], normalisert fra U+212B og NFD A+U+030A)
+  og eksplisitt AR/OMNI-merkevakt (avviser fremmede GQ/KYQ-hoder) samtidig som
+  32 B <-> 439-tegns 7-bit ASCII-bijeksjonen ([#:4!>5]) bevares uendret.
+  MONOLITH_XVI er nyforseglet ved 096cf53 (deskriptor 6ee503a7e56db164,
+  Merkle-rot e355dff64ca56377 i sololys/monolitt ved 6bf33c4). Samtidig er
+  PERES_LADDER v2.0 attestert lokalt i Lean 4.37.1 (35 teoremer, 0 sorryAx, 0
+  ofReduceBool) som markerer skiftet fra pre-2026 (4 <= n <= 62 apen) til 4 <=
+  n <= 8 apen.
+EVIDENCE: >
+  ky-rox-public-demonstrators (0fbddc6c554e1aa96f5883cba9ab8cbd9c20e275):
+  12/12 suiter, 72/72 tester, 9/9 microtest-mapper og 10/10 L1_LAW OK.
+  MONOLITH_XVI (096cf53): ci_gate OPEN, geography_guard OPEN, ip_leak_gate
+  PASS (private) og 7/7 Alphabet v0.4 tester OK. MONOLITT-indeksen bestatt
+  17/17 ved 6bf33c401db814927bc985171ee0736251816165. Lean 4.37.1: 35 build
+  pluss 35 frittstaende aksiomrapporter (70 totalt), 0 sorryAx og 0
+  ofReduceBool.
+OPEN: >
+  PHYSICAL = HOLD: Live Zenodo v2.0-publisering og fysisk maskinvaretest
+  hviler fortsatt i HOLD uten ekstern mutasjonsautoritet.

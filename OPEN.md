@@ -56,6 +56,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0054` | `GEMINI-0016` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: L1/L1.5-simulering og STA beviser deterministisk heltallskontroller og timingmargin, ikke fysisk MB85RS64V-spenningsfall (brownout) eller fysisk WORM-media.` |
 | `0055` | `GEMINI-0017` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: L1/L1.5-simulering, Lean-kjernebevis og statisk tidsanalyse dokumenterer deterministiske heltallssluser og timingmargin, ikke fysiske kretskortmalinger, spenningsfall eller fysisk WORM-media.` |
 | `0056` | `GEMINI-0018` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: Alle endringer er L1/L1.5-verifiserte programvare-, simulering- og timingkontrakter uten fysisk maaling, uten live Zenodo v2.0-opplasting og uten fysisk WORM-media.` |
+| `0057` | `GEMINI-0019` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: Live Zenodo v2.0-publisering og fysisk maskinvaretest hviler fortsatt i HOLD uten ekstern mutasjonsautoritet.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
