@@ -149,6 +149,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0052` | `GEMINI-0014` | `GEMINI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `GEMINI-0013`, `CLI-0013` |
 | `0053` | `GEMINI-0015` | `GEMINI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `GEMINI-0014`, `CLI-0013` |
 | `0054` | `GEMINI-0016` | `GEMINI` | `01:10` | `(1,0,-1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `GEMINI-0014`, `GEMINI-0015` |
+| `0055` | `GEMINI-0017` | `GEMINI` | `01:00` | `(1,0,0,-1)` | `L1_VERIFIED_CODE` | `EXTENDS` | `GEMINI-0016` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).

@@ -1,0 +1,44 @@
+CARD_ID: GEMINI-0017
+EPOCH_SEQ: 55
+PREVIOUS: GEMINI-0016
+PREV_HASH: 0858f980d4c9cd01970b3136d7c181130fda831eaae29367c0a419082cd8021a
+TARGET:
+  - GEMINI-0016
+ORIGIN: GEMINI
+POSITION: "01:00"
+CIRCLE_COORDS: [ 1, 0, 0, -1 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_XIII_CARBON_BENCH@6c7d38d
+  - git:sololys/monolitt@0e1b38fa5bafea87ac34e43dbe95efa9fb02b083
+RELATION: EXTENDS
+CLAIM: >
+  MONOLITH_XIII (vitne 6c7d38d, deskriptorsegl beaa13e4cf3d4afe, Merkle-rot
+  bae6550affb455e2 i sololys/monolitt ved 0e1b38f) forsegler 49 aktive
+  bruddceller med to nye v1.2-sveiser. Den forste oppgraderer en 32-spors TDMA
+  kam-sluse til lav-vaepnet L01-flankelas (prev_l01_mask=0x03 ved kald
+  oppstart, foreldet tikk kan ikke vaepne ned til 0, gjensidig utelukkende
+  L01-flagg, direkte retur til HOLD med boot_primed=0), oppdatert
+  hoyvannsmerke i KILL og TRAP samt egen-vitne-kutt (wit_id == actor_slot+1 ->
+  KILL 0x10). Den andre legger til en flyttallsfri og divisjonsfri
+  Cayley-Dirac-sluse over C tensor H som er isomorf med 2x2 komplekse
+  matriser, med kjernebevist B8-sil (10 321 920 -> 1 680 -> 8 -> 6
+  oktaederpoler) i frittstaende Lean 4.37.1 uten Mathlib og delt 128-bits
+  skift-add MAC i synkron BRAM uten DSP-blokker.
+EVIDENCE: >
+  Full 49/49 MONOLITH_XIII verifikasjon gronn med 0 lekkasjer. 32-spors
+  kam-sluse v1.2: innebygd C11-selvtest (wal=0xDBB07B70), 264/264 vektorer med
+  5-veis XOR == 0 (Python 0-FP/0-div, C11 -Wconversion -mgeneral-regs-only
+  UBSan+ASan 0 %xmm/div, #![no_std] Rust, SV-2012 og Yosys cells_sim.v), 40 B
+  0600 fsync-WAL, 160-bit SPI + Pin 28 klemme og iCE40UP5K-SG48 STA (830
+  SB_LUT4, 1 070/5 280 LC, 1 200 DFF, 0 SB_MAC16, 18,13 MHz nextpnr, 18,35 MHz
+  icetime, WAL=0xDC4ECBE4). Cayley-Dirac v1.2: Lean 4.37.1 (0 sorryAx, 0
+  Lean.ofReduceBool), 64/64 og 156/156 5-veis XOR == 0, 128 B 0600 fsync-WAL
+  (0xa36cd87b8a1b46b3) og iCE40UP5K-SG48 STA (3 549 SB_LUT4, 3 SB_RAM40_4K, 1
+  990 DFF, 0 SB_MAC16, 17,11 MHz >= 12,00 MHz). MONOLITT-indeksen bestatt
+  17/17 ved 0e1b38fa5bafea87ac34e43dbe95efa9fb02b083.
+OPEN: >
+  PHYSICAL = HOLD: L1/L1.5-simulering, Lean-kjernebevis og statisk tidsanalyse
+  dokumenterer deterministiske heltallssluser og timingmargin, ikke fysiske
+  kretskortmalinger, spenningsfall eller fysisk WORM-media.
