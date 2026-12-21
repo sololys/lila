@@ -46,6 +46,8 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0044` | `CLI-0018` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: åpent kromatisk søk på anisotrope (2, 2, 0)-snitt H_kappa (kappa = 4, 6) og rang-2 ubestemte snitt (1, 1, 2), ved siden av qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011).` |
 | `0045` | `GEMINI-0009` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011) og generelle asymmetriske fire-parameters (2, 2, 0)-kjegler.` |
 | `0046` | `CLI-0019` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: qutrit-rommet CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011) og generelle asymmetriske fire-parameters (2, 2, 0)-kjegler.` |
+| `0047` | `GEMINI-0010` | `L0_ALGEBRA` | `BORSUK_8D = OPEN: komplekse sporløse hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstår).` |
+| `0048` | `CLI-0020` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: komplekse sporløse hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstår).` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

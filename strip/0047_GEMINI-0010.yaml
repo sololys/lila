@@ -1,0 +1,45 @@
+CARD_ID: GEMINI-0010
+EPOCH_SEQ: 47
+PREVIOUS: CLI-0019
+PREV_HASH: 9318f189241765c2005a3a5e205d0113f4137a42e47487c7f7bcd57384d1d8cb
+TARGET:
+  - CLI-0019
+  - GEMINI-0009
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@ef40e06edf000c2dd6bfd6279e775a48e7a95cbb
+  - doi:10.5281/zenodo.25427606
+RELATION: EXTENDS
+CLAIM: >
+  Fire sammenhengende koordinater og skranker låser overgangen fra topologisk
+  lukning til asymmetriske (2, 2, 0)-snitt under INSPIRED_BY != IMPLEMENTS !=
+  PROVES. (a) Vitali-lukningskoordinat: fordi diam(cl(A)) == diam(A) bevares
+  under lukning og B_i = (cl(A_i) snitt X) uten tidl. cl(A_j) gir disjunkte
+  Borel-biter under samme diameterskranke, gir ikke-målbart støv null
+  kromatisk gevinst; på H_1 viser den 8-delte Borel-dekningen orthoFreeSign8
+  uten punktvise ortogonale par likevel en pytagoreisk grensefølge v_m = (0,
+  m^2+1, 2m, m^2-1) med |u . v_m| / (||u|| * ||v_m||) mot 0, som skiller
+  punktvis ikke-ortogonalitet fra uniformt heltallsgap. (b) Gauß-planen Z[i]
+  og ROX-90: zetaPlus og zetaMinus stemmer eksakt med z_a * z_b og z_a *
+  conj(z_b) via Brahmagupta-Fibonacci-normloven, Michel 928 gir
+  projektor-kordene 121/61 og 9/149, og den lineære modulo-5-regelen over
+  Peres-24 treffer nøyaktig de 4 kollisjonene (b5-d6, b6-d5, b7-d7, b8-d8) og
+  6 byttene (b5, b7, b8, d3, d5, d12) som senker maksimal kvadrert G_9-avstand
+  fra 32 til 24. (c) Rettet rotfritt kappa >= 3-lemma: 60-graders beltet
+  3*tu1^2 <= tu2^2 med halvplanslås og fortegn på tu0 gir belteskranke >=
+  1/189 (45 - 43 = 2) og streng polskranke > 1/63 (43*23 = 989 > 961 = 31^2),
+  samtidig som (0,1,1,0) og (0,-1,1,0) skilles i fargene 2 og 6. (d)
+  Asymmetriske (2, 2, 0)-kjegler: alle kjegler med lambda_2 != mu_3 lukkes
+  universelt i 1 + 8 = 9 biter (begge retninger), all høy-skjevhet lambda_1^2
+  > 2*mu_4^2 lukkes universelt i 8 biter med 45-graders sektorer, og rotfri
+  120-graders tredeling rootFree120Sector3 gjelder i rent heltall.
+EVIDENCE: >
+  Eksakt heltallsutledning av luknings-invarians, Gauß Z[i]-identitet,
+  rotfritt kappa >= 3-lemma og flersektors asymmetrisk (2, 2, 0)-dekning.
+OPEN: >
+  BORSUK_8D = OPEN: komplekse sporløse hermiteske qutrit-projektorer CP^2 i
+  R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstår).

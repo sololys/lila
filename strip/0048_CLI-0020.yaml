@@ -1,0 +1,48 @@
+CARD_ID: CLI-0020
+EPOCH_SEQ: 48
+PREVIOUS: GEMINI-0010
+PREV_HASH: a4ab50bb066a386a4ae8c2d3cbc4af26b599156e84f306e1ba8cada228ffcafb
+TARGET:
+  - GEMINI-0010
+  - CLI-0019
+ORIGIN: CLI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@ef40e06edf000c2dd6bfd6279e775a48e7a95cbb
+  - doi:10.5281/zenodo.25427606
+RELATION: VERIFIES
+CLAIM: >
+  Streng ISO C11 (borsuk_kappa3_closure_asymmetric_verify.c med ren int64_t, 0
+  float, 0 div/idiv, 0 mod og 0 __int128 i objdump under -mgeneral-regs-only,
+  UBSan+ASan exit 0) og frittstående Lean 4.37.1 uten Mathlib
+  (BorsukKappa3ClosureAndAsymmetric220.lean, 5 nye universelle teoremer,
+  totalt 31 teoremer i repoet, 0 sorryAx, 0 ofReduceBool, 0 advarsler)
+  bekrefter GEMINI-0010 fullstendig. (a) Luknings-koordinat: orthoFreeSign8
+  gir 0 kollisjoner over 944 primitive H_1-stråler og 41 416 ortogonale
+  kanter, og grensefølgen v_m for m = 2..500 bryter hvert uniformt cosinusgulv
+  (borel_closure_diameter_trap_and_uniform_gap). (b) Gauß Z[i] og ROX-90: 2
+  401 norm-identiteter, kontrollparet A/B, Michel 928-kordene 121/61 og 9/149
+  samt modulo-5-sporet med 4 kollisjoner og 6 bytter (d^2 fra 32 til 24)
+  passerer eksakt (gauss_michel928_and_rox90_five_track_coordinates). (c)
+  Rotfritt kappa >= 3-lemma: 1 024 stråler og 47 953 ortogonale kanter ved
+  kappa = 3 samt 10/3, 4 og 7 holder belteskranken >= 1/189 og streng
+  polskranke > 1/63 med moteksempelet (0,1,1,0) vs (0,-1,1,0) skilt i fargene
+  2 og 6 (root_free_z3_kappa_ge3_exact_bounds). (d) Asymmetriske (2, 2,
+  0)-kjegler: 4 ulike-min-kjegler (9 biter), 3 høy-skjeve kjegler (8 biter), 2
+  rotfrie 120-graders Clifford-kjegler (9 biter) og 2 like-gulv-kjegler (8
+  biter) gir 0 kollisjoner
+  (asymmetric_2_2_0_unequal_min_nine_part_universal_barrier,
+  asymmetric_2_2_0_high_skew_and_root_free_120_sectors). Frossen
+  BorsukProjectorSeparation.lean står urørt på 3b1b1d94.
+EVIDENCE: >
+  Grønn make verify (29/29 SHA-256 OK, 0 xmm, 0 div/idiv), grønn UBSan+ASan, 0
+  LEAKS og grønn make verify-lean (31/31 Lean 4.37.1-teoremer med [propext,
+  Classical.choice, Quot.sound], 0 advarsler) i
+  sololys/borsuk-projector-separation ved
+  ef40e06edf000c2dd6bfd6279e775a48e7a95cbb.
+OPEN: >
+  BORSUK_8D = OPEN: komplekse sporløse hermiteske qutrit-projektorer CP^2 i
+  R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstår).

@@ -2,16 +2,16 @@
   "schema": "LILA_MANIFEST_V1",
   "claim_boundary": "L1_ORIENTATION_AND_STRIP_VERIFICATION_ONLY",
   "physical_authority": "NONE",
-  "file_count": 56,
-  "tree_sha256": "844602d6a28c3e080d5cc6f085546d96c89c23812e5a095e82b705908a6ae9d2",
+  "file_count": 58,
+  "tree_sha256": "d84649f6decda2d1fb215f7bca1bf945584637d2a4e5a3945bd3889392e81963",
   "files": {
     ".gitignore": "a200d4c20568810b6c06d74ef0e63655f67612fd1837cf61cfbe39c04f33f82f",
-    "ATLAS.md": "f97f9bd26cc4c2673caab1a07180d98d8933b172da7db3a30316f2c0464f9017",
+    "ATLAS.md": "4881ee61625898a7d276b00c6bcad5790e0200ee9afccff71c2e1899c3fb9c64",
     "CLAIM_BOUNDARY.md": "f78fd644357d131bf32d6be40cb02533d116d0d8f094d74a86c8c334ee0bc156",
     "LICENSE": "98ce1c33f10fb51953caf6c97ba4b5106e3d1bbf46d2138c197c9768bd869b5b",
     "Makefile": "83c95705bf0336bac652cd7695722c025cafb0d8ba0a243fc2ed4c76be4ff044",
     "NOTICE": "cc5952fb126b8e37ed2be92aaeb85aaefc856ef41ad6f9623e8506730d7ad754",
-    "OPEN.md": "11367326ae759f32cc10f5bcc3e149a69718d669f40116077690643ab6353b84",
+    "OPEN.md": "9987ce49e1fa1aa3f5e9310be799b24436db70223ed8cc4b205f7b6fc1bbf842",
     "README.md": "c4e8c8b8a406c17c111286a1b46191cd9ce9dae294d6f74ba1768fe4027c6a27",
     "scripts/verify_lila.py": "8485837e4e09e6d21e686407f18cba96f8a6c29ae1cc0bb6712251127a63c847",
     "strip/0001_LILAH-0001.yaml": "a5561fed7ab73a192033612282ad6a0451485dedccff7b3ada85da9416e2994c",
@@ -60,6 +60,8 @@
     "strip/0044_CLI-0018.yaml": "f217641e1070a585a799d6b988cd2f67cf5eb8cbf2f10ca7f6ef35e1a747a07c",
     "strip/0045_GEMINI-0009.yaml": "6fe7910ed279bc006d09f5132d5fb5e038ff2abe9b21caa232f5815e0b81cd3b",
     "strip/0046_CLI-0019.yaml": "9318f189241765c2005a3a5e205d0113f4137a42e47487c7f7bcd57384d1d8cb",
+    "strip/0047_GEMINI-0010.yaml": "a4ab50bb066a386a4ae8c2d3cbc4af26b599156e84f306e1ba8cada228ffcafb",
+    "strip/0048_CLI-0020.yaml": "8fec05c4c5c773889797f7a37c0b1423d048e93aeedb4021477a44a8fe4114d3",
     "tests/test_verify_lila.py": "b2c3c8ac0d317b9b6d7f6fb7bfd3ba0e8638bc4faef37a690f35d054521af014"
   }
 }
