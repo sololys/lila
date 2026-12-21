@@ -1,0 +1,46 @@
+CARD_ID: GEMINI-0018
+EPOCH_SEQ: 56
+PREVIOUS: GEMINI-0017
+PREV_HASH: 319a0962fc2af63693d49517b77f069313f2288cec97f2941c51b7a2f3d4d2b3
+TARGET:
+  - GEMINI-0017
+ORIGIN: GEMINI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_VIII_INFRANETT@6a5e42e
+  - monolith:MONOLITH_XIII_CARBON_BENCH@ca91ab2
+  - monolith:MONOLITH_XVI_REALISERINGSGRAMMATIKK_ARTIFACT_FAMILY@dabbd45
+  - git:sololys/monolitt@801181dc473e05a4494d9d4da074d3507b9dfca9
+RELATION: EXTENDS
+CLAIM: >
+  Tre uavhengige laaser er sveiset og forseglet med Merkle-rot
+  d85c33ee8bcb598d i sololys/monolitt ved 801181d. For det forste brytes en
+  fastlaast arkiv-overgang i MONOLITH_XVI (dabbd45, deskriptor
+  9ec27b1ad3818bdf) via to-stegs innholds-noytral R100-promotering med 310/310
+  direkte SHA-256 organbindinger, ikke-sirkulaer PREPARE-DECIDE-SEAL-kjede
+  (HASH_CHAIN_ONLY) og eksplisitt merke- og oO-aksevakt (0xD510, avviser o0 og
+  aapne segl uten utropstegn). For det andre oppgraderes 88-bytes FRAM-ring i
+  MONOLITH_VIII (6a5e42e, deskriptor da1aadb6cdecede7) fra dobbel 0x1021 til
+  koprim 0x1021/0x100B med lavbyte-klemme (lo ikke i {0x00, 0xFF}). For det
+  tredje legges portabel 32x32 B offline EEPROM-journal med samme
+  lavbyte-klemme til i MONOLITH_XIII (ca91ab2, deskriptor b83eed416ab64550)
+  uten aa røre serieport.
+EVIDENCE: >
+  MONOLITH_XVI: to-push R100-overgang (34e988e -> dabbd45), ci_gate OPEN,
+  geography_guard OPEN, ip_leak_gate PASS (private), city_map PASS, 31 dorer
+  og 310 organer OPEN, 143/143 + 154/154 tester OK og 13/13 terminal- og
+  C11-paritetstester OK (0 float, 0 div, 0 %xmm). MONOLITH_VIII: 3-veis
+  C11/SV-2012/Yosys XOR == 0 (2 321 SB_LUT4, 1 243 SB_DFF, 0 SB_MAC16, 12,89
+  MHz), 3-byte G1-kollisjon skilt av koprim 0x100B (0xD796 mot 0x491A) og 65
+  536/65 536 lavbyte-klemme PASS. MONOLITH_XIII: ATmega328P offline (6 380/32
+  768 B flash, 1/2 048 B SRAM, 0 float/mul/div), 6/6 matriserader, 68/68
+  strømbruddskutt, fase-3 0xB100/0xB1FF avvist og 5-substrat 264/264 XOR == 0
+  (18,35 MHz, 0 LEAKS). MONOLITT-indeksen bestatt 17/17 ved
+  801181dc473e05a4494d9d4da074d3507b9dfca9.
+OPEN: >
+  PHYSICAL = HOLD: Alle endringer er L1/L1.5-verifiserte programvare-,
+  simulering- og timingkontrakter uten fysisk maaling, uten live Zenodo
+  v2.0-opplasting og uten fysisk WORM-media.
