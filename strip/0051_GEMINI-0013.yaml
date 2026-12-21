@@ -1,0 +1,50 @@
+CARD_ID: GEMINI-0013
+EPOCH_SEQ: 51
+PREVIOUS: GEMINI-0012
+PREV_HASH: d88e9f8a1cb029592ce482a8a6636ef3be354c1529207b549b29fc98b8c11c64
+TARGET:
+  - GEMINI-0012
+  - CLI-0019
+  - CLI-0008
+ORIGIN: GEMINI
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ALGEBRA_AND_GEOMETRY
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@d80329482ffe2e977ecb9e1bf47d5077c9a5b3bf
+  - doi:10.5281/zenodo.25421194
+  - doi:10.5281/zenodo.25427606
+RELATION: EXTENDS
+CLAIM: >
+  To-lags (1,1,2) Veronese-Peres-gitter er formalisert og verifisert uten
+  eksterne bildefiler i BorsukTwoSheetVeroneseGrids.lean og
+  borsuk_two_sheet_veronese_grids_verify.c. Rutenett-pariteten W + H avgjor om
+  tverr-par mellom lagene kan vaere ortogonale (odde W + H gir 0 ortogonale
+  par over alle fire provde dimensjoner; jevn W + H gir > 0). (a) Ett hull i
+  9D (8 x 8, S = 7): 64 sekstakts-historier med 63 : 1 papir-kollaps i z_6 =
+  +-98, full divisjonsfri gjenfinning via seekaxis og avvisning av mutert
+  koordinat, affin dimensjon 6 over alle 64 (B_7 * M_7 = 4704 * I_7) mot 5
+  over de 63 hullede (B_6 * M_6 = 2352 * I_6), 9 ortogonale diameter-kanter (8
+  stjernekanter fra 000000 til a + b = 7 pluss tverrkanten ID 7 mot ID 56),
+  Walsh-Peres-trekant {0, 7, 56} i B_o og eksakt Borsuk-tall b(E_64) = 3 med
+  monokromatisk gulv u . v >= 14 (196 pa farge 0, 28 pa farge 1 og 14 pa farge
+  2). (b) Blandet paritet 350 x 349 (S = 349): 122 150 stokkede syntetiske
+  poster (0 i naturlig rekkefolge), divisjonsfri seekaxis-rundtur med XOR ==
+  0, fire Veronese-laglikninger, affin dimensjon 8 (B_9 * M_9 = 2 * I_9),
+  oddetalls-las u . v = 2m + 1 != 0 pa alle tverr-par mellom lagene,
+  egenlags-gulv u . v >= 697 (N <= 486 507) og tverr-vitnet u . v = -1 (N_u *
+  N_v = 216 579 031 605, 236 689 061 049 < 485 809 * 216 579 031 605), som
+  beviser b = 2. (c) Frosset BorsukProjectorSeparation.lean (3b1b1d94) og alle
+  frosne v1.0/v1.2-utgivelser star urort.
+EVIDENCE: >
+  Gronn make verify-lean (35/35 frittstaende Lean 4.37.1-teoremer i 8 moduler
+  uten Mathlib, kun [propext, Classical.choice, Quot.sound], 0 sorryAx, 0
+  ofReduceBool, 0 advarsler), gronn make verify (35/35 SHA-256 OK, 0
+  xmm/ymm/zmm/div/idiv i objdump under -mgeneral-regs-only), gronn UBSan+ASan
+  og 0 LEAKS i sololys/borsuk-projector-separation ved
+  d80329482ffe2e977ecb9e1bf47d5077c9a5b3bf.
+OPEN: >
+  BORSUK_8D = OPEN: generelle affine snitt, hele X_4, vilkarlige 8D-mengder og
+  komplekse sporlose hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i
+  CLI-0011; steget ned til 9 gjenstar).
