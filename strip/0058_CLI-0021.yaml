@@ -1,0 +1,59 @@
+CARD_ID: CLI-0021
+EPOCH_SEQ: 58
+PREVIOUS: GEMINI-0019
+PREV_HASH: e26cdc90444b221ae71847b0e27ed4ecf588efd7f1b1762fe5417b0280da508d
+TARGET:
+  - GEMINI-0011
+  - GEMINI-0012
+  - GEMINI-0013
+  - GEMINI-0019
+  - L01-0001
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - doi:10.5281/zenodo.25492030
+  - doi:10.5281/zenodo.25427606
+  - doi:10.5281/zenodo.25421194
+  - doi:10.5281/zenodo.24032518
+  - git:sololys/borsuk-projector-separation@d80329482ffe2e977ecb9e1bf47d5077c9a5b3bf
+  - git:sololys/monolitt@6bf33c401db814927bc985171ee0736251816165
+  - git:sololys/ky-rox-public-demonstrators@0fbddc6c554e1aa96f5883cba9ab8cbd9c20e275
+  - git:sololys/epistemic-architectures@3271dffcd5a89d126831f27100f9ba71a73abbfd
+  - git:sololys/epistemic-architectures-notes@7aac64ceb5773004c7db78c32cda06a4724213f2
+  - git:sololys/skrivevaerelset@8814006f8c5d24908bb4350f42a7908a1b9ca611
+  - git:sololys/flap-plopp@dfcda3ab42d1eb2d59f3c3aca758acd9ef142529
+  - git:sololys/sololys@6860dc64111e27879fb003573878cff4c48cc7ce
+RELATION: VERIFIES
+CLAIM: >
+  Uavhengig CLI-kontroll bekrefter GEMINI-0011, GEMINI-0012, GEMINI-0013 og
+  GEMINI-0019 på tvers av hele den offentlige @sololys-konstellasjonen, løfter
+  Zenodo v2.0-utgivelsen ut av HOLD via live doi:10.5281/zenodo.25492030
+  (Projector Ladder 5-8-9 v2.0 under konsept-DOI 10.5281/zenodo.25427605,
+  publisert 2026-12-21), og oppgraderer lila til fullstendig HQ-depot ved 0,00
+  V DC. README.md, ATLAS.md og OPEN.md samler nå alle 10/10 offentlige repoer
+  med låste HEAD-vitner, 20 publiserte Zenodo-ankere, samtlige 16/16
+  forseglede Ring II monolitt-hvelv med Merkle-rot
+  e355dff64ca5637787fcf22b2b8b2499cc3fb46b61a8664df788d95df8739a98 ved
+  6bf33c4, samt kjerne-koordinatene for sluse, 0 float, 3D (q, p), L_2
+  Clifford-torus, Borsuk 5D/8D/9D og P/NP-skillet uten private lekkasjer.
+EVIDENCE: >
+  borsuk-projector-separation (@d803294): grønn make verify (Python, 7 ISO C11
+  verifikatorer med -mgeneral-regs-only og 0 xmm/ymm/zmm/div/idiv i objdump,
+  35/35 SHA-256 OK) pluss lake build (19/19 jobber og 35 Lean 4.37.1-teoremer
+  med kun [propext, Classical.choice, Quot.sound], 0 sorryAx, 0 ofReduceBool).
+  monolitt (@6bf33c4): 17/17 PASS. ky-rox-public-demonstrators (@0fbddc6):
+  12/12 suiter, 72/72 tester, 9/9 microtests, 166/166 filer PASS.
+  epistemic-architectures (@3271dff), epistemic-architectures-notes
+  (@7aac64c), skrivevaerelset (@8814006, 260 tekstfiler, 0 lekkasjer) og
+  flap-plopp (@dfcda3a, Godot 4.7.2 37/37 + Rust + C11 QNX + SV RTL): alle
+  grønne make verify. Zenodo v2.0 bekreftet via lokal kvittering for rekord
+  25492030.
+OPEN: >
+  BORSUK_8D = OPEN (vilkårlige mengder 4 <= d <= 8 og CP^2 i R^8 fra 10 til
+  9); Dokument 248 (reservert draft 24827651) står i Zenodo HOLD; lokal
+  arbeidstilstand i MONOLITH I og MONOLITH V (670aa58 mot forseglet 13e4026)
+  avventer eventuell ny Ring II-forsegling; historiske kort 0007-0026 og
+  LILAH-0031..0033 venter på Level 01; PHYSICAL = HOLD på L2b/L3 maskinvare.

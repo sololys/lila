@@ -6,11 +6,13 @@ Dette rommet bekjenner hva vi ikke vet, hva som ennå står i `HOLD` ved `0,00 V
 
 ## Faste fraværs-grenser i hele huset
 
-* **Ingen fysisk myndighet:** Ingen fil, port eller test i `lila` gir rett til å sende spenning ut i en spole, motor eller pasient-nær krets.
-* **Programvare mot lab:** Resultater fra `L1`-kode og `L1.5`-simulering erstatter aldri uavhengige `L2` eller `L3`-målinger i ekte benk og felt.
+* **Ingen fysisk myndighet:** Ingen fil, port eller test i `lila` gir rett til å sende spenning ut i en spole, motor eller pasient-nær krets (`PHYSICAL_AUTHORITY = NONE`, `COMMIT_AUTHORITY = NONE`).
+* **Programvare mot lab:** Resultater fra `L0`, `L1`-kode og `L1.5`-simulering erstatter aldri uavhengige `L2` eller `L3`-målinger i ekte benk og felt.
+* **Åpent `Borsuk`-vindu (`4 <= d <= 8`):** Mens sentrale hyperplansnitt `Y_H` av `X_4` (`4 <= b(Y_H) <= 9`, `<= 8` for `D_kappa` ved `kappa >= 2`) og `5D` `X_3` (`<= 6`) er lukket og `Projector Ladder v2.0` (`10.5281/zenodo.25492030`) er publisert, står vilkårlige begrensede mengder for `4 <= d <= 8` samt steget fra `10` ned til `9` for komplekse qutriter `CP^2` i `R^8` fortsatt åpne.
+* **Utkast i `Zenodo HOLD`:** Reserverte utkast som ennå ikke er ferdig utgitt på `Zenodo` (herunder `Dokument 248` med reservert draft-ID `24827651`) føres ikke inn i listen over publiserte ankre før de faktisk er utgitt og kvittert.
+* **Lokal utvikling foran forseglede `monolitt`-vitner:** Offentlig [`monolitt`](https://github.com/sololys/monolitt) speiler samtlige `16/16` Ring II-hvelv med `Merkle`-rot `e355dff64ca56377` ved `6bf33c4`; lokale arbeidsendringer i private arbeidskamre utenfor ny `monolitt`-forsegling forblir i lokal `HOLD` inntil ny forsegling løftes.
 * **Historisk `KORA`-referanse:** Eldre `TLA+`-referanse står registrert med `TLC_EXECUTION = NOT_RUN` og er ikke uavhengig modell-sjekket her.
-* **Åpen trådsamling:** Mellom-kort fra parallelle samtaler kan legges til bak tuppen av `strip/` når de er kontrollert, uten å skrive om eksisterende kort.
-* **Frigivelse fra eier:** Private benke-kandidater i lokal `HOLD` forblir helt usynlige her inntil Marius selv frigir dem gjennom `Zenodo` eller offentlig repo.
+* **Åpen trådsamling og private hvelv:** Mellom-kort fra parallelle samtaler (`0007` til `0026` og eventuelle uinnflettede spor `0031` til `0033`) kan legges bak tuppen av `strip/` når de legges frem på `Level 01`, og private Ring II-stier forblir helt usynlige her.
 
 ## Åpne punkter hentet maskinelt fra `strip/`
 
@@ -57,6 +59,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0055` | `GEMINI-0017` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: L1/L1.5-simulering, Lean-kjernebevis og statisk tidsanalyse dokumenterer deterministiske heltallssluser og timingmargin, ikke fysiske kretskortmalinger, spenningsfall eller fysisk WORM-media.` |
 | `0056` | `GEMINI-0018` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: Alle endringer er L1/L1.5-verifiserte programvare-, simulering- og timingkontrakter uten fysisk maaling, uten live Zenodo v2.0-opplasting og uten fysisk WORM-media.` |
 | `0057` | `GEMINI-0019` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: Live Zenodo v2.0-publisering og fysisk maskinvaretest hviler fortsatt i HOLD uten ekstern mutasjonsautoritet.` |
+| `0058` | `CLI-0021` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN (vilkårlige mengder 4 <= d <= 8 og CP^2 i R^8 fra 10 til 9); Dokument 248 (reservert draft 24827651) står i Zenodo HOLD; lokal arbeidstilstand i MONOLITH I og MONOLITH V (670aa58 mot forseglet 13e4026) avventer eventuell ny Ring II-forsegling; historiske kort 0007-0026 og LILAH-0031..0033 venter på Level 01; PHYSICAL = HOLD på L2b/L3 maskinvare.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

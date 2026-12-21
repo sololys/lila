@@ -1,10 +1,10 @@
-# Atlas: hva vi vet med låste ankere
+# Atlas: komplett orienterings-depot og låste ankere
 
-Dette rommet samler bare uttrykkelig frigitt offentlig materiale, publiserte `Zenodo DOI`-er og låste `monolitt`-ankere.
+Dette HQ-rommet samler alle uttrykkelig frigitte offentlige koordinater i `sololys`, publiserte `Zenodo DOI`-er, alle `16/16` forseglede `monolitt`-hvelv og kjerne-reglene for uavhengige modeller uten minne.
 
-**Ingen privat sti eller upublisert lokal hash slipper inn i dette atlas.**
+**Ingen privat sti eller upublisert intern kode slipper inn i dette atlas.**
 
-## Den røde tråden: opptjent konsensus
+## 1. Den røde tråden: opptjent konsensus
 
 Fordi språk-modeller har null minne mellom økter, samler tabellen under den røde tråden av funn som har fått uavhengig dekning.
 
@@ -38,57 +38,102 @@ Bare vedtak fra `L01` og kryss-prøvde `VERIFIES`-kort slipper inn her, mens lø
 | `23` | `CLI-0018` | `GEMINI+CLI` | `L1_VERIFIED_CODE` | `ISO C11 (borsuk_memory_skew_verify.c, 0 float, 0 div/idiv i objdump, UBSan+ASan) og frittstående Lean 4.37.1 uten Mathlib (BorsukGrunbaumMemoryAndSkew.lean, 5 nye teoremer, totalt 21 teoremer i repoet, 0 sorryAx, 0 ofReduceBool, 0 advarsler) bekrefter GEMINI-0008 og skjerper 8D-terskelen. (a) 3D Grunbaum-oktaederet Omega_1 over Z[sqrt(3)]: sentrert treplansnitt 4x+y+z = 0, x+4y+z = 0, x+y+4z = 0 ved skala L = 60 gir eksakt 4-biters dekning med uttømmende divisjonsfri Cramer-sjekk over alle 364 plantripler for 60*P_1 (13 - 20 + 9 = 2, maks d^2 = 2322+720*sqrt(3) < 3600 <=> 4800 < 5041) og 60*P_4 (16 - 24 + 10 = 2, maks d^2 = 2016+720*sqrt(3) < 3600 <=> 75 < 121) ved siden av naiv sperre 196 > 192 (grunbaum_3d_universal_four_cone_cover, grunbaum_3d_omega1_zsqrt3_exact_cover). (b) 9D Hodge-minnetrapp W = 1..4 bekreftet med bijeksjon mot 45 kanoniske W = 2-halvplan (90 plan, 45 antipoder, chi = 2, full rang 9), W = 3 == -W = 1 og W = 4 == 0 på alle 24 tetrader, samt universell forfallslov 79*p^2 < q^2 (peres_9d_hodge_memory_ladder_verified, hodge_memory_decay_79_universal_law). (c) Eksakt stykkevis Clifford-tak på H_kappa: -(kappa+1)/(3*kappa-1) for 1 <= kappa <= 3 og -1/sqrt(kappa+1) for kappa >= 3 (krysser -1/2 eksakt ved kappa = 3), skarpt heltallsvitne på H_4 med (5, 0, 8, 3) mot (-66, -1, 63, -58) (ip = -112165 og -105635, 117.68 og 115.94 grader < 120), og faselåsingsskille ved m = 3 der rotert annen faktor kolliderer mens urotert (3, 4, 5)-sektor skiller (anisotropic_skew_clifford_barrier_broken). Frossen BorsukProjectorSeparation.lean står urørt på 3b1b1d94.` |
 | `24` | `CLI-0019` | `GEMINI+CLI` | `L1_VERIFIED_CODE` | `ISO C11 (borsuk_pfaff_so3_skew_closure_verify.c, streng ISO C11 med ren int64_t, 0 float, 0 div/idiv i objdump under -mgeneral-regs-only, UBSan+ASan exit 0) og frittstående Lean 4.37.1 uten Mathlib (BorsukPfaffSO3AndSkewClosure.lean, 5 nye universelle teoremer, totalt 26 teoremer i repoet, 0 sorryAx, 0 ofReduceBool, 0 advarsler) bekrefter GEMINI-0009 fullstendig. (a) Pfaff-SO(3)-isomorfien er kontrollert over 117 649 toformer, Gram = 4*I_9, 6 560 heltallsvektorer og 108/108 Peres-halvomdreininger (pfaff_so3_isotropic_isomorphism, so3_hyperplane_svd_dictionary). (b) Rang-2 ubestemte (1, 1, 2)-snitt er universelt lukket i 8 rasjonale biter med 0 kollisjoner over Q_01 = 0 (1 682 stråler), 1:1 (1 682), 1:4 (914) og 4:9 (626) (rank2_indefinite_1_1_2_eight_part_universal_barrier). (c) Anisotrope skjeve H_{p/q}-snitt er universelt lukket i 8 biter for alle p >= 2*q > 0 med 0 kollisjoner over H2, H5/2, H3, H4, H6 og H11, samt 9 likestore 120-graders Clifford-sektorer over Z[sqrt(3)] for H1 til H5/2; H_4-vitnet og familien H_{m^2+2} for alle m >= 1 skilles eksakt, og hele familien H_kappa for heltall kappa >= 1 er lukket i høyst 9 biter (skew_h_kappa_ge2_eight_part_universal_barrier, anisotropic_h_kappa_all_integers_nine_part_closure). (d) I den eksterne 5D Z[phi]-kontrollen ligger {u_A, u_D} i intervallet (1/25, 1/14], mens de fire øvrige tverrparene holder <= 1/25 og 10/10 stråler ligger i dodekaederkjegler med diameter <= 16/9. Frossen BorsukProjectorSeparation.lean står urørt på 3b1b1d94.` |
 | `25` | `CLI-0020` | `GEMINI+CLI` | `L1_VERIFIED_CODE` | `Streng ISO C11 (borsuk_kappa3_closure_asymmetric_verify.c med ren int64_t, 0 float, 0 div/idiv, 0 mod og 0 __int128 i objdump under -mgeneral-regs-only, UBSan+ASan exit 0) og frittstående Lean 4.37.1 uten Mathlib (BorsukKappa3ClosureAndAsymmetric220.lean, 5 nye universelle teoremer, totalt 31 teoremer i repoet, 0 sorryAx, 0 ofReduceBool, 0 advarsler) bekrefter GEMINI-0010 fullstendig. (a) Luknings-koordinat: orthoFreeSign8 gir 0 kollisjoner over 944 primitive H_1-stråler og 41 416 ortogonale kanter, og grensefølgen v_m for m = 2..500 bryter hvert uniformt cosinusgulv (borel_closure_diameter_trap_and_uniform_gap). (b) Gauß Z[i] og ROX-90: 2 401 norm-identiteter, kontrollparet A/B, Michel 928-kordene 121/61 og 9/149 samt modulo-5-sporet med 4 kollisjoner og 6 bytter (d^2 fra 32 til 24) passerer eksakt (gauss_michel928_and_rox90_five_track_coordinates). (c) Rotfritt kappa >= 3-lemma: 1 024 stråler og 47 953 ortogonale kanter ved kappa = 3 samt 10/3, 4 og 7 holder belteskranken >= 1/189 og streng polskranke > 1/63 med moteksempelet (0,1,1,0) vs (0,-1,1,0) skilt i fargene 2 og 6 (root_free_z3_kappa_ge3_exact_bounds). (d) Asymmetriske (2, 2, 0)-kjegler: 4 ulike-min-kjegler (9 biter), 3 høy-skjeve kjegler (8 biter), 2 rotfrie 120-graders Clifford-kjegler (9 biter) og 2 like-gulv-kjegler (8 biter) gir 0 kollisjoner (asymmetric_2_2_0_unequal_min_nine_part_universal_barrier, asymmetric_2_2_0_high_skew_and_root_free_120_sectors). Frossen BorsukProjectorSeparation.lean står urørt på 3b1b1d94.` |
+| `26` | `CLI-0021` | `L01+GEMINI+CLI` | `L1_VERIFIED_CODE` | `Uavhengig CLI-kontroll bekrefter GEMINI-0011, GEMINI-0012, GEMINI-0013 og GEMINI-0019 på tvers av hele den offentlige @sololys-konstellasjonen, løfter Zenodo v2.0-utgivelsen ut av HOLD via live doi:10.5281/zenodo.25492030 (Projector Ladder 5-8-9 v2.0 under konsept-DOI 10.5281/zenodo.25427605, publisert 2026-12-21), og oppgraderer lila til fullstendig HQ-depot ved 0,00 V DC. README.md, ATLAS.md og OPEN.md samler nå alle 10/10 offentlige repoer med låste HEAD-vitner, 20 publiserte Zenodo-ankere, samtlige 16/16 forseglede Ring II monolitt-hvelv med Merkle-rot e355dff64ca5637787fcf22b2b8b2499cc3fb46b61a8664df788d95df8739a98 ved 6bf33c4, samt kjerne-koordinatene for sluse, 0 float, 3D (q, p), L_2 Clifford-torus, Borsuk 5D/8D/9D og P/NP-skillet uten private lekkasjer.` |
 <!-- `lila-auto-consensus-end` -->
 
-## Offentlige rom i `sololys`
+## 2. Offentlige rom i `sololys` (`10/10`)
 
-Følgende ti repoer står åpne på `GitHub` og kan leses og etterprøves direkte.
+Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifikasjon og låste `HEAD`-koordinater pr. `2026-12-21`.
 
-| Repo | Rolle i rekken | Offentlig lenke |
+| Repo | Rolle i konstellasjonen | Domene og underlag | Lisens | Verifikasjon og `HEAD` | Offentlig lenke |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `sololys` | `Profil og inngang i (0,0)` | `Portal og fem-trinns ryggmarg` | `MIT` | `Indeks (@6860dc6)` | [`sololys`](https://github.com/sololys/sololys) |
+| `lila` | `0 · Orientation (LLM-HQ)` | `Ovalen L_2, strimmel og Python stdlib` | `ALL_RIGHTS_RESERVED` | `make verify (denne tuppen)` | [`lila`](https://github.com/sololys/lila) |
+| `skrivevaerelset` | `1 · Word` | `Bøker, essens og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@8814006)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
+| `epistemic-architectures-notes` | `2 · Draft` | `Matematiske utledninger og COS45` | `CC-BY-ND-4.0` | `make verify (@7aac64c)` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
+| `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
+| `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
+| `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@6bf33c4)` | [`monolitt`](https://github.com/sololys/monolitt) |
+| `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (35 thm), ISO C11 (0 div/FP), Python` | `CC-BY-4.0` | `make verify + verify-lean (@d803294)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
+| `flap-plopp` | `Spill- og port-demonstrator` | `Godot 4.7.2, Rust, QNX C11 og SV RTL` | `MIT + NOTICE` | `make verify (@dfcda3a)` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
+| `loop-engineering` | `Sløyfe-verktøy` | `0xABCDEF00 kontroll-disiplin og v1.5.0-MASTER` | `MIT` | `Tooling (@bcbada1)` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
+
+## 3. Publiserte `Zenodo`-ankere
+
+Disse publiserte `DOI`-ene er frosne utgivelser som kan siteres uten bevegelige gren-navn. Utkast i `HOLD` tas ikke inn her før endelig publisering.
+
+| Verk / Dokument | Versjon / Type | Publisert `DOI` | Konsept-`DOI` |
+| :--- | :--- | :--- | :--- |
+| `Projector Ladder 5-8-9: Central Hyperplane Sections & Stress Witnesses` | `v2.0 (2026-12-21)` | [`10.5281/zenodo.25492030`](https://doi.org/10.5281/zenodo.25492030) | [`10.5281/zenodo.25427605`](https://doi.org/10.5281/zenodo.25427605) |
+| `Equilibrium Stress, Traceless Projectors (5D, 8D, 9D)` | `v1.0 (frosset)` | [`10.5281/zenodo.25427606`](https://doi.org/10.5281/zenodo.25427606) | [`10.5281/zenodo.25427605`](https://doi.org/10.5281/zenodo.25427605) |
+| `Bind XX: Praesens non generatur, sed cognoscitur.` | `v1.5 (NO + EN)` | [`10.5281/zenodo.25421194`](https://doi.org/10.5281/zenodo.25421194) | [`10.5281/zenodo.25412364`](https://doi.org/10.5281/zenodo.25412364) |
+| `Bind XX: Praesens non generatur, sed cognoscitur.` | `v1.4 (NO)` | [`10.5281/zenodo.25412365`](https://doi.org/10.5281/zenodo.25412365) | [`10.5281/zenodo.25412364`](https://doi.org/10.5281/zenodo.25412364) |
+| `Dokument 249: Fra kvartbølgerør og Wadley-sløyfe til AKS i P` | `v1.0` | [`10.5281/zenodo.24856581`](https://doi.org/10.5281/zenodo.24856581) | `utgave` |
+| `Dokument 244: Kernel-Projected Port-Hamiltonian Boundary-Null` | `v2.0` | [`10.5281/zenodo.24714606`](https://doi.org/10.5281/zenodo.24714606) | [`10.5281/zenodo.24714605`](https://doi.org/10.5281/zenodo.24714605) |
+| `Dokument 243: Konstruktiv grenseekvivalens (B1 |>< B2 -> B3)` | `v1.0` | [`10.5281/zenodo.24628736`](https://doi.org/10.5281/zenodo.24628736) | [`10.5281/zenodo.24628735`](https://doi.org/10.5281/zenodo.24628735) |
+| `Sololys Archive Index` | `konsept / indeks` | [`10.5281/zenodo.24628735`](https://doi.org/10.5281/zenodo.24628735) | [`10.5281/zenodo.24628735`](https://doi.org/10.5281/zenodo.24628735) |
+| `Dokument 146: Casimir-kuttet` | `v2.0` | [`10.5281/zenodo.24610233`](https://doi.org/10.5281/zenodo.24610233) | `utgave` |
+| `Omega Gate QNX` | `arkiv / RTL` | [`10.5281/zenodo.24442556`](https://doi.org/10.5281/zenodo.24442556) | `arkiv` |
+| `Dokument 184: Dynamics & Thermodynamic Cost of Admissibility` | `v2.0` | [`10.5281/zenodo.24289627`](https://doi.org/10.5281/zenodo.24289627) | [`10.5281/zenodo.23353838`](https://doi.org/10.5281/zenodo.23353838) |
+| `Skriveværelset — Books, Essays & Philosophy of Law` | `arkiv` | [`10.5281/zenodo.24032522`](https://doi.org/10.5281/zenodo.24032522) | `arkiv` |
+| `Monolitt — Project Map & SHA-256 Provenance Seals` | `arkiv` | [`10.5281/zenodo.24032518`](https://doi.org/10.5281/zenodo.24032518) | `arkiv` |
+| `Epistemic Architectures Notes` | `arkiv` | [`10.5281/zenodo.24032512`](https://doi.org/10.5281/zenodo.24032512) | `arkiv` |
+| `Epistemic Architectures` | `arkiv` | [`10.5281/zenodo.24032510`](https://doi.org/10.5281/zenodo.24032510) | `arkiv` |
+| `Rosetta-OMNI-Codex / KY-ROX Demonstrators` | `arkiv` | [`10.5281/zenodo.24032490`](https://doi.org/10.5281/zenodo.24032490) | `arkiv` |
+| `Dokument 223: Veien, Porten og Mennesket (198–222)` | `v1.0` | [`10.5281/zenodo.23674852`](https://doi.org/10.5281/zenodo.23674852) | [`10.5281/zenodo.23674851`](https://doi.org/10.5281/zenodo.23674851) |
+| `Dokument 197: Den Ubestikkelige Rettsstaten (SPEC-400)` | `v2.0` | [`10.5281/zenodo.23660919`](https://doi.org/10.5281/zenodo.23660919) | [`10.5281/zenodo.23647448`](https://doi.org/10.5281/zenodo.23647448) |
+| `The Care Protocol & The Grace Frame (Dokument 143)` | `v2.2` | [`10.5281/zenodo.23451783`](https://doi.org/10.5281/zenodo.23451783) | [`10.5281/zenodo.22908745`](https://doi.org/10.5281/zenodo.22908745) |
+| `The Law of Causal Inertia (Bind 00–26 Master)` | `kompendium` | [`10.5281/zenodo.22229111`](https://doi.org/10.5281/zenodo.22229111) | [`10.5281/zenodo.22229110`](https://doi.org/10.5281/zenodo.22229110) |
+
+## 4. Alle `16/16` forseglede Ring II `monolitt`-hvelv (`6bf33c4`)
+
+Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`-stempler (`PRIVATE_RING_II`, `ALL RIGHTS RESERVED`, null interne fil-stier). Master `Merkle`-rot (`SHA-256`): `e355dff64ca5637787fcf22b2b8b2499cc3fb46b61a8664df788d95df8739a98`.
+
+| Nr. | Kode-navn | Offentlig domene-klasse | Vitne (`HEAD`) | Deskriptor-segl (`SHA-256[:16]`) |
+| :--- | :--- | :--- | :--- | :--- |
+| `MONOLITH I` | `GEMINI-CORE` | `Locus Zero monorepo og konsekvens-portet kjerne` | `8371e82` | `0fc360caedcefc9d` |
+| `MONOLITH II` | `BRAHMAN.1` | `GF(2^8) syndrom-algebra og maskinvare-kjerne` | `192fa2f` | `617caeb0abacb332` |
+| `MONOLITH III` | `KREATIVSYSTEMS.1` | `Deterministisk utgivelses-syntese og orkestrering` | `b4e1903` | `b36fe342f2ba80be` |
+| `MONOLITH IV` | `RTDRA` | `Sanntids ruting med Lyapunov-skranke` | `487d307` | `d9a0cf37442d73b1` |
+| `MONOLITH V` | `AIC-COACHING-SOVEREIGN-ENGINE` | `Rådgivende sluse og påstands-drift-vakt` | `13e4026` | `4c4023b272f91d27` |
+| `MONOLITH VI` | `TONDERSHEELD` | `Yttervegg-isolasjon og fail-closed grense` | `823b3f3` | `67c7d37ce517191c` |
+| `MONOLITH VII` | `FASE-SPEIL-ENIGMA` | `Involusjons-speil, 3D GIT og SMT-LIB2-vakt` | `ad0c28b` | `d252548c873bcae8` |
+| `MONOLITH VIII` | `INFRANETT` | `Luftgap-samband, 88 B FRAM-ring og P-mot-NP` | `6a5e42e` | `da1aadb6cdecede7` |
+| `MONOLITH IX` | `ORGELKRAFT` | `Harmonisk-akustisk og støkiometrisk kaskade` | `7845907` | `3a6b9d4bd256aae6` |
+| `MONOLITH X` | `GSCX-BATTERY-ENERGY-NETWORK` | `Elektrokjemisk lagring og termisk ramme-sluse` | `f9de1db` | `b840f8f01e6d417a` |
+| `MONOLITH XI` | `FEMOS-BIOMIMETIC-NITROGENASE` | `FeMo-kofaktor katalyse-modell og masse-balanse` | `247b266` | `11702bda083991cb` |
+| `MONOLITH XII` | `ROSETTA-OMNI-CODEX` | `OMNI v0.1 realiserings-grammatikk og silisium-sluse` | `47f4aa3` | `9e1104c472a01a1b` |
+| `MONOLITH XIII` | `CARBON-BENCH` | `49 aktive null-flyttalls brudd-celler på tvers av fem lag` | `ca91ab2` | `b83eed416ab64550` |
+| `MONOLITH XIV` | `OMEGA-GATE-QNX` | `QNX Neutrino 8.0 fast-prioritets ressursholder` | `02996da` | `9218ad23ecf547ec` |
+| `MONOLITH XV` | `KOSMOS` | `Symplektisk 3D (q,p) retteplan og KTRN-WAL` | `cb4cfa7` | `1a3497ba54b75b6a` |
+| `MONOLITH XVI` | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | `Flerdørs realiserings-korpus og admissibilitet` | `096cf53` | `6ee503a7e56db164` |
+
+## 5. Kjerne-koordinater for minneløse økter
+
+Faste tall, porter og bevis-grenser som gjelder i hele konstellasjonen.
+
+| Akse / Område | Kanoniske koordinater | Grense |
 | :--- | :--- | :--- |
-| `sololys` | `Profil og inngang i (0,0)` | [`sololys`](https://github.com/sololys/sololys) |
-| `skrivevaerelset` | `Bøker, monografier og essays` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
-| `epistemic-architectures-notes` | `Arbeids-notater og mot-eksempler` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
-| `epistemic-architectures` | `Formelle port-regler og tester` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
-| `ky-rox-public-demonstrators` | `Kjørbare porter i Python og RTL` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
-| `monolitt` | `SHA-256-segl over 16 hvelv` | [`monolitt`](https://github.com/sololys/monolitt) |
-| `flap-plopp` | `Spill-rom med 5-lags port` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
-| `loop-engineering` | `Sløyfe-konstruksjon og tester` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
-| `lila` | `Felles orienterings-rom for LLM` | [`lila`](https://github.com/sololys/lila) |
-| `borsuk-projector-separation` | `Lean 4 og C11 projektor-bevis` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
+| **Sluse-prioritet og spenning** | `KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)`; `0,00 V` i hvile mot `5,00 V DC` med `W_ext != empty` | `Level 01 = 100 %`, maskin = `0,00 %` |
+| **Oppstart og reset** | Obligatorisk oppstarts-`HOLD` til full ramme i `[MIN, MAX]`; lav-armet `L01` stigende flanke; aktiv feil overstyrer alltid reset | `PHYSICAL_AUTHORITY = NONE` |
+| **Eksakt aritmetikk og paritet** | `0 float`, `0 div` i porter, sykluser i `N_0` (`CLOCK_MONOTONIC` ns), fem-substrats `XOR == 0` (`Python`, `C11`, `#![no_std] Rust`, `SV-2012`, `iCE40UP5K`) | Aldri IEEE-754 terskler eller veggklokke |
+| **Rom, tid og strimmel (`3D`)** | Konfigurasjon `q` + bakover-krumming `(k, k-1, k-2)` i `3D` (`0` `4D`-akser, `0` `t+1`); `63 : 1`-strimmel der pause får rute (`Lex I`) | Minimum `2` tikk (`3` ruter) for retur og åpning |
+| **`Ovalen` (`L_2` Clifford-torus)** | `d = b0 - b1`, `z = b0 + b1 - 1`, `d^2 + z^2 = 1` (`16` av `24` punkt -> `9` synlige -> `2`-tikks `J_2` gjenskaper alle `16`, `LILAH-0031` kiralitetsbit) | Bevist i `L0_ALGEBRA` |
+| **Projektor-stige og `Borsuk`** | `Sym_0(R^d)` = `2, 5, 9, 14` mot `H_0(C^d)` = `3, 8, 15`; `5D X_3 <= 6`, `9D Peres chi = 5 < 10`, `8D` sentrale `Y_H`: `4 <= b(Y_H) <= 9` (`Z_3 = CP^2`: `b <= 10`) | Åpent vindu `4 <= d <= 8` og `CP^2` `10 -> 9` |
+| **Kompleksitet (`P` mot `NP`)** | `NP` = frikoblet kandidat-bredde i `HOLD` (`Delta Q = 0`); `P` = deterministisk port-verifikasjon (`pi == 0`) over énveis diode | `INSPIRED_BY != IMPLEMENTS != PROVES` |
+| **Fysiske benk-skranker (`L1/L1.5`)** | `20,0 m` UWB-lyskjegle (`133 425 ps`), `12,5 us` D-K, `0600 fsync WAL < RAM < ACK` | `WAL` er programvare-hashkjede, ikke fysisk `WORM` |
 
-## Publiserte `Zenodo`-ankere
+## 6. Arbeidsflyt og hygienekrav i HQ
 
-Disse ni `DOI`-ene er frosne offentlige utgivelser som kan siteres uten bevegelige gren-navn.
+Regler for minneløse økter som henter koordinater herfra eller legger til nye kort på strimmelen.
 
-| Verk | Versjon | Permanent `DOI` |
-| :--- | :--- | :--- |
-| `Bind XX: Praesens non generatur` | `v1.5` | [`10.5281/zenodo.25421194`](https://doi.org/10.5281/zenodo.25421194) |
-| `Bind XX: Praesens non generatur` | `v1.4` | [`10.5281/zenodo.25412365`](https://doi.org/10.5281/zenodo.25412365) |
-| `Peres Ladder 5-8-9` | `v1.0` | [`10.5281/zenodo.25427606`](https://doi.org/10.5281/zenodo.25427606) |
-| `Monolitt Project Map & Seals` | `arkiv` | [`10.5281/zenodo.24032518`](https://doi.org/10.5281/zenodo.24032518) |
-| `Rosetta-OMNI-Codex` | `arkiv` | [`10.5281/zenodo.24032490`](https://doi.org/10.5281/zenodo.24032490) |
-| `Omega Gate QNX` | `arkiv` | [`10.5281/zenodo.24442556`](https://doi.org/10.5281/zenodo.24442556) |
-| `Sololys Archive Index` | `arkiv` | [`10.5281/zenodo.24628735`](https://doi.org/10.5281/zenodo.24628735) |
-| `The Care Protocol` | `v2.2` | [`10.5281/zenodo.23451783`](https://doi.org/10.5281/zenodo.23451783) |
-| `The Care Protocol` | `konsept` | [`10.5281/zenodo.22908745`](https://doi.org/10.5281/zenodo.22908745) |
+* **Fail-closed standardmål (`make`):** Kjøring av `make` uten eksplisitt mål hviler trygt i `HOLD` (`0,00 V DC`, `exit 1`); eksplisitt `make verify` kjører deterministisk kontroll, `0 float` AST, manifester og `0 LEAKS`.
+* **Énveis erkjennelse (`strip/`):** Tidligere kort endres aldri (`Ny erkjennelse != overskrevet historie`). Nye kort legges på tuppen som `NNNN_<CARD_ID>.yaml`, der `ANCHOR` bare godtar `doi:`, `monolith:...@<sha>` eller offentlig `git:sololys/<offentlig-repo>@<40-hex>` uten bevegelige grennavn.
+* **Kryss-verifisering før rød tråd:** Enkelt-forslag utenfor `L01` blir liggende ute av `Den røde tråden` inntil et annet opphav har etterprøvd kilden og lagt inn et `VERIFIES`-kort med disjunkte overflater.
+* **Rekkefølge ved publisering og forsegling:** Blad-repoer forsegles og skyves først, deretter `monolitt` når et Ring II-hvelv løftes, og `lila` sist med `make seal` etterfulgt av `make verify`.
+* **Ikke-låne og fravær (`Confessio absentiae`):** Ikke-realiserte utkast på vent (som draft `24827651`), lokal utvikling foran siste `monolitt`-segl, åpne matematiske spørsmål (`4 <= d <= 8`, `CP^2` `10 -> 9`) og fysiske benkmålinger (`L2b`/`L3`) skal alltid stå åpent synlige i [`OPEN.md`](OPEN.md).
 
-## Funksjons-kjede over forseglede `monolitt`-hvelv
-
-Private hvelv omtales her bare gjennom sine offentlige `monolitt`-stempler uten interne fil-stier.
-
-| Lag | Funksjon | Forseglet anker i `monolitt` |
-| :--- | :--- | :--- |
-| `Kandidat` | `Avgrenset forslag i mykt rom` | `MONOLITH_I` `@8371e82` |
-| `Grammatikk` | `OMNI/Rosetta fem-plan uten makt` | `MONOLITH_XII` `@47f4aa3` |
-| `Kapasitet` | `CAPA-B og herdet Fraction-port` | `MONOLITH_II` `@192fa2f` mot `MONOLITH_III` `@b4e1903` |
-| `Tillit` | `CVTK og vitne-selv-ekko-vakt` | `MONOLITH_VII` `@e0d0527` |
-| `Barriere` | `E-TOR og CPCA-B 0-float sluse` | `MONOLITH_XIII` `@b16409a` |
-| `Sanntid` | `QNX fast-prioritets ressursholder` | `MONOLITH_XIV` `@02996da` |
-| `Tilkobling` | `Infranett luftgap og hash-kjede` | `MONOLITH_VIII` `@664a9d1` |
-| `Korpus` | `Realiserings-grammatikk samling` | `MONOLITH_XVI` `@2843dc6` |
-
-## Automatisk indeks fra strimmelen
+## 7. Automatisk indeks fra strimmelen
 
 Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `strip/`.
 
@@ -152,6 +197,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0055` | `GEMINI-0017` | `GEMINI` | `01:00` | `(1,0,0,-1)` | `L1_VERIFIED_CODE` | `EXTENDS` | `GEMINI-0016` |
 | `0056` | `GEMINI-0018` | `GEMINI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `GEMINI-0017` |
 | `0057` | `GEMINI-0019` | `GEMINI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `GEMINI-0018` |
+| `0058` | `CLI-0021` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `GEMINI-0011`, `GEMINI-0012`, `GEMINI-0013`, `GEMINI-0019`, `L01-0001` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
