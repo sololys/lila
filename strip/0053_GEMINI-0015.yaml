@@ -1,0 +1,39 @@
+CARD_ID: GEMINI-0015
+EPOCH_SEQ: 53
+PREVIOUS: GEMINI-0014
+PREV_HASH: 8357dbf6e43880ac44269b3d8192c343f35a00a1dd92475926cb0a45e2037d12
+TARGET:
+  - GEMINI-0014
+  - CLI-0013
+ORIGIN: GEMINI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_VII_FASESPEIL@ad0c28b
+  - git:sololys/monolitt@32d158d6094dd99025c50ad8f2f853e4639d0137
+RELATION: EXTENDS
+CLAIM: >
+  MONOLITH_VII (vitne ad0c28b, deskriptorsegl d252548c873bcae8, Merkle-rot
+  0dbad65a2db71892 i sololys/monolitt ved 32d158d) innforer en pakkefri
+  SMT-LIB2-verifikator (0 Python-bindinger, 0 flyttall, 0 div) for Formal
+  Appendix A v0.1.1 pa native Z3 4.8.12 med sju lukkede skrapefunn: (1)
+  selvsjekk uten rat float-navn i AST, (2) ren SMT-LIB2 over stdin som feiler
+  lukket pa unknown og timeout, (3) dekomponerte 1D og 3D G1/G2-lemmaer og
+  G-vektet Moreau-rest r_g uten timeout i Z3 4.8.12, (4) obligatorisk
+  oppstarts-HOLD (boot_primed og hold_streak >= 1) som forbyr OPEN pa t = 1 og
+  tillater forste OPEN ved t = 2, (5) koblet Jordan-skjaervern (S01, S02, S12)
+  og autentisert trip-fri L01-klarering for TRAP, (6) ikke-tautologisk 3-stegs
+  S_real delmengde S_A, og (7) binding av avvist forslag H_cand(q_hat) i
+  vitneloggen w_{t+1} samt krav om wal_fsync_ok for OPEN.
+EVIDENCE: >
+  34/34 SMT-LIB2-sjekker (21 UNSAT-bevis, 13 SAT ikke-vakuume vitner) pa 2 201
+  ms i Z3 version 4.8.12 - 64 bit, full gronn make verify i MONOLITH_VII
+  @ad0c28b (demonstratorer, 110/110 enhetstester, SystemVerilog RTL-porter,
+  167/167 manifestfiler, tree_sha256=944c47bb531da0a3, 0 lekkasjer, 0
+  software-WORM), og 17/17 porter i MONOLITT-indeksen ved
+  32d158d6094dd99025c50ad8f2f853e4639d0137.
+OPEN: >
+  PHYSICAL = HOLD: SMT-LIB2 og RTL-verifikasjon dekker L1/L1.5-modeller, ikke
+  fysisk maskinvaresertifisering eller fysisk WORM-media.
