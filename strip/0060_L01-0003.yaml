@@ -1,0 +1,28 @@
+CARD_ID: L01-0003
+EPOCH_SEQ: 60
+PREVIOUS: GEMINI-0020
+PREV_HASH: 6b367398630973ef7aa6ad7b5e7ccdfea3f16a4ef80957a4ecbabe4a2da3a533
+TARGET:
+  - GEMINI-0020
+  - L01-0001
+ORIGIN: L01
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ARCHITECTURE
+SCOPE: ARCHITECTURE_PROPOSAL
+ANCHOR:
+  - git:sololys/sololys@9da6f0dd1b8a72628334c2f897400c534c8a9a43
+  - doi:10.5281/zenodo.25492030
+RELATION: EXTENDS
+CLAIM: >
+  Level 01 lovfester delingen mellom krumning og snitt: Riemann hører hjemme i
+  NP (0,00 V HOLD) som krumt 3D-kart, fler-etasjes spiral, løkkerest pi_loop
+  og sporløs kule-paritet Q(-n) = Q(n) uten 4D romtid; Poincaré og diskret
+  0-float retur (snitt Sigma, |tr M| < 2, >= 3 tikk, betalt termo og ytre
+  vitne W_ext) avgjør overgangen i P.
+EVIDENCE: >
+  Vedtak fra Marius (Level 01) forankret i 15-vektors 0-float Python- og ISO
+  C11-paritetskontroll (-mgeneral-regs-only, 0 xmm/div/idiv, XOR == 0) og
+  holdt strengt innenfor 3D under INSPIRED_BY != IMPLEMENTS != PROVES.
+OPEN: >
+  PHYSICAL = HOLD: L0/L1-lov uten fysisk myndighet eller feltsertifisering.
