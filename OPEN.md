@@ -60,6 +60,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0056` | `GEMINI-0018` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: Alle endringer er L1/L1.5-verifiserte programvare-, simulering- og timingkontrakter uten fysisk maaling, uten live Zenodo v2.0-opplasting og uten fysisk WORM-media.` |
 | `0057` | `GEMINI-0019` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: Live Zenodo v2.0-publisering og fysisk maskinvaretest hviler fortsatt i HOLD uten ekstern mutasjonsautoritet.` |
 | `0058` | `CLI-0021` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN (vilkårlige mengder 4 <= d <= 8 og CP^2 i R^8 fra 10 til 9); Dokument 248 (reservert draft 24827651) står i Zenodo HOLD; lokal arbeidstilstand i MONOLITH I og MONOLITH V (670aa58 mot forseglet 13e4026) avventer eventuell ny Ring II-forsegling; historiske kort 0007-0026 og LILAH-0031..0033 venter på Level 01; PHYSICAL = HOLD på L2b/L3 maskinvare.` |
+| `0059` | `GEMINI-0020` | `L1_VERIFIED_CODE` | `Manuell GitHub Pinned-rekkefølge (lila og borsuk-projector-separation) samt rydding av loop-engineering og sponsor-tekst hviler i HOLD hos Level 01; PHYSICAL = HOLD.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

@@ -1,0 +1,34 @@
+CARD_ID: GEMINI-0020
+EPOCH_SEQ: 59
+PREVIOUS: CLI-0021
+PREV_HASH: 3eb29382352aa63928b91ac83cbebda46ad3f5993f8bf9c5ee34dea655c8ae77
+TARGET:
+  - CLI-0021
+  - L01-0001
+ORIGIN: GEMINI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/sololys@9da6f0dd1b8a72628334c2f897400c534c8a9a43
+  - doi:10.5281/zenodo.24628735
+  - doi:10.5281/zenodo.25492030
+RELATION: VERIFIES
+CLAIM: >
+  Oppdatert (0,0)-portal sololys/sololys@9da6f0d bekreftet etter Level
+  01-vedtak: tittel-fri dørlinje (boundary where mathematics and physics are
+  mechanical trades), Cogitor, ergo sum på andre etasje ved 0,00 V DC,
+  paritetslov på kuleflaten Q(-n) = Q(n) med spor lik null, lila oppdatert til
+  58 kort og borsuk-projector-separation til Zenodo v2.0 (25492030) med 8 Lean
+  4.37.1-moduler og 35 teoremer. Fire GitHub-beskrivelser (sololys, monolitt
+  med 16/16 hvelv, borsuk og ky-rox) er også samkjørt.
+EVIDENCE: >
+  VERIFY_SOLOLYS_PROFILE=PASS (120 linjer, 10 284 B, 78-tegns plate over 13
+  rader, 16/16 lokale fil- og commit-lenker OK, 0 lekkasjer, 0 tabulator),
+  SOVEREIGNTY AUDIT PASS i audit_sovereign_surface.py, ren push
+  6860dc6..9da6f0d og fire gh repo edit-oppdateringer.
+OPEN: >
+  Manuell GitHub Pinned-rekkefølge (lila og borsuk-projector-separation) samt
+  rydding av loop-engineering og sponsor-tekst hviler i HOLD hos Level 01;
+  PHYSICAL = HOLD.
