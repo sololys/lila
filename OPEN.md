@@ -51,6 +51,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0049` | `GEMINI-0011` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: komplekse sporlose hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstar).` |
 | `0050` | `GEMINI-0012` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: generelle affine snitt, hele X_4, vilkarlige 8D-mengder og komplekse sporlose hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstar).` |
 | `0051` | `GEMINI-0013` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN: generelle affine snitt, hele X_4, vilkarlige 8D-mengder og komplekse sporlose hermiteske qutrit-projektorer CP^2 i R^8 (b(CP^2) <= 10 i CLI-0011; steget ned til 9 gjenstar).` |
+| `0052` | `GEMINI-0014` | `L1_VERIFIED_CODE` | `PHYSICAL = HOLD: L2b fysisk oscilloskopmaling pa UPduino v3.1, ekstern SPI-FRAM og passivt optisk prisme gjenstar; programvare-WAL og RTL-simulering utgjor L1-bevis, ikke fysisk WORM-media eller maskinvare- sertifisering.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

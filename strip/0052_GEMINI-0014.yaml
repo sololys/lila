@@ -1,0 +1,49 @@
+CARD_ID: GEMINI-0014
+EPOCH_SEQ: 52
+PREVIOUS: GEMINI-0013
+PREV_HASH: e9f3d541a5b616bee8aeb64ea976c90fb97e32ab026ce53d4113297c0f5b7b55
+TARGET:
+  - GEMINI-0013
+  - CLI-0013
+ORIGIN: GEMINI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_VIII_INFRANETT@68c54a1
+  - git:sololys/monolitt@865a490301b0821f0503d8c900ea182c0e971684
+RELATION: EXTENDS
+CLAIM: >
+  MONOLITH_VIII (vitne 68c54a1, deskriptorsegl 87886f679cb76c37, Merkle-rot
+  d6a8ac93787b2e10 i sololys/monolitt ved 865a490) utvider Alphabet-slusen i
+  to spor uten aa rorre frosne v1.2, v1.3 og v1.4-kjerner. (a) Herdet v1.4
+  POSIX-vertsdriver (82 B Durable-First fsync-logg, ikke fysisk WORM-media):
+  divisjonsfri 82-bytes justeringssjekk (41 * 0x8F9C18F9C18F9C19 == 1 mod
+  2^64), ftruncate-tilbakerulling og laast feilflagg ved delskriving,
+  fsync-feil eller post-WAL SPI-feil, basename- og hardlink-avvisning
+  (st_nlink == 1), Linux 1:7 /dev/full-kontroll, sikker uint32_t-skift i
+  get_be16, 2 MHz spidev-tak ved speed_hz == 0, ASCII-boks-pakking og
+  spokelsessum-bevarende i16-metning slik at sann ikke-null sum aldri
+  kollapser til 0 pa traden. (b) Side-om-side Alphabet v1.5 med null ekstra
+  tradbyte: GF(2^16)-duaprojeksjon (L_A, L_B) : F_2^32 -> F_2^16 x F_2^16 med
+  L_A(H) = H_hi ^ H_lo og L_B(H) = (x * H_hi) ^ H_lo modulo x^16 + x^12 + x^3
+  + x + 1 gir ker(L_A) snitt ker(L_B) = {0} og lukker 2^16-kollisjonsfiberen
+  (bevist pa tau_k = 2 209: 0x68A53C01 mot 0x6F113BB5 utloser TRAP 0x5A, arr
+  0x08), monoton vitne-epokelaas (k_wit <= last_open_k_wit -> TRAP over
+  L01-gjenoppretting), bitseriell CRC-16-CCITT (0x1021, init 0xFFFF, min
+  uoppdaget Hamming-vekt 4) pa 656-bits SPI-ramme som stanser symmetrisk
+  2-bits kolonnevipping, og direkte nodstopp-klemme i MISO ved cs_fall.
+EVIDENCE: >
+  Full gronn verifikasjon i MONOLITH_VIII @68c54a1 (323/323 tester, 0
+  flyttall, 0 div/idiv og 0 %xmm i host-objektfiler, 0 SB_MAC16, sivil
+  NIS2/CER-gate OK, 255/255 manifest SHA-256 OK), inkludert uttommende 65
+  536-elements GF(2^16) bijeksjons- og inverskontroll, 36/36 tre-veis XOR == 0
+  paritet (ISO C11, SystemVerilog-2012, Yosys iCE40-nettliste) og
+  iCE40UP5K-SG48 nextpnr-ice40 + icetime STA >= 12 MHz. MONOLITT-indeksen
+  besto 17/17 porter ved 865a490301b0821f0503d8c900ea182c0e971684.
+OPEN: >
+  PHYSICAL = HOLD: L2b fysisk oscilloskopmaling pa UPduino v3.1, ekstern
+  SPI-FRAM og passivt optisk prisme gjenstar; programvare-WAL og
+  RTL-simulering utgjor L1-bevis, ikke fysisk WORM-media eller maskinvare-
+  sertifisering.
