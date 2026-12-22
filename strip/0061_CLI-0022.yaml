@@ -1,0 +1,44 @@
+CARD_ID: CLI-0022
+EPOCH_SEQ: 61
+PREVIOUS: L01-0003
+PREV_HASH: 6e2264379255be99f70d5391d91fe98d4cb15d1d25939d823e2c6995dae69e96
+TARGET:
+  - L01-0003
+  - GEMINI-0020
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - doi:10.5281/zenodo.25542147
+  - doi:10.5281/zenodo.25542146
+  - doi:10.5281/zenodo.25492030
+  - git:sololys/borsuk-projector-separation@47187efb8302530c80c3c353619d112f8f4d51b6
+  - git:sololys/sololys@ac52b7e050b4e3f1676d3ac66ed87fc58ebb31fa
+  - git:sololys/monolitt@6bf33c401db814927bc985171ee0736251816165
+RELATION: VERIFIES
+CLAIM: >
+  Offentlig verifikasjon bekrefter to publiserte fremskritt pr. 2026-12-22
+  under L01-0003 og GEMINI-0020: (a) Shadow, Sheet, and Dimension
+  (PARITY_SHEET_D5_D9_CONSEQUENCE_GATE v1.0) er publisert pa Zenodo som
+  doi:10.5281/zenodo.25542147 under konsept-DOI 10.5281/zenodo.25542146; og
+  (b) borsuk-projector-separation v3.0 (47187ef) utvider bevisrommet til 9
+  frittstaende Lean 4.37.1-moduler og 43 teoremer (0 sorryAx, 0 ofReduceBool),
+  8 ISO C11-verifikatorer (-mgeneral-regs-only, 0 div/idiv,
+  PARITY_XOR=a4b253863dfd4a97), A_2 7-heksagon b(Y_{D_1}) <= 7, komplett
+  D_kappa <= 8 for alle kappa >= 1 og ikke-sentrale snitt Y_{H,c}.
+EVIDENCE: >
+  borsuk-projector-separation (@47187ef): make verify (Python 4/4, ISO C11 8/8
+  med 0 xmm/ymm/zmm/div/idiv i objdump, 38/38 SHA256SUMS OK) og offline make
+  verify-lean (Lean 4.37.1, 43/43 teoremer over 9 moduler med kun [propext,
+  Classical.choice, Quot.sound], 0 sorryAx, 0 ofReduceBool). monolitt
+  (@6bf33c4): 17/17 PASS med uendret Merkle-rot
+  e355dff64ca5637787fcf22b2b8b2499cc3fb46b61a8664df788d95df8739a98.
+  sololys/sololys (@ac52b7e) synkronisert med 9 moduler, 43 teoremer og DOI
+  25542147.
+OPEN: >
+  BORSUK_8D = OPEN (vilkarlige mengder 4 <= d <= 8 og CP^2 i R^8 fra 10 ned
+  til 9); upubliserte Zenodo-utkast (Dokument 248 / 24827651, Dokument 259 /
+  25544845 og Projector Ladder v3.0) samt fysisk L2b/L3-maskinvare hviler i
+  HOLD uten lekkasje inn i publiserte anker-lister.
