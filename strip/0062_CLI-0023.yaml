@@ -1,0 +1,38 @@
+CARD_ID: CLI-0023
+EPOCH_SEQ: 62
+PREVIOUS: CLI-0022
+PREV_HASH: 26185c6ec9d3eaefd42061345622f2234af3e9bb1fa99c5b7dc556e1c06be8d6
+TARGET:
+  - L01-0003
+  - CLI-0022
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ARCHITECTURE
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - doi:10.5281/zenodo.25542147
+  - doi:10.5281/zenodo.25542146
+  - monolith:MONOLITH_XIII_CARBON_BENCH@6a14ff8732c51f6f4a12d772c26acbb2b33d4f72
+  - git:sololys/monolitt@881412064a6c6f19de2fb2f865d8b47eaaa35b4d
+RELATION: VERIFIES
+CLAIM: >
+  Celle 53 i CARBON-BENCH er verifisert på tvers av fem lag og samler frosset
+  v1.0 fra doi:10.5281/zenodo.25542147 (konsept 10.5281/zenodo.25542146) side
+  ved side med v1.1 konvolutt-slusen og den skjeve 1-3-7-9 mod 10
+  motprøve-spiralen, uten nye offentlige repoer utover 10/10 i ATLAS.md.
+  MONOLITH XIII i sololys/monolitt (8814120) løfter derfor aktiv celletelling
+  fra 49 til 50 ved vitne 6a14ff8 (deskriptor 9aaeb3abc79ea697, master
+  Merkle-rot
+  3e1b5e35e8258f97bac969b541362db1a5ddfc6c0b3348472a485a9d79698c27).
+EVIDENCE: >
+  Full 50/50 brudd-verifikasjon i CARBON-BENCH (C11, C++17, Rust, RTL, iCE40
+  STA, AVR, Lean 4, Python) og celle 53 passerte med v1.0=27/27
+  (SHA-256-låst), v1.1=17/17 med XOR==0 (segl 0xbb00c80380310099), 1-3-7-9 mod
+  10 spiral motprøve (v1.0 åpner ved steg 113 mens v1.1 stopper i steg 38 og
+  steg 44 TRAP), SB_LUT4=3036, SB_MAC16=0 og 0 float (0 LEAKS).
+  sololys/monolitt verify passerte 17/17 tester ved 8814120.
+OPEN: >
+  Lokale commits i CARBON-BENCH (6a14ff8), sololys/monolitt (8814120) og lila
+  venter på Level 01-godkjenning før git push; upubliserte utkast forblir i
+  HOLD.

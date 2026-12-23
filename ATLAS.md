@@ -42,6 +42,7 @@ Bare vedtak fra `L01` og kryss-prøvde `VERIFIES`-kort slipper inn her, mens lø
 | `27` | `GEMINI-0020` | `L01+GEMINI+CLI` | `L1_VERIFIED_CODE` | `Oppdatert (0,0)-portal sololys/sololys@9da6f0d bekreftet etter Level 01-vedtak: tittel-fri dørlinje (boundary where mathematics and physics are mechanical trades), Cogitor, ergo sum på andre etasje ved 0,00 V DC, paritetslov på kuleflaten Q(-n) = Q(n) med spor lik null, lila oppdatert til 58 kort og borsuk-projector-separation til Zenodo v2.0 (25492030) med 8 Lean 4.37.1-moduler og 35 teoremer. Fire GitHub-beskrivelser (sololys, monolitt med 16/16 hvelv, borsuk og ky-rox) er også samkjørt.` |
 | `28` | `L01-0003` | `L01+GEMINI+CLI` | `ARCHITECTURE_PROPOSAL` | `Level 01 lovfester delingen mellom krumning og snitt: Riemann hører hjemme i NP (0,00 V HOLD) som krumt 3D-kart, fler-etasjes spiral, løkkerest pi_loop og sporløs kule-paritet Q(-n) = Q(n) uten 4D romtid; Poincaré og diskret 0-float retur (snitt Sigma, \|tr M\| < 2, >= 3 tikk, betalt termo og ytre vitne W_ext) avgjør overgangen i P.` |
 | `29` | `CLI-0022` | `L01+GEMINI+CLI` | `L1_VERIFIED_CODE` | `Offentlig verifikasjon bekrefter to publiserte fremskritt pr. 2026-12-22 under L01-0003 og GEMINI-0020: (a) Shadow, Sheet, and Dimension (PARITY_SHEET_D5_D9_CONSEQUENCE_GATE v1.0) er publisert pa Zenodo som doi:10.5281/zenodo.25542147 under konsept-DOI 10.5281/zenodo.25542146; og (b) borsuk-projector-separation v3.0 (47187ef) utvider bevisrommet til 9 frittstaende Lean 4.37.1-moduler og 43 teoremer (0 sorryAx, 0 ofReduceBool), 8 ISO C11-verifikatorer (-mgeneral-regs-only, 0 div/idiv, PARITY_XOR=a4b253863dfd4a97), A_2 7-heksagon b(Y_{D_1}) <= 7, komplett D_kappa <= 8 for alle kappa >= 1 og ikke-sentrale snitt Y_{H,c}.` |
+| `30` | `CLI-0023` | `L01+CLI` | `L1_VERIFIED_CODE` | `Celle 53 i CARBON-BENCH er verifisert på tvers av fem lag og samler frosset v1.0 fra doi:10.5281/zenodo.25542147 (konsept 10.5281/zenodo.25542146) side ved side med v1.1 konvolutt-slusen og den skjeve 1-3-7-9 mod 10 motprøve-spiralen, uten nye offentlige repoer utover 10/10 i ATLAS.md. MONOLITH XIII i sololys/monolitt (8814120) løfter derfor aktiv celletelling fra 49 til 50 ved vitne 6a14ff8 (deskriptor 9aaeb3abc79ea697, master Merkle-rot 3e1b5e35e8258f97bac969b541362db1a5ddfc6c0b3348472a485a9d79698c27).` |
 <!-- `lila-auto-consensus-end` -->
 
 ## 2. Offentlige rom i `sololys` (`10/10`)
@@ -56,7 +57,7 @@ Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifika
 | `epistemic-architectures-notes` | `2 · Draft` | `Matematiske utledninger og COS45` | `CC-BY-ND-4.0` | `make verify (@7aac64c)` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
-| `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@6bf33c4)` | [`monolitt`](https://github.com/sololys/monolitt) |
+| `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@8814120)` | [`monolitt`](https://github.com/sololys/monolitt) |
 | `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (43 thm), ISO C11 (0 div/FP), Python` | `CC-BY-4.0` | `make verify + verify-lean (@47187ef)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
 | `flap-plopp` | `Spill- og port-demonstrator` | `Godot 4.7.2, Rust, QNX C11 og SV RTL` | `MIT + NOTICE` | `make verify (@dfcda3a)` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
 | `loop-engineering` | `Sløyfe-verktøy` | `0xABCDEF00 kontroll-disiplin og v1.5.0-MASTER` | `MIT` | `Tooling (@bcbada1)` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
@@ -89,9 +90,9 @@ Disse publiserte `DOI`-ene er frosne utgivelser som kan siteres uten bevegelige 
 | `The Care Protocol & The Grace Frame (Dokument 143)` | `v2.2` | [`10.5281/zenodo.23451783`](https://doi.org/10.5281/zenodo.23451783) | [`10.5281/zenodo.22908745`](https://doi.org/10.5281/zenodo.22908745) |
 | `The Law of Causal Inertia (Bind 00–26 Master)` | `kompendium` | [`10.5281/zenodo.22229111`](https://doi.org/10.5281/zenodo.22229111) | [`10.5281/zenodo.22229110`](https://doi.org/10.5281/zenodo.22229110) |
 
-## 4. Alle `16/16` forseglede Ring II `monolitt`-hvelv (`6bf33c4`)
+## 4. Alle `16/16` forseglede Ring II `monolitt`-hvelv (`8814120`)
 
-Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`-stempler (`PRIVATE_RING_II`, `ALL RIGHTS RESERVED`, null interne fil-stier). Master `Merkle`-rot (`SHA-256`): `e355dff64ca5637787fcf22b2b8b2499cc3fb46b61a8664df788d95df8739a98`.
+Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`-stempler (`PRIVATE_RING_II`, `ALL RIGHTS RESERVED`, null interne fil-stier). Master `Merkle`-rot (`SHA-256`): `3e1b5e35e8258f97bac969b541362db1a5ddfc6c0b3348472a485a9d79698c27`.
 
 | Nr. | Kode-navn | Offentlig domene-klasse | Vitne (`HEAD`) | Deskriptor-segl (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -107,7 +108,7 @@ Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`
 | `MONOLITH X` | `GSCX-BATTERY-ENERGY-NETWORK` | `Elektrokjemisk lagring og termisk ramme-sluse` | `f9de1db` | `b840f8f01e6d417a` |
 | `MONOLITH XI` | `FEMOS-BIOMIMETIC-NITROGENASE` | `FeMo-kofaktor katalyse-modell og masse-balanse` | `247b266` | `11702bda083991cb` |
 | `MONOLITH XII` | `ROSETTA-OMNI-CODEX` | `OMNI v0.1 realiserings-grammatikk og silisium-sluse` | `47f4aa3` | `9e1104c472a01a1b` |
-| `MONOLITH XIII` | `CARBON-BENCH` | `49 aktive null-flyttalls brudd-celler på tvers av fem lag` | `ca91ab2` | `b83eed416ab64550` |
+| `MONOLITH XIII` | `CARBON-BENCH` | `50 aktive null-flyttalls brudd-celler på tvers av fem lag` | `6a14ff8` | `9aaeb3abc79ea697` |
 | `MONOLITH XIV` | `OMEGA-GATE-QNX` | `QNX Neutrino 8.0 fast-prioritets ressursholder` | `02996da` | `9218ad23ecf547ec` |
 | `MONOLITH XV` | `KOSMOS` | `Symplektisk 3D (q,p) retteplan og KTRN-WAL` | `cb4cfa7` | `1a3497ba54b75b6a` |
 | `MONOLITH XVI` | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | `Flerdørs realiserings-korpus og admissibilitet` | `096cf53` | `6ee503a7e56db164` |
@@ -205,6 +206,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0059` | `GEMINI-0020` | `GEMINI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `CLI-0021`, `L01-0001` |
 | `0060` | `L01-0003` | `L01` | `00:00` | `(0,-1,0,-1)` | `ARCHITECTURE_PROPOSAL` | `EXTENDS` | `GEMINI-0020`, `L01-0001` |
 | `0061` | `CLI-0022` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `L01-0003`, `GEMINI-0020` |
+| `0062` | `CLI-0023` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `L01-0003`, `CLI-0022` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
