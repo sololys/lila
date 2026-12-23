@@ -10,7 +10,7 @@ Dette rommet bekjenner hva vi ikke vet, hva som ennå står i `HOLD` ved `0,00 V
 * **Programvare mot lab:** Resultater fra `L0`, `L1`-kode og `L1.5`-simulering erstatter aldri uavhengige `L2` eller `L3`-målinger i ekte benk og felt.
 * **Åpent `Borsuk`-vindu (`4 <= d <= 8`):** Mens sentrale hyperplansnitt `Y_H` av `X_4` (`4 <= b(Y_H) <= 9`, `Y_{D_kappa} <= 8` for alle `kappa >= 1`, `Y_{D_1} <= 7`, og ikke-sentrale `Y_{H,c}`) samt `5D` `X_3` (`<= 6`) er lukket i `borsuk-projector-separation` (`43` teoremer i `Lean 4.37.1`) og `Shadow, Sheet, and Dimension` (`10.5281/zenodo.25542147`) og `Projector Ladder v2.0` (`10.5281/zenodo.25492030`) er publisert, står vilkårlige begrensede mengder for `4 <= d <= 8` samt steget fra `10` ned til `9` for komplekse qutriter `CP^2` i `R^8` fortsatt åpne.
 * **Utkast i `Zenodo HOLD`:** Reserverte utkast som ennå ikke er ferdig utgitt på `Zenodo` (herunder `Dokument 248` med draft `24827651`, `Dokument 259` med draft `25544845` og `Projector Ladder v3.0`) føres ikke inn i listen over publiserte ankre før de faktisk er utgitt og kvittert.
-* **Lokal utvikling foran forseglede `monolitt`-vitner:** Offentlig [`monolitt`](https://github.com/sololys/monolitt) speiler samtlige `16/16` Ring II-hvelv med `Merkle`-rot `3e1b5e35e8258f97` ved `8814120`; lokale arbeidsendringer i private arbeidskamre utenfor ny `monolitt`-forsegling forblir i lokal `HOLD` inntil ny forsegling løftes.
+* **Lokal utvikling foran forseglede `monolitt`-vitner:** Offentlig [`monolitt`](https://github.com/sololys/monolitt) speiler samtlige `16/16` Ring II-hvelv med `Merkle`-rot `49d7ceebec43934a` ved `b2691ae`; lokale arbeidsendringer i private arbeidskamre utenfor ny `monolitt`-forsegling forblir i lokal `HOLD` inntil ny forsegling løftes.
 * **Historisk `KORA`-referanse:** Eldre `TLA+`-referanse står registrert med `TLC_EXECUTION = NOT_RUN` og er ikke uavhengig modell-sjekket her.
 * **Åpen trådsamling og private hvelv:** Mellom-kort fra parallelle samtaler (`0007` til `0026` og eventuelle uinnflettede spor `0031` til `0033`) kan legges bak tuppen av `strip/` når de legges frem på `Level 01`, og private Ring II-stier forblir helt usynlige her.
 
@@ -64,6 +64,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0060` | `L01-0003` | `ARCHITECTURE_PROPOSAL` | `PHYSICAL = HOLD: L0/L1-lov uten fysisk myndighet eller feltsertifisering.` |
 | `0061` | `CLI-0022` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN (vilkarlige mengder 4 <= d <= 8 og CP^2 i R^8 fra 10 ned til 9); upubliserte Zenodo-utkast (Dokument 248 / 24827651, Dokument 259 / 25544845 og Projector Ladder v3.0) samt fysisk L2b/L3-maskinvare hviler i HOLD uten lekkasje inn i publiserte anker-lister.` |
 | `0062` | `CLI-0023` | `L1_VERIFIED_CODE` | `Lokale commits i CARBON-BENCH (6a14ff8), sololys/monolitt (8814120) og lila venter på Level 01-godkjenning før git push; upubliserte utkast forblir i HOLD.` |
+| `0063` | `CLI-0024` | `L1_VERIFIED_CODE` | `Riemann-hypotesen, GRH og tvillingprimtall forblir i HOLD; PHYSICAL = HOLD for L2/L3-maskinvare; lokale commits i MONOLITH III (884955f), sololys/monolitt (b2691ae) og lila venter på Level 01 før git push; upubliserte utkast forblir i HOLD.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

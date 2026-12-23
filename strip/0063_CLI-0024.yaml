@@ -1,0 +1,43 @@
+CARD_ID: CLI-0024
+EPOCH_SEQ: 63
+PREVIOUS: CLI-0023
+PREV_HASH: 36daa9428ac131ecdd42a17b82fcbabd3b46ee873b357aa84da7c76ccd18f199
+TARGET:
+  - LILAH-0002
+  - CLI-0013
+  - L01-0003
+  - CLI-0023
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: TRUST_AND_CAPACITY_GATES
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - monolith:MONOLITH_III_KREATIVSYSTEMS1@884955f5d275c126020c6cbef348e714f65c8f3d
+  - git:sololys/monolitt@b2691aea25f5a29c463ff333724e8b25c5b32063
+RELATION: VERIFIES
+CLAIM: >
+  MONOLITH III i sololys/monolitt (b2691ae) løftes fra b4e1903 til 884955f
+  (deskriptor bfb32a926890501a, master Merkle-rot
+  49d7ceebec43934ac809669b0913bc24809b6c5d2aaacb97bec171fc7453ec18). Løftet
+  samler to lokale milepæler: ferdig Fraction-herding under LILAH-0004 og et
+  nytt flyttallsfritt mod-10 Dirichlet og Euler side-spor i C11 og Python.
+  Porten skiller enkelt-karakter chi_0 ved p=11^4 (14641/14640) fra lokalt
+  fire-karakters produkt ved s=1 (14641/10000), begrenser global pol ved s=1
+  til L(s, chi_0), bruker gamma1_midpoint (282695/20000) kun som
+  intervall-representant for zeta og chi_0, holder GRH i HOLD, skiller
+  manglende fsync i HOLD med bevart pending_seq fra payload-bytte i tamper=1
+  TRAP og sekvens-avspilling i klebrig KILL, og angir grensen for stigende
+  L01-reset tilbake til trygg HOLD 0x3C.
+EVIDENCE: >
+  LILAH-0004 suiter besto 42/42 tester (0,150 s). Dirichlet mod-10 side-sporet
+  besto 38/38 C11-vektorer under -mgeneral-regs-only og UBSan pluss ASan (0
+  xmm og 0 div i objdump, C11_CUMULATIVE_XOR=0x17ac116a7d15245d), 4/4
+  Python-paritetstester (XOR == 0), sluse OPEN 0xA5 (2 005 linjer), 0-float
+  AST (5/5), tørt kammer (3/3) og todelt manifest MANIFEST_OPEN (2 319 filer,
+  Delta_K = 0) ved 884955f. sololys/monolitt verify besto 17/17 ved b2691ae.
+OPEN: >
+  Riemann-hypotesen, GRH og tvillingprimtall forblir i HOLD; PHYSICAL = HOLD
+  for L2/L3-maskinvare; lokale commits i MONOLITH III (884955f),
+  sololys/monolitt (b2691ae) og lila venter på Level 01 før git push;
+  upubliserte utkast forblir i HOLD.
