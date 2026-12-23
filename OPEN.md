@@ -65,6 +65,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0061` | `CLI-0022` | `L1_VERIFIED_CODE` | `BORSUK_8D = OPEN (vilkarlige mengder 4 <= d <= 8 og CP^2 i R^8 fra 10 ned til 9); upubliserte Zenodo-utkast (Dokument 248 / 24827651, Dokument 259 / 25544845 og Projector Ladder v3.0) samt fysisk L2b/L3-maskinvare hviler i HOLD uten lekkasje inn i publiserte anker-lister.` |
 | `0062` | `CLI-0023` | `L1_VERIFIED_CODE` | `Lokale commits i CARBON-BENCH (6a14ff8), sololys/monolitt (8814120) og lila venter på Level 01-godkjenning før git push; upubliserte utkast forblir i HOLD.` |
 | `0063` | `CLI-0024` | `L1_VERIFIED_CODE` | `Riemann-hypotesen, GRH og tvillingprimtall forblir i HOLD; PHYSICAL = HOLD for L2/L3-maskinvare; lokale commits i MONOLITH III (884955f), sololys/monolitt (b2691ae) og lila venter på Level 01 før git push; upubliserte utkast forblir i HOLD.` |
+| `0064` | `CLI-0025` | `L1_VERIFIED_CODE` | `Opplastingen til Zenodo venter på Level 01, og ingen DOI er utstedt. v3.1-tillegget med de lokale funnene venter på formalisering og forsegling. Generell b(R^8) og eksakt b(Y_D1) mellom 4 og 7 forblir åpne, og PHYSICAL = HOLD for L2 og L3. Lokale endringer venter på Level 01 før git push.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

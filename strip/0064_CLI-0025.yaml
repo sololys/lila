@@ -1,0 +1,42 @@
+CARD_ID: CLI-0025
+EPOCH_SEQ: 64
+PREVIOUS: CLI-0024
+PREV_HASH: 57bb6342711b61ec91aa0278660ea9b74c94166723e16f7f3b63dc201c561a1d
+TARGET:
+  - CLI-0022
+  - CLI-0024
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: PROJECTOR_LADDER_V3_READY_FOR_DEPOSIT
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@47187efb8302530c80c3c353619d112f8f4d51b6
+RELATION: EXTENDS
+CLAIM: >
+  Projector Ladder v3.0 (borsuk-projector-separation@47187ef, 43 teoremer i
+  Lean 4.37.1) foreligger som arkivpakke klar for manuell Zenodo-opplasting
+  under konsept-DOI 10.5281/zenodo.25427605. Hele SHA-256-manifestet i pakken
+  stemmer, og zip-filen har SHA-256
+  4d83e06504fc9965a5e6449eaa6de0047c392a466f2c537f878dcb0ba188a3c0. Ingen
+  utgave-DOI er minted, så pakken regnes ikke som publisert. Lokale utkast
+  utenfor pakken står i HOLD og er ikke forseglet i noe offentlig repo: et
+  Lean-bevis i åtte teoremer for at de 24 Peres-strålene i Z^9 under G_9 ikke
+  kan projiseres til åtte dimensjoner med kvadrert tap under 4/3 (1/12 for Q =
+  z/4), terskler for ortogonale stråler i snittet kappa*u1^2 + u2^2 - u3^2 -
+  kappa*u4^2 = c*|u|^2 for alle kappa >= 1 (fire stråler bare ved c = 0, tre
+  ved |c| <= kappa/3, to ved |c| <= (kappa+1)/2), en øvre trapp med høyst 9, 8
+  og 4 deler for kappa > 1, og et bånd rundt kappa = 1 der sju deler holder.
+EVIDENCE: >
+  sha256sum -c i pakken ga null avvik. Lean 4.37.1 godtok den lokale modulen
+  uten sorryAx; aksiomene er propext, Classical.choice og Quot.sound. En lokal
+  C11- og Rust-port for trappen ga identisk FNV-hash over 10 624 320 kall,
+  UBSan og ASan rene, og 0 ortogonale par i samme celle over 220 kombinasjoner
+  av kappa og c etter at tilfellet |c| = 1 ble rettet. Trappen og
+  sjudelingsbåndet er utledet algebraisk og stikkprøvekontrollert, ikke
+  formalisert i Lean.
+OPEN: >
+  Opplastingen til Zenodo venter på Level 01, og ingen DOI er utstedt.
+  v3.1-tillegget med de lokale funnene venter på formalisering og forsegling.
+  Generell b(R^8) og eksakt b(Y_D1) mellom 4 og 7 forblir åpne, og PHYSICAL =
+  HOLD for L2 og L3. Lokale endringer venter på Level 01 før git push.

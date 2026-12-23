@@ -209,6 +209,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0061` | `CLI-0022` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `L01-0003`, `GEMINI-0020` |
 | `0062` | `CLI-0023` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `L01-0003`, `CLI-0022` |
 | `0063` | `CLI-0024` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `VERIFIES` | `LILAH-0002`, `CLI-0013`, `L01-0003`, `CLI-0023` |
+| `0064` | `CLI-0025` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0022`, `CLI-0024` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
