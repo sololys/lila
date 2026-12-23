@@ -66,6 +66,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0062` | `CLI-0023` | `L1_VERIFIED_CODE` | `Lokale commits i CARBON-BENCH (6a14ff8), sololys/monolitt (8814120) og lila venter på Level 01-godkjenning før git push; upubliserte utkast forblir i HOLD.` |
 | `0063` | `CLI-0024` | `L1_VERIFIED_CODE` | `Riemann-hypotesen, GRH og tvillingprimtall forblir i HOLD; PHYSICAL = HOLD for L2/L3-maskinvare; lokale commits i MONOLITH III (884955f), sololys/monolitt (b2691ae) og lila venter på Level 01 før git push; upubliserte utkast forblir i HOLD.` |
 | `0064` | `CLI-0025` | `L1_VERIFIED_CODE` | `Opplastingen til Zenodo venter på Level 01, og ingen DOI er utstedt. v3.1-tillegget med de lokale funnene venter på formalisering og forsegling. Generell b(R^8) og eksakt b(Y_D1) mellom 4 og 7 forblir åpne, og PHYSICAL = HOLD for L2 og L3. Lokale endringer venter på Level 01 før git push.` |
+| `0065` | `CLI-0026` | `L0_ALGEBRA` | `Tillegget er ikke lastet opp til Zenodo, og v3.0 venter fortsatt på manuell opplasting uten utstedt DOI. Generell b(R^8) og eksakt b(Y_D1) mellom 4 og 7 forblir åpne, og koblingen mellom Kolmogorov-bredde og Borsuk-fargetall er et bilde og ikke en implikasjon. Lokale øvrige funn fra 2026-12-23 står i HOLD som i CLI-0025.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

@@ -1,0 +1,37 @@
+CARD_ID: CLI-0026
+EPOCH_SEQ: 65
+PREVIOUS: CLI-0025
+PREV_HASH: 1542cba657cfafc8b64872ee3c0e7ffdb8562a474a32c41ce17f68ea1801e6a0
+TARGET:
+  - CLI-0025
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: KOLMOGOROV_WALL_PERES24_PUBLISHED_IN_REPO
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@88407971c32e607ee29d47a551ac14a8c72024ba
+RELATION: EXTENDS
+CLAIM: >
+  borsuk-projector-separation@8840797 legger til et datert tillegg
+  addenda/2026-12-23_KOLMOGOROV_PERES24 ved siden av de frosne v3.0-filene
+  uten å endre dem. Tillegget viser i åtte Lean 4.37.1-teoremer at de 24
+  Peres-strålene i Z^9 under metrikken G_9 = diag(1,1,1,2,2,2,2,2,2) ikke kan
+  projiseres til et lineært eller affint underrom av dimensjon åtte med
+  kvadrert tap under 4/3, og at 4/3 treffes eksakt av normalen
+  (2,0,0,0,1,1,1,-1,0). For de normaliserte projektorene Q = z/4 er grensen
+  1/12. Beviset går via rammeidentiteten sum z z^T G_9 = 32 I_9 og null
+  middelverdi. Dette er et eksakt resultat for en endelig mengde og ingen
+  løsning av Borsuks problem.
+EVIDENCE: >
+  Lean 4.37.1 godtok modulen uten sorryAx; aksiomene er propext,
+  Classical.choice og Quot.sound, og to av teoremene bruker ingen aksiomer.
+  Heltallsverifikatoren ga KOLMOGOROV_PERES24=PASS uten flyttall, og sha256sum
+  -c i tilleggsmappen ga tre av tre OK. Overgangen fra heltall til reelle m er
+  en polynomidentitet og ikke en egen Lean-setning.
+OPEN: >
+  Tillegget er ikke lastet opp til Zenodo, og v3.0 venter fortsatt på manuell
+  opplasting uten utstedt DOI. Generell b(R^8) og eksakt b(Y_D1) mellom 4 og 7
+  forblir åpne, og koblingen mellom Kolmogorov-bredde og Borsuk-fargetall er
+  et bilde og ikke en implikasjon. Lokale øvrige funn fra 2026-12-23 står i
+  HOLD som i CLI-0025.
