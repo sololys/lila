@@ -1,0 +1,42 @@
+CARD_ID: CLI-0027
+EPOCH_SEQ: 66
+PREVIOUS: CLI-0026
+PREV_HASH: 868de330dcf7dadfa0ec468f0635fdbcbbb48765f95b77d53c5496c7719e7bdb
+TARGET:
+  - CLI-0026
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: TAMMES_PACKING_AND_NONCENTRAL_DKAPPA_LEAN4
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@7a016a87cb5ad0e49ee0a5c10b147c872cf341ee
+RELATION: EXTENDS
+CLAIM: >
+  borsuk-projector-separation@7a016a8 legger til et datert tillegg
+  addenda/2026-12-24_TAMMES_AND_NONCENTRAL_DKAPPA ved siden av frosne v3.0- og
+  2026-12-23-filer uten å endre dem. Tolv nye Lean 4.37.1-teoremer beviser
+  eksakt Tammes-pakking for D_6 i Z[phi] (1/5, inkludert 12-hjørners
+  ikosaeder), Peres-24 i R^4 (1/2) og Peres-24 i (Z^9, G_9) (1/9), samt
+  universelle ortogonale terskler for alle rasjonale kappa >= 1 på
+  ikke-sentrale snitt Y_{D_kappa, c} (K_4 tvinger c = 0, K_3 tvinger |c| <=
+  kappa/3, K_2 tvinger |c| <= (kappa+1)/2 med eksplisitt heltallsvitne).
+  Samtidig skiller beviset seks kube-flate-kjegler (minste cosinus -1/3, som
+  lukker |c| > (kappa+3)/4 med gap (4|c| - kappa - 3)/(3(kappa - 1))) fra fire
+  tetraeder-Voronoi-kjegler (minste cosinus -1/sqrt(3)): ved kappa = 325/19 og
+  c = 100/19 > 191/38 ligger både u = (5, -3, 3, 3) og v = (3, 5, 0, 0) på
+  snittet og i samme kjegle C_0 med u . v = 0, mens fire tetraeder-kjegler
+  lukker universelt fra |c| >= (3*kappa + 5)/8 med fast heltallsgap 1/72 via
+  676 > 675.
+EVIDENCE: >
+  Lean 4.37.1 godtok alle tolv teoremene i TammesAndNoncentralDkappa.lean uten
+  Mathlib, sorryAx eller ofReduceBool (kun propext, Classical.choice og
+  Quot.sound, og 0 aksiomer på moteksempelet). Heltallsverifikatoren
+  verify_tammes_and_noncentral.py besto uten flyttall over 5 475 kube-par og 2
+  169 tetraeder-par, make verify i hovedrepoet passerte 100 %, og sha256sum -c
+  i tilleggsmappen ga 3 av 3 OK.
+OPEN: >
+  Radikal-vitner for K_3 ved |c| = kappa/3, Q^4-umuligheten ved c = 1/3,
+  sju-delingsbåndet rundt kappa = 1 og opplasting av v3.0 til Zenodo gjenstår.
+  Generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7, og b(CP^2)
+  fra 10 ned til 9 står fortsatt åpne.
