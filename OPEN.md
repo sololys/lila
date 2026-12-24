@@ -71,6 +71,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0067` | `CLI-0028` | `L1_VERIFIED_CODE` | `Generell Kalai 3^d-formodning for d >= 5, opplasting av v3.0 under 10.5281/zenodo.25427605, generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7, og b(CP^2) fra 10 ned til 9 står fortsatt åpne i HOLD.` |
 | `0068` | `CLI-0029` | `L1_VERIFIED_CODE` | `Generell b(R^d) for 4 <= d <= 8, generell Kalai 3^d for d >= 5, eksakt b(Y_D1) mellom 4 og 7, b(CP^2) fra 10 ned til 9 og v3.0-opplasting under 10.5281/zenodo.25427605 står fortsatt åpne i HOLD.` |
 | `0069` | `CLI-0030` | `L1_VERIFIED_CODE` | `Generell Kalai 3^d for d >= 5, generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7, b(CP^2) fra 10 ned til 9 og v3.0-opplasting under 10.5281/zenodo.25427605 står fortsatt åpne i HOLD.` |
+| `0070` | `CLI-0031` | `L1_VERIFIED_CODE` | `Generell Kalai 3^d for d >= 5, generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7 og b(CP^2) fra 10 ned til 9 står fortsatt åpne i HOLD.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
