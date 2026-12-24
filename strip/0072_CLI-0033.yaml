@@ -1,0 +1,44 @@
+CARD_ID: CLI-0033
+EPOCH_SEQ: 72
+PREVIOUS: CLI-0032
+PREV_HASH: 711665aad598932d1f20b4c5d7c1bf656c4a4bb4d71a3bf9167f1c17966abda1
+TARGET:
+  - CLI-0030
+  - CLI-0032
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: BORSUK_PUBLIC_API_17_CORE_THEOREM_LOCK
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@45a733dac066957986b0a1fbbd90895b5782a8d2
+  - doi:10.5281/zenodo.25592427
+RELATION: EXTENDS
+CLAIM: >
+  borsuk-projector-separation@45a733d legger til et ikke-destruktivt tillegg
+  addenda/2026-12-24_PUBLIC_API som indekserer samtlige 116 offentlige
+  theorem-deklarasjoner over 16 Lean 4.37.1-filer (17 bærende hovedteoremer
+  fordelt på 6 søyler, 44 støttesetninger og 55 urørte fargeskruer og lokale
+  hjelpelemmaer; 255 private = 371 totalt) med 0 byte endret i SHA-256-frosne
+  Zenodo v3.0-rotfiler (10.5281/zenodo.25592427), tidligere forseglede tillegg
+  eller lakefile.lean. Søyle 3 låser begge kjegleregimene rett vei:
+  noncentral_dkappa_six_cube_cones_cover_gap (6 terningkjegler, gulv -1/3 helt
+  ned til |c| > (kappa + 3)/4) sammen med
+  tetrahedron_4cone_counterexample_above_k3_over_4 og
+  noncentral_dkappa_four_tetra_cones_cover_gap (4 tetraederkjegler på høyere
+  |c|-terskel). Kompilering avdekket to ekte rot-navneromskollisjoner i
+  tidligere forseglede tillegg (ZPhi i TammesAndNoncentralDkappa.lean og dot4
+  i KolmogorovPeres24.lean mot BorsukProjectorSeparation.lean); låsen deles
+  derfor rent i tre disjunkte navneromsfiler: PublicApi.lean (12 teoremer over
+  5 frosne rotmoduler og 5 navneroms-tillegg), PublicApiTammes.lean (4
+  teoremer) og PublicApiKolmogorov.lean (1 teorem).
+EVIDENCE: >
+  Frakoblet verify_public_api.sh via midlertidig /tmp LEAN_PATH passerte
+  [PUBLIC_API_GATE=PASS] i Lean 4.37.1 for samtlige 17/17 kjerne-teoremer (12
+  + 4 + 1) over 12 direkte + 1 transitiv modul (0 sorryAx, 0 ofReduceBool, 0
+  advarsler, 0 endrede rot-bytes), sammen med addenda/2026-12-24_PUBLIC_API/
+  SHA256SUMS.txt (5/5 OK) og full make verify i borsuk-projector-separation
+  (37/37 frosne rot-sjekksummer OK).
+OPEN: >
+  Generell Kalai 3^d for d >= 5, generell b(R^d) for 4 <= d <= 8, eksakt
+  b(Y_D1) mellom 4 og 7 og b(CP^2) fra 10 ned til 9 står åpne i HOLD.
