@@ -1,0 +1,37 @@
+CARD_ID: CLI-0035
+EPOCH_SEQ: 74
+PREVIOUS: CLI-0034
+PREV_HASH: dc009acc11ed232031b465ec9c797b43e88969f7a070ba7e7d4341f71cf60fe4
+TARGET:
+  - CLI-0034
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: SKRIVEVAERELSET_GRANITTSNITTET_AND_PLANSJE_75_B5
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/skrivevaerelset@fda011dc346dc86a32d3c9072641b04eaf0d9131
+  - git:sololys/borsuk-projector-separation@1021316f20cb7b6e45c818603fe3258f1e30ea4b
+  - doi:10.5281/zenodo.25592427
+RELATION: EXTENDS
+CLAIM: >
+  skrivevaerelset@fda011d publiserer essayet
+  GRANITTSNITTET_OG_PUSTEN_I_VERKSTEDET.md sammen med den rettede B5-plansjen
+  Plansje 75 (75_LOCUS_ZERO_MODELLSKISSE_v1_7_B5.pdf og .png på 2 953 x 2 079
+  px) indeksert øverst i arkivlisten i README.md. Essayet binder
+  Granittsnittet (paritetsveggen Q(-n) = Q(n), 57 av 64 tapte seks-takts
+  historier uten strimmel, d_8^2(Q_24) = 1/12, tau_thermo og portordenen KILL
+  > TRAP > HOLD > OPEN) sammen med Pusten i verkstedet og tre-stegs
+  BGG-skjelettspaltingen (felt-bobler i HOLD ved Delta Q = 0, subtraktiv
+  reduksjon i 4D ||v||^2 i {3, 6} skilt fra 9D-norm 12 under G_9, og
+  orienterings-biten flyttet ut som betalt rand-hengsel på dM ved Delta Q >
+  0).
+EVIDENCE: >
+  make verify i skrivevaerelset passerte MORANDI_PUBLIC_SURFACE=PASS
+  (text_files=261, local_links=353, leaks=0, broken_links=0) og
+  KONSEPTUELL_GRANITT_PARITY=PASS (4/4 kopier uendret). Plansje 75 B5-PDF og
+  PNG er kontroll-lest i høy oppløsning (0 kollisjoner) og kryssbundet til
+  borsuk-projector-separation@1021316 (PARITY_DIGEST=0x60300a8e0dbdfee5).
+OPEN: >
+  Fysisk plassering, ruting og pinnemåling på silisium står i HOLD (0,00 V
+  DC), og åpne Borsuk-spørsmål (4 <= d <= 8, b(CP^2) 10 -> 9) forblir åpne.

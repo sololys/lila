@@ -54,7 +54,7 @@ Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifika
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `sololys` | `Profil og inngang i (0,0)` | `Portal og fem-trinns ryggmarg` | `MIT` | `Indeks (@ac52b7e)` | [`sololys`](https://github.com/sololys/sololys) |
 | `lila` | `0 · Orientation (LLM-HQ)` | `Ovalen L_2, strimmel og Python stdlib` | `ALL_RIGHTS_RESERVED` | `make verify (denne tuppen)` | [`lila`](https://github.com/sololys/lila) |
-| `skrivevaerelset` | `1 · Word` | `Bøker, essens og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@8814006)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
+| `skrivevaerelset` | `1 · Word` | `Bøker, essens og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@fda011d)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
 | `epistemic-architectures-notes` | `2 · Draft` | `Matematiske utledninger og COS45` | `CC-BY-ND-4.0` | `make verify (@7aac64c)` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
@@ -221,6 +221,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0071` | `CLI-0032` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0030`, `CLI-0031` |
 | `0072` | `CLI-0033` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0030`, `CLI-0032` |
 | `0073` | `CLI-0034` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0032`, `CLI-0033` |
+| `0074` | `CLI-0035` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0034` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
