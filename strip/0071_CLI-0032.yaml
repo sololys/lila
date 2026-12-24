@@ -1,0 +1,38 @@
+CARD_ID: CLI-0032
+EPOCH_SEQ: 71
+PREVIOUS: CLI-0031
+PREV_HASH: c49b727b425f8c7842bd882bba20444241f4259413919fbeb9f132de1a20a56e
+TARGET:
+  - CLI-0030
+  - CLI-0031
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: QUADRICS_H2_R45_PERES24_100_LEAN_THEOREMS
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@762950592cb74b2f5303ffb690331f7c817e037f
+RELATION: EXTENDS
+CLAIM: >
+  borsuk-projector-separation@7629505 legger til det daterte tillegget
+  addenda/2026-12-24_QUADRICS_H2_R45_PERES24 med 6 nye frittstående Lean
+  4.37.1-teoremer og løfter bevisrommet til eksakt 100 teoremer (0 sorryAx, 0
+  ofReduceBool, 0 Mathlib): (a) H_2 (+) H_2 (orden 2 i 9D) og Faraday R_45 (+)
+  R_45 (orden 4 i 9D via Q(-u) = Q(u), halvert fra orden 8 i 4D) bevarer G_9,
+  låser h_1 og bytter primær og dual 24-celle én-til-én med (h_2, h_3) <->
+  (Q_12, Q_34); (b) halvvridningen I_2 (+) H_2 spalter Peres-24 i 8 bevarte (A
+  u C_1) + 8 med 4D norm^2 = 3 (C_2 u C_3 inn i Pi_4^B) + 8 med 4D norm^2 = 6
+  (B_e u B_o); (c) alle 6 klassiske kvadrikker over Peres-24 (totalt 24
+  K_4-tetrader) viser skiftet på c = Tr(H)/4 fra primær 24-celle (kule,
+  kjegle: B_e, B_o) til dual 24-celle (elliptisk paraboloide: C_2, C_3 +
+  (0,0,1,-1)) og 0 stråler på parabolsk sylinder ved c = 1/4; og (d)
+  universell torus-determinant det(M_torus) = -4 * R^4 uavhengig av rørradien
+  r.
+EVIDENCE: >
+  Offline Lean 4.37.1 kompilerte QuadricsH2R45Peres24.lean med exit 0 (6/6
+  teoremer, 0 advarsler, 0 sorryAx, 0 ofReduceBool). Frittstående 0-flyttalls
+  og 0-divisjons Python-kontroll verify_quadrics_h2_r45_peres24.py, sha256sum
+  -c og make verify i borsuk-projector-separation passerte 100 %.
+OPEN: >
+  Generell Kalai 3^d for d >= 5, generell b(R^d) for 4 <= d <= 8, eksakt
+  b(Y_D1) mellom 4 og 7 og b(CP^2) fra 10 ned til 9 står åpne i HOLD.
