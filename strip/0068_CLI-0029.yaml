@@ -1,0 +1,45 @@
+CARD_ID: CLI-0029
+EPOCH_SEQ: 68
+PREVIOUS: CLI-0028
+PREV_HASH: 35b1613da93d0cb5c24e473a65c665fd4b98600ec53778c2b6d4f09b47c92d17
+TARGET:
+  - CLI-0028
+  - CLI-0020
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: PERES24_MIN_HAMMING_6_LEAN4_AND_QR9D_PARITY_PROBE
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@0643fe0f19a60a624dd154c0f127b44fcaa46882
+RELATION: EXTENDS
+CLAIM: >
+  borsuk-projector-separation@0643fe0 legger til det daterte tillegget
+  addenda/2026-12-24_PERES24_LINEAR_MIN_HAMMING_6 med 8 nye frittstående Lean
+  4.37.1-teoremer (totalt 80 teoremer i repoet, 0 sorryAx, 0 ofReduceBool, 0
+  Mathlib) som beviser eksakt globalt Hamming-minimum min d_H(c_lin, c_gyldig)
+  = 6 for den lineære ROX-90-regelen a = (2, 1, 0, 1, 2, -2, -1, 2, -1) mod 5
+  over samtlige gyldige 5-farginger av Peres-24 i (Z^9, G_9). Beviset viser
+  via 64-trippel-sperre over (A, Be, Bo) at alpha(Peres-24) <= 5 universelt
+  for enhver uavhengig mengde, slik at ubrukt spor 5 må få minst 4 punkter,
+  høyst 2 av dem i klikkparet Bo u C2, som tvinger minst 2 flyttinger utenfor
+  pluss 4 over de fire disjunkte konflikt-kantene i Bo u C2 (4 + 2 = 6, nådd
+  av cValid med maks innen-farge avstand 24 < 32), samt eksakt 60-gitter
+  ROX-90-bijeksjon (24/24 unike punkter, XOR == 0). Samtidig skiller 350 x
+  350-motprøven på to-lags Veronese-gitteret årsaken til rang og paritet: på
+  350 x 350 holder z_8 - z_4 = z_9 - z_5 kun på 177 hvite diagonal-piksler
+  (brytes på 61 720 utenfor diagonalen) slik at rang forblir 8D, mens
+  egenlags-gulvet kollapser fra 697 til 0 og gir en eksakt ortogonal K_3
+  ((0,0,0), (349,349,0), (1,348,1)) som tvinger b >= 3.
+EVIDENCE: >
+  Offline Lean 4.37.1 kompilerte Peres24LinearMinHamming6.lean med exit 0 (8
+  teoremer, peres24_norm_and_diam_edges uten aksiomer, 0 sorryAx, 0
+  ofReduceBool). Frittstående 0-flyttalls og 0-divisjons Python-kontroll
+  verify_peres24_linear_min_hamming_6.py (0 AST-feil) bekreftet 64/64
+  trippel-sperrer, 96 uavhengige 5-mengder, 0 6-mengder, umulig d_H <= 5,
+  oppnådd d_H = 6 og ROX-90 XOR == 0. make verify og sha256sum -c i
+  borsuk-projector-separation passerte 100 % uten å røre frosne rotfiler.
+OPEN: >
+  Generell b(R^d) for 4 <= d <= 8, generell Kalai 3^d for d >= 5, eksakt
+  b(Y_D1) mellom 4 og 7, b(CP^2) fra 10 ned til 9 og v3.0-opplasting under
+  10.5281/zenodo.25427605 står fortsatt åpne i HOLD.

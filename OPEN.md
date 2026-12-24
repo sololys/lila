@@ -69,6 +69,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0065` | `CLI-0026` | `L0_ALGEBRA` | `Tillegget er ikke lastet opp til Zenodo, og v3.0 venter fortsatt på manuell opplasting uten utstedt DOI. Generell b(R^8) og eksakt b(Y_D1) mellom 4 og 7 forblir åpne, og koblingen mellom Kolmogorov-bredde og Borsuk-fargetall er et bilde og ikke en implikasjon. Lokale øvrige funn fra 2026-12-23 står i HOLD som i CLI-0025.` |
 | `0066` | `CLI-0027` | `L0_ALGEBRA` | `Radikal-vitner for K_3 ved \|c\| = kappa/3, Q^4-umuligheten ved c = 1/3, sju-delingsbåndet rundt kappa = 1 og opplasting av v3.0 til Zenodo gjenstår. Generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7, og b(CP^2) fra 10 ned til 9 står fortsatt åpne.` |
 | `0067` | `CLI-0028` | `L1_VERIFIED_CODE` | `Generell Kalai 3^d-formodning for d >= 5, opplasting av v3.0 under 10.5281/zenodo.25427605, generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7, og b(CP^2) fra 10 ned til 9 står fortsatt åpne i HOLD.` |
+| `0068` | `CLI-0029` | `L1_VERIFIED_CODE` | `Generell b(R^d) for 4 <= d <= 8, generell Kalai 3^d for d >= 5, eksakt b(Y_D1) mellom 4 og 7, b(CP^2) fra 10 ned til 9 og v3.0-opplasting under 10.5281/zenodo.25427605 står fortsatt åpne i HOLD.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
