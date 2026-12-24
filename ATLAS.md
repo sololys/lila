@@ -48,17 +48,17 @@ Bare vedtak fra `L01` og kryss-prøvde `VERIFIES`-kort slipper inn her, mens lø
 
 ## 2. Offentlige rom i `sololys` (`10/10`)
 
-Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifikasjon og låste `HEAD`-koordinater pr. `2026-12-21`.
+Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifikasjon og låste `HEAD`-koordinater pr. `2026-12-24`.
 
 | Repo | Rolle i konstellasjonen | Domene og underlag | Lisens | Verifikasjon og `HEAD` | Offentlig lenke |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `sololys` | `Profil og inngang i (0,0)` | `Portal og fem-trinns ryggmarg` | `MIT` | `Indeks (@ac52b7e)` | [`sololys`](https://github.com/sololys/sololys) |
+| `sololys` | `Profil og inngang i (0,0)` | `Ortogonalt (0,0)-aksekors og seks-rings-atlas` | `MIT` | `Indeks (@b0a7964)` | [`sololys`](https://github.com/sololys/sololys) |
 | `lila` | `0 · Orientation (LLM-HQ)` | `Ovalen L_2, strimmel og Python stdlib` | `ALL_RIGHTS_RESERVED` | `make verify (denne tuppen)` | [`lila`](https://github.com/sololys/lila) |
 | `skrivevaerelset` | `1 · Word` | `Bøker, essens og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@fda011d)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
 | `epistemic-architectures-notes` | `2 · Draft` | `Matematiske utledninger og COS45` | `CC-BY-ND-4.0` | `make verify (@7aac64c)` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
-| `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@b2691ae)` | [`monolitt`](https://github.com/sololys/monolitt) |
+| `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@8535a0b)` | [`monolitt`](https://github.com/sololys/monolitt) |
 | `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (100 thm, 17 PublicApi), C11/Rust/SV-RTL/iCE40 (0 div/FP)` | `CC-BY-4.0` | `make verify + verify-lean (@1021316)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
 | `flap-plopp` | `Spill- og port-demonstrator` | `Godot 4.7.2, Rust, QNX C11 og SV RTL` | `MIT + NOTICE` | `make verify (@dfcda3a)` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
 | `loop-engineering` | `Sløyfe-verktøy` | `0xABCDEF00 kontroll-disiplin og v1.5.0-MASTER` | `MIT` | `Tooling (@bcbada1)` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
@@ -93,9 +93,9 @@ Disse publiserte `DOI`-ene er frosne utgivelser som kan siteres uten bevegelige 
 | `The Care Protocol & The Grace Frame (Dokument 143)` | `v2.2` | [`10.5281/zenodo.23451783`](https://doi.org/10.5281/zenodo.23451783) | [`10.5281/zenodo.22908745`](https://doi.org/10.5281/zenodo.22908745) |
 | `The Law of Causal Inertia (Bind 00–26 Master)` | `kompendium` | [`10.5281/zenodo.22229111`](https://doi.org/10.5281/zenodo.22229111) | [`10.5281/zenodo.22229110`](https://doi.org/10.5281/zenodo.22229110) |
 
-## 4. Alle `16/16` forseglede Ring II `monolitt`-hvelv (`b2691ae`)
+## 4. Alle `16/16` forseglede Ring II `monolitt`-hvelv (`8535a0b`)
 
-Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`-stempler (`PRIVATE_RING_II`, `ALL RIGHTS RESERVED`, null interne fil-stier). Master `Merkle`-rot (`SHA-256`): `49d7ceebec43934ac809669b0913bc24809b6c5d2aaacb97bec171fc7453ec18`.
+Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`-stempler (`PRIVATE_RING_II`, `ALL RIGHTS RESERVED`, null interne fil-stier). Master `Merkle`-rot (`SHA-256`): `d8d5abc96b7c8116437c69a7dae3f5f1df085686673947321abde236ea3717fd`.
 
 | Nr. | Kode-navn | Offentlig domene-klasse | Vitne (`HEAD`) | Deskriptor-segl (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`
 | `MONOLITH II` | `BRAHMAN.1` | `GF(2^8) syndrom-algebra og maskinvare-kjerne` | `192fa2f` | `617caeb0abacb332` |
 | `MONOLITH III` | `KREATIVSYSTEMS.1` | `Deterministisk utgivelses-syntese og orkestrering` | `884955f` | `bfb32a926890501a` |
 | `MONOLITH IV` | `RTDRA` | `Sanntids ruting med Lyapunov-skranke` | `487d307` | `d9a0cf37442d73b1` |
-| `MONOLITH V` | `AIC-COACHING-SOVEREIGN-ENGINE` | `Rådgivende sluse og påstands-drift-vakt` | `13e4026` | `4c4023b272f91d27` |
+| `MONOLITH V` | `AIC-COACHING-SOVEREIGN-ENGINE` | `Rådgivende sluse og påstands-drift-vakt` | `670aa58` | `37347725fb393ef2` |
 | `MONOLITH VI` | `TONDERSHEELD` | `Yttervegg-isolasjon og fail-closed grense` | `823b3f3` | `67c7d37ce517191c` |
 | `MONOLITH VII` | `FASE-SPEIL-ENIGMA` | `Involusjons-speil, 3D GIT og SMT-LIB2-vakt` | `ad0c28b` | `d252548c873bcae8` |
 | `MONOLITH VIII` | `INFRANETT` | `Luftgap-samband, 88 B FRAM-ring og P-mot-NP` | `6a5e42e` | `da1aadb6cdecede7` |
@@ -222,6 +222,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0072` | `CLI-0033` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0030`, `CLI-0032` |
 | `0073` | `CLI-0034` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0032`, `CLI-0033` |
 | `0074` | `CLI-0035` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0034` |
+| `0075` | `CLI-0036` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0035`, `GEMINI-0020`, `CLI-0024` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
