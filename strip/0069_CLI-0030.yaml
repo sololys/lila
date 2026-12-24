@@ -1,0 +1,40 @@
+CARD_ID: CLI-0030
+EPOCH_SEQ: 69
+PREVIOUS: CLI-0029
+PREV_HASH: 5b128ac81576d8658251e710640deada3881850498a3a3b45adf4160a6236c61
+TARGET:
+  - CLI-0028
+  - CLI-0029
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: PERES24_F4_EDGE_SPLIT_18_18_72_LEAN4
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@7a6bf98523cea29a9a4830e1eeb697789799cb95
+RELATION: EXTENDS
+CLAIM: >
+  borsuk-projector-separation@7a6bf98 legger til det daterte tillegget
+  addenda/2026-12-24_PERES24_F4_EDGE_SPLIT_18_18_72 med 5 nye frittstående
+  Lean 4.37.1-teoremer (totalt 85 teoremer i repoet, 0 sorryAx, 0
+  ofReduceBool, 0 Mathlib) som beviser den eksakte F_4-kantspaltingen av de
+  108 ortogonale diameter-kantene i Peres-24 mellom de to duale 24-cellene
+  S_long = A u Be u Bo (12 stråler, 24 lange røtter med norm^2 = 4) og S_short
+  = C1 u C2 u C3 (12 stråler, 24 korte D_4-røtter med norm^2 = 2): eksakt 18
+  indre kanter i S_long (3 x K_4, 0 kanter mellom A, Be og Bo), eksakt 18
+  indre kanter i S_short (3 x K_4, 0 kanter mellom C1, C2 og C3) og eksakt 72
+  tverr-kanter mellom de to cellene (6-regulær todelt graf der hver stråle
+  treffer 2 ortogonale naboer i hver av de 3 motsatte tetradene). Summen er
+  eksakt 18 + 18 + 72 = 108, som avviser gjetningen 36 + 36 + 36 = 108.
+EVIDENCE: >
+  Offline Lean 4.37.1 kompilerte Peres24F4EdgeSplit.lean med exit 0 (5
+  teoremer, 2 uten aksiomer, 0 sorryAx, 0 ofReduceBool), inkludert komplett
+  24-hjørners vinkel-spektrum (1, 1, 8, 8, 6) på begge 24-cellene.
+  Frittstående 0-flyttalls og 0-divisjons Python-kontroll
+  verify_peres24_f4_edge_split.py (0 AST-feil), sha256sum -c og make verify i
+  borsuk-projector-separation passerte 100 % uten å røre frosne eller
+  tidligere forseglede filer.
+OPEN: >
+  Generell Kalai 3^d for d >= 5, generell b(R^d) for 4 <= d <= 8, eksakt
+  b(Y_D1) mellom 4 og 7, b(CP^2) fra 10 ned til 9 og v3.0-opplasting under
+  10.5281/zenodo.25427605 står fortsatt åpne i HOLD.

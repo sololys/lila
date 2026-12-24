@@ -59,7 +59,7 @@ Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifika
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
 | `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@b2691ae)` | [`monolitt`](https://github.com/sololys/monolitt) |
-| `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (80 thm), ISO C11 (0 div/FP), Python` | `CC-BY-4.0` | `make verify + verify-lean (@0643fe0)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
+| `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (85 thm), ISO C11 (0 div/FP), Python` | `CC-BY-4.0` | `make verify + verify-lean (@7a6bf98)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
 | `flap-plopp` | `Spill- og port-demonstrator` | `Godot 4.7.2, Rust, QNX C11 og SV RTL` | `MIT + NOTICE` | `make verify (@dfcda3a)` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
 | `loop-engineering` | `Sløyfe-verktøy` | `0xABCDEF00 kontroll-disiplin og v1.5.0-MASTER` | `MIT` | `Tooling (@bcbada1)` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
 
@@ -215,6 +215,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0066` | `CLI-0027` | `CLI` | `01:01` | `(1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `CLI-0026` |
 | `0067` | `CLI-0028` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0027` |
 | `0068` | `CLI-0029` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0028`, `CLI-0020` |
+| `0069` | `CLI-0030` | `CLI` | `01:01` | `(1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0028`, `CLI-0029` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
