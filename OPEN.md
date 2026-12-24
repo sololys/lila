@@ -74,6 +74,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0070` | `CLI-0031` | `L1_VERIFIED_CODE` | `Generell Kalai 3^d for d >= 5, generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7 og b(CP^2) fra 10 ned til 9 står fortsatt åpne i HOLD.` |
 | `0071` | `CLI-0032` | `L1_VERIFIED_CODE` | `Generell Kalai 3^d for d >= 5, generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7 og b(CP^2) fra 10 ned til 9 står åpne i HOLD.` |
 | `0072` | `CLI-0033` | `L1_VERIFIED_CODE` | `Generell Kalai 3^d for d >= 5, generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1) mellom 4 og 7 og b(CP^2) fra 10 ned til 9 står åpne i HOLD.` |
+| `0073` | `CLI-0034` | `L1_VERIFIED_CODE` | `Fysisk plassering, ruting og icetime STA på fysisk iCE40UP5K-kort samt generell b(R^d) for 4 <= d <= 8 og b(CP^2) fra 10 ned til 9 står åpne i HOLD.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
