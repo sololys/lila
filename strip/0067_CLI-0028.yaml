@@ -1,0 +1,40 @@
+CARD_ID: CLI-0028
+EPOCH_SEQ: 67
+PREVIOUS: CLI-0027
+PREV_HASH: 3cfff6708538fe96fa055479c9adcf5f6513f05dfdf05c82182a868e80394f17
+TARGET:
+  - CLI-0027
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: ZENODO_25588147_AND_KALAI_HANNER_F4_24CELL_LEAN4
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - doi:10.5281/zenodo.25588147
+  - git:sololys/borsuk-projector-separation@6cca0eebae1266352d5996b960ddc44c72fd1d92
+RELATION: EXTENDS
+CLAIM: >
+  To offentlige milepæler pr. 2026-12-24 er verifisert og forankret. (a) Det
+  tospråklige fem-siders tillegget Projective Tammes Packing and Noncentral
+  Projector Slices Y_{D_kappa,c} er publisert åpent på Zenodo som
+  doi:10.5281/zenodo.25588147 (konsept-DOI 10.5281/zenodo.25588146, knyttet
+  til 10.5281/zenodo.25427605 med isSupplementTo, 9 av 9 filer bekreftet med
+  eksakt MD5 og 0 lekkasjer). (b) borsuk-projector-separation@6cca0ee legger
+  til det daterte tillegget addenda/2026-12-24_KALAI_HANNER_AND_F4_24CELL med
+  ni nye frittstående Lean 4.37.1-teoremer (totalt 72 teoremer i repoet) som
+  formaliserer Hanner-trær, polar involusjon t.dual.dual = t, hovedsetningen
+  s(H) = 3^d, 3-kube/oktaeder (27 = 3^3), den selv-duale 24-cellen (241 > 81 =
+  3^4), og den eksakte F_4-spaltingen av Peres-24 i to duale 24-celler (A u Be
+  u Bo med norm^2 = 4 og C1 u C2 u C3 med norm^2 = 2, begge med 96 kanter og
+  24 oktaeder-fasetter).
+EVIDENCE: >
+  Lean 4.37.1 godtok alle 9 teoremene i KalaiHannerAnd24Cell.lean (7 uten
+  aksiomer, 0 sorryAx, 0 ofReduceBool). Flyttallsfri Python-kontroll
+  verify_kalai_hanner_24cell.py bekreftet 275 Hanner-trær opp til dim 5, 48
+  F_4-røtter, 96+96 kanter, 24 regulære oktaeder-fasetter og eksakt 24/24
+  bijeksjon med Peres-24. make verify i borsuk-projector-separation og
+  sha256sum -c i tilleggsmappen passerte 100 % uten å røre frosne rotfiler.
+OPEN: >
+  Generell Kalai 3^d-formodning for d >= 5, opplasting av v3.0 under
+  10.5281/zenodo.25427605, generell b(R^d) for 4 <= d <= 8, eksakt b(Y_D1)
+  mellom 4 og 7, og b(CP^2) fra 10 ned til 9 står fortsatt åpne i HOLD.
