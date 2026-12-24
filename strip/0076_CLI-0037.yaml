@@ -1,0 +1,36 @@
+CARD_ID: CLI-0037
+EPOCH_SEQ: 76
+PREVIOUS: CLI-0036
+PREV_HASH: 8260d6838d85a423edc0b424b10cc7c497e556ade127871ce31e2a6e90348b4d
+TARGET:
+  - CLI-0036
+ORIGIN: CLI
+POSITION: "01:01"
+CIRCLE_COORDS: [ 1, 0, 1, 0 ]
+ROOT: INFRANETT_TWO_WAY_SI_Z3_SLUICE_AND_MONOLITH_VIII_SEAL
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/monolitt@3020ff13f40c649a50f818bf575c6c660b5453f1
+  - monolith:MONOLITH_VIII_INFRANETT@b28adb5
+RELATION: EXTENDS
+CLAIM: >
+  MONOLITH VIII (INFRANETT) er loftet fra 6a5e42e til b28adb5 og forseglet i
+  sololys/monolitt@3020ff1 (deskriptor 849ef3ffb64432b2, Master Merkle-rot
+  3908dd82d2f5d8f643abb6b53dffa321fedc873bbcbb19cc9d3d590b893a362a). Tillegget
+  innforer en flyttallsfri toveis mekanisk matte- og fysikksluse under KILL
+  (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5) med eksakt
+  heltalls-SI-vektor (m, kg, s, A), eksakt Fraction-innklemming fremover,
+  bevaringsrest == 0 bakover og lokal z3 QF_NRA-motbevis (unsat) over
+  UWB-lyskjegle (133 425 ps <= 20,0 m), serie-RL (50 Hz) og direkte
+  kjeglegeometri, med negative fortegns- og dimensjonsmutanter.
+EVIDENCE: >
+  MONOLITH VIII ved b28adb5 passerte hele make verify med 332/332 tester OK (0
+  skips, 0 FP i AST og C11, 260 filer i MANIFEST_SHA256.json med tree
+  66ffff0c4d373100, 0 leaks, 0 software-WORM, 0 emojis). sololys/monolitt ved
+  3020ff1 passerte 17/17 segl-tester (MONOLITH_GATE=PASS), og lila forsegles
+  med make seal + make verify.
+OPEN: >
+  Fysiske L2b/L3-malinger pa silisium og analoge kryostat-/radio-benker
+  forblir i HOLD (0,00 V DC); BORSUK_8D forblir apent (4 <= d <= 8, b(CP^2) 10
+  -> 9); valg av fysisk modell og upubliserte utkast forblir hos Level 01
+  under INSPIRED_BY != IMPLEMENTS != PROVES.
