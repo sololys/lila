@@ -1,0 +1,55 @@
+CARD_ID: CLI-0044
+EPOCH_SEQ: 83
+PREVIOUS: CLI-0043
+PREV_HASH: ba07a1f4d7161ec38513d583bf7f0c4100c0d4f7fafb79b7edde38c5cb28e998
+TARGET:
+  - CLI-0043
+  - CLI-0042
+  - CLI-0022
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: PUBLIC_ADDENDUM_V4_1_PDF_AND_3D_CURL_BIANCHI_BRIDGE
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@7c4d88a45a0bc6917888a4bbe163706342bb7826
+  - git:sololys/borsuk-projector-separation@0a0aab6cfcec0099e9a66cf612070dc1b0348fef
+  - doi:10.5281/zenodo.25592427
+RELATION: EXTENDS
+CLAIM: >
+  (1) Publiserer tospraklig XeLaTeX-paper for datert tillegg v4.1 i offentlig
+  borsuk-projector-separation ved commit 7c4d88a (EN og NO, 3 sider hver, 0
+  overfulls, 9/9 SHA256SUMS OK, 38/38 frosne rotfiler urort) som samler de 21
+  frittstaende Lean 4.37.1-teoremene fra 2026-12-28 (v4.0 + v4.1: eksakt
+  b(Y_{D_1}) = 7, skjev 9-kule CP^2 <= 9, alle SU(3)-baner O_lambda <= 9 uten
+  Birkhoff-von Neumann, og projektiv kulegrense N_ball(CP^2, t > 1/2) >= 6).
+  (2) Forankrer lokalt verifisert 0-float / 0-div / 0-sqrt bro mellom 3D
+  ortogonal krumlinjet rotasjon og universell ikke-abelsk kube-Bianchi
+  (Curl3DBianchiUniversal.lean: 9/9 teoremer i Lean 4.37.1, 0 Mathlib, 0
+  sorryAx, 0 ofReduceBool: abelsk div curl F = 0, heltalls-ekvivalens C^2 <=
+  T^2 * H_a * H_b, universell Bianchi P_f*P_r*P_b*P_k*P_l*P_t = 1 over enhver
+  gruppe G, enkelt-flate-sabotasje bryter Bianchi, Q_8 V_4-blindsone S_W = 8,
+  og 24 Hurwitz-enheter i 2T med 2 - Tr(u) >= 1 over 16x grovere enn
+  Luscher-grensen 0,06). (3) Laser tre presiseringer for tverr-flate-synk:
+  strengt D_k > 0 mot 90-graders hopp og origo (0,0), sann 3D Hodge-vekt
+  h_1/(h_2*h_3) som etter volumfaktor h_1*h_2*h_3 gir rene heltallsvekter H_1,
+  H_2, H_3, samt full klem-vakt pa sylinderakse s = 0 (H_2 == 0: y00 == y01 ==
+  +1 og z00 == z01) og pol theta = 0 (H_3 == 0: z00 == z10 == +1 og x00 ==
+  x01), samt Q_8 til K_4 i Z^9 med dot_g9 = -4 mot norm 12.
+EVIDENCE: >
+  sh addenda/2026-12-28_SU3_ORBITS_AND_CP2_BALL_LOWER/verify_addendum.sh besto
+  [ADDENDUM_v4_1_GATE=PASS] (10/10 Lean 4.37.1, PARITY_HASH =
+  0x1ecb715605e4f5ef, 9/9 SHA256SUMS OK) og make verify i roten besto
+  [BORSUK_GATE=PASS] (38/38 frosne rotfiler OK, Oval nokkel PASS, originalitet
+  PASS, suverenitet 0 lekkasjer). Lokal curl3d_bianchi_gate besto 9/9 Lean
+  4.37.1 (0 sorryAx, 0 ofReduceBool), 40/40 fem-veis XOR == 0x0 over Python,
+  ISO C11 (UBSan+ASan, 0 xmm, 0 div), #![no_std] Rust, SystemVerilog RTL
+  (1-clk ext_kill midt i skift-og-add) og syntetisert Yosys iCE40-nettliste (2
+  039 SB_LUT4, 1 214 DFF, 0 SB_MAC16), samt sluse [OPEN 0xA5] (1 450 linjer,
+  maks dybde 5, 0 float).
+OPEN: >
+  BORSUK_8D for vilkarlige begrensede mengder i 4 <= d <= 8, eksakt b(CP^2) i
+  {5, 6, 7, 8, 9}, N_ball(CP^2, t > 1/2) i {6, 7, 8, 9}, 4D kvante-Yang-Mills
+  med massegap i kontinuums- og volumgrensen (2T er for grov for
+  Luscher-krav), og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under
+  INSPIRED_BY != IMPLEMENTS != PROVES.
