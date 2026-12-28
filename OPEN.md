@@ -79,6 +79,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0075` | `CLI-0036` | `L1_VERIFIED_CODE` | `Fysiske L2b/L3-malinger pa silisium star i HOLD (0,00 V DC); BORSUK_8D forblir apent (4 <= d <= 8, b(CP^2) 10 -> 9); upubliserte Zenodo-utkast (24827651, 25544845), eventuell sletting av arkivert fork loop-engineering og synlighetsvalg for flap-plopp avventer Level 01.` |
 | `0076` | `CLI-0037` | `L1_VERIFIED_CODE` | `Fysiske L2b/L3-malinger pa silisium og analoge kryostat-/radio-benker forblir i HOLD (0,00 V DC); BORSUK_8D forblir apent (4 <= d <= 8, b(CP^2) 10 -> 9); valg av fysisk modell og upubliserte utkast forblir hos Level 01 under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 | `0077` | `CLI-0038` | `L1_VERIFIED_CODE` | `Fysiske L2b/L3-malinger pa silisium og analoge kryostat-/radio-benker forblir i HOLD (0,00 V DC); BORSUK_8D forblir apent (4 <= d <= 8, b(CP^2) 10 -> 9); valg av fysisk modell og upubliserte utkast forblir hos Level 01 under INSPIRED_BY != IMPLEMENTS != PROVES.` |
+| `0078` | `CLI-0039` | `L0_ALGEBRA` | `BORSUK_8D forblir apent i vinduet 4 <= d <= 8 (inkludert b(CP^2) mellom 5 og 10 i R^8); samtlige seks uloste Millennium-problemer samt fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

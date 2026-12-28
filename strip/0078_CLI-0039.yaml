@@ -1,0 +1,52 @@
+CARD_ID: CLI-0039
+EPOCH_SEQ: 78
+PREVIOUS: CLI-0038
+PREV_HASH: 5e90fc098ad08bdfa3dbe5a1abaf7314447806b67eee2c0e48347515cd83ae04
+TARGET:
+  - CLI-0026
+  - CLI-0038
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ELLIPSOID_3D_LAGRANGE_TRACELESS_PROJECTOR_PERES24_G9_AND_DIM_SQRT_A2
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@1021316f20cb7b6e45c818603fe3258f1e30ea4b
+  - doi:10.5281/zenodo.25592427
+RELATION: EXTENDS
+CLAIM: >
+  Den divisjons- og flyttallsfrie 3D-Lagrange-identiteten over kvadrerte
+  halvakser (A, B, C) senker offline-sertifikatet fra grad 10 til grad 7 og
+  sanntidsporten fra grad 4 til grad 3 (S = A*c_x^2 + B*c_y^2 + C*c_z^2 og tre
+  bivektor-rester k_1, k_2, k_3), tillater irrasjonale halvakser som sqrt(6)
+  (A=9, B=4, C=6; topp 830304 == 830304 med dot=+62 mot antipode dot=-62;
+  indre rest 6126), og skiller kompakt (3,1,0)-ellipsoide fra ubestemt
+  (2,2,0)-hyperboloide (A=9, B=4, C=-4; rest -1728 ved (3,0,0) mot
+  +129625918272 og dot=30003 langs generatrisen (3,10000,10000)). Pa
+  enhetskulen S^(d-1) er hoyre side eksakt lik den skalerte kvadrerte
+  Frobenius-avstanden mellom sporlose projektorer Q(n) = n*n^T - (1/d)*I_d
+  (||Q(u_hat) - Q(v_hat)||_F^2 = 2*(1 - (u_hat.v_hat)^2) = 2*||u_hat ^
+  v_hat||^2), som kobler seg direkte til den bilineaere vinkelbryteren
+  (2-s)*(2a+(2+s)b) og til den 36-plans G_9-vektede klemmen 4*||m||^2 <=
+  3*max_i <z_i, m>^2 <= 36*||m||^2 over Peres-24 (skarpt 48 == 48 ved m_* og
+  432 == 432 ved z_i). I tillegg fanger SI-paritetsvakten dim_sqrt over (kg,
+  m, s) odde roteksponenter for tallregning (Lehmann (1,-1,-2) og Rubin
+  (0,3,-2) -> KILL 0x00; rettet 3*rho*v_p^2 = 3*K + 4*mu), og
+  Eisenstein-normen N_{A_2}(n, m) = n^2 + n*m + m^2 med divisjons- og
+  modulofri base-4 bitfolding for mod-3 deler eksakt gitterform med A_2
+  7-heksagonet.
+EVIDENCE: >
+  Lokal null-flyttalls- og null-divisjonsverifikasjon bekrefter samtlige
+  identiteter: 15/15 grad-3-vektorer (knivsegg 929859317 mot 929859318) og
+  13/13 grad-4-vektorer (knivsegg 1859661883 mot 1859661884) med bit-eksakt
+  XOR == 0x0 over Python, ISO C11 (UBSan+ASan og -mgeneral-regs-only) og
+  SystemVerilog RTL (Yosys 0.23 check -assert: 121 celler og 25 $mul pa grad 3
+  mot 124 og 28 pa grad 4); AST-sjekket 0-float/0-div Peres-24 G_9-bro (24
+  straler, 32*I_9, 36 plan, H_2 (+) H_2 orden 2, R_45 (+) R_45 orden 4); og
+  AST-sjekket 0-float/0-div dim_sqrt, A_2 og kvartsirkel-fjerdegradstest
+  (4*a^4 - 8*x*a^3 + 4*(x^2 - y^2)*a^2 + y^4 = 0 ved a=5, x=2, y^2=10).
+OPEN: >
+  BORSUK_8D forblir apent i vinduet 4 <= d <= 8 (inkludert b(CP^2) mellom 5 og
+  10 i R^8); samtlige seks uloste Millennium-problemer samt fysiske
+  L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS
+  != PROVES.
