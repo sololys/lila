@@ -1,0 +1,58 @@
+CARD_ID: CLI-0048
+EPOCH_SEQ: 87
+PREVIOUS: CLI-0047
+PREV_HASH: 8542e0489215812d7cc6b39b0c10661f2b74fddeef4a9d92436b8e585e7bd940
+TARGET:
+  - CLI-0047
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: OVAL_OPTICAL_LENS_C4_FERMAT_RIM_AND_KAM_RESONANCE_2026_12_28
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - doi:10.5281/zenodo.25421194
+  - doi:10.5281/zenodo.25705262
+  - doi:10.5281/zenodo.25427605
+RELATION: EXTENDS
+CLAIM: >
+  Samler fire flyttalls- og delingsfrie benkefunn rundt den kanoniske
+  heltalls-ovalen 20q^2 + 45p^2 <= 288B i reversibel HOLD (0,00 V DC): (1)
+  passiv 2D optisk gitterlinse N(q,p) = 288B - (20q^2 + 45p^2) med 180-graders
+  fortegnsskifte fra tyngdelinse til fiber/luftspeiling og multiplikatorfri
+  Feistel-Verlet pa Z^4; (2) uttommende C_4-kjerne 3Z x 2Z ved B = 879 med
+  Fermats to-kvadrat-mur pa ytterranden 1 406 -> 1 405 samt modulo-4-bevis for
+  hvorfor rot4 er umulig for 2n-losninger pa odde rutenett i no-three-in-line;
+  (3) 23-kjoringers orden-selektiv resonansmatrise (grad 3 -> 1:2, grad 4 ->
+  1:3, grad 5 -> 2:3) mot Z[phi] pa Poincare-snittet (q, k_q); og (4) skott
+  mot eldre flyttalls-prototyper og 4D-tidskoordinat q_0 = t.
+EVIDENCE: >
+  (1) Over 100 000 tikk (E0 = 2 656 000 <= 2 880 000, 0 flyttall/div/mul)
+  holder Feistel-Verlet seg inne uten randbrudd (trunc h=1/16: +3,17 %,
+  E100k=2 645 510; symmetrisk avrunding h=1/128: +1,10 %, E100k=2 656 730,
+  revXOR=0), mens E0=4 066 000 slar gjennom pa tikk 2 og eksakt 0-div Snell
+  (n1^2-n2^2)(v^g)^2 > n2^2(v.g)^2 speiler skra (4,-4) og slipper rett (4,3)
+  til hard TRAP/KILL. (2) Ved B = 879 (288B = 253 152) rommer ovalen 26 523
+  gitterpunkter (topp 253 145 ved (+-1,+-75)); C_4-kjernen q=3a, p=2b rommer 4
+  421 punkter (1 105 hele C_4-baner, energy_XOR=0, order4_XOR=0, 0 lekkasjer
+  blant ovrige 22 102 punkter inkludert (90,45) ved 253 125); a^2+b^2=1 406 =
+  2*19*37 har 0 heltallslosninger, mens 1 405 = 5*281 gir 16 randpunkter
+  (37^2+6^2 og 27^2+26^2, E=252 900). (3) Pa Z^4 (23 kjoringer, 40 000 tikk
+  energi, 2 000 tikk retur revXOR=0, 0 origotreff): grad 3 (q^2p+qp^2) pumper
+  1:2 til 123,6-178,8 % (2:3 rolig 21,3-22,6 %); grad 4 (q^3p) pumper 1:3 til
+  99,9-119,8 % med 317/344 kryssinger last i Q0+Q1 ([163,154,8,19]) mens 1:2
+  faller til 9,6 % og 13:21 holder 12,0 % ([161,160,159,166]); grad 5 (q^3p^2)
+  pumper 2:3 til 92,1 % med eksakt 180-graders parveksling [207,141,207,141]
+  mens 21:34 holder 22,9 % med flat fordeling [259,265,262,259] over 1 045
+  kryssinger. (4) Skrivebeskyttet revisjon bekreftet at tidlig
+  Banach-kontraksjonsprototype (Komponent 102) bruker flyttall/deling og
+  utelater det 38x storre byttetapet ved 1 ns (faktisk 1,82x mot oppgitt
+  71,15x), sa den klassifiseres som historisk simulator, ikke
+  0-flyttallssluse.
+OPEN: >
+  Kontinuerlig KAM-stabilitet pa R^4 for t -> inf, positiv Kolmogorov-Sinai-
+  entropi h_KS > 0, asymptotisk no-three-in-line (1,5n mot pi/sqrt(3)*n og
+  2n), begge ferske 2026-fortrykk om Banachs isometri- og spektrumproblem i
+  avventende fagfellevurdering, samt fysisk L2b/L3-optikk og kalorimetri
+  forblir apne i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES;
+  tidskoordinat i slusen holdes strengt som monoton N_0-indeks i 3D (x,y,z)
+  uten 4D romtid-akse q_0 = t og uten veggklokke i portvinduet.
