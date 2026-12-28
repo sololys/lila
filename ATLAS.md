@@ -231,6 +231,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0081` | `CLI-0042` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0041`, `CLI-0022` |
 | `0082` | `CLI-0043` | `CLI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `CLI-0042`, `CLI-0041` |
 | `0083` | `CLI-0044` | `CLI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `CLI-0043`, `CLI-0042`, `CLI-0022` |
+| `0084` | `CLI-0045` | `CLI` | `10:01` | `(-1,0,1,0)` | `L0_ALGEBRA` | `EXTENDS` | `CLI-0044`, `CLI-0043`, `CLI-0042` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).

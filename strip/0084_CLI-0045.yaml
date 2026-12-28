@@ -1,0 +1,42 @@
+CARD_ID: CLI-0045
+EPOCH_SEQ: 84
+PREVIOUS: CLI-0044
+PREV_HASH: 73c9b55e2f2d759b43adc52d5f8ffd6e8ec84009b4f73ff8dd85d1935bc036e2
+TARGET:
+  - CLI-0044
+  - CLI-0043
+  - CLI-0042
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: PUBLIC_ZENODO_V4_0_0_PUBLISHED_25705262
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - doi:10.5281/zenodo.25705262
+  - doi:10.5281/zenodo.25427605
+  - git:sololys/borsuk-projector-separation@bce663a4b08499bf87bd34e5550f2e621bace2bf
+RELATION: EXTENDS
+CLAIM: >
+  Forankrer publisert Zenodo-utgave v4.0.0 (DOI 10.5281/zenodo.25705262, 11
+  filer, CC-BY-4.0) under Konsept-DOI 10.5281/zenodo.25427605 (som na ruter
+  direkte til v4.0.0 over frosne v1.0 25427606, v2.0 25492030 og v3.0
+  25592427) samt fagfelle-rettet tospraklig v4.1-paper ved commit bce663a (4
+  sider EN/NO, 0 overfulls, sann Konsept-DOI 25427605, fullstendige 5
+  innsettinger i Lemma 1.1 med T_m og 4 faste litteraturkilder). Utgave v4.0.0
+  samler begge tilleggene fra 2026-12-28 med 21 nye frittstaende Lean
+  4.37.1-teoremer (totalt 64 teoremer i stigen): eksakt b(Y_{D_1}) = 7, skjev
+  9-kule-lukking 5 <= b(CP^2) <= 9, alle ikke-null koadjungerte SU(3)-baner
+  b(O_lambda) <= 9 og projektiv kulegrense N_ball(CP^2, t > 1/2) >= 6.
+EVIDENCE: >
+  Levende Zenodo API GET /api/records/25705262 returnerte HTTP 200 (version
+  4.0.0, 11/11 filer med eksakt MD5, 0 LEAKS) og GET
+  /api/records/25427605/versions/latest bekreftet ruting til 25705262;
+  verify_v4_bundle.py besto [BUNDLE_v4_0_PASS] (18/18 SHA256SUMS, v4.0
+  PARITY_HASH = 0xd74b0b459a2dd3cc, v4.1 PARITY_HASH = 0x1ecb715605e4f5ef, 0
+  xmm, 0 div); verify_addendum.sh ved bce663a besto [ADDENDUM_v4_1_GATE=PASS]
+  med 9/9 SHA256SUMS og 38/38 frosne rotfiler urort.
+OPEN: >
+  BORSUK_8D for vilkarlige begrensede mengder i 4 <= d <= 8, eksakt b(CP^2) i
+  {5, 6, 7, 8, 9}, N_ball(CP^2, t > 1/2) i {6, 7, 8, 9} og samtlige
+  Millennium-problemer forblir apne i HOLD (0,00 V DC) under INSPIRED_BY !=
+  IMPLEMENTS != PROVES.
