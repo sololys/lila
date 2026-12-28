@@ -87,6 +87,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0083` | `CLI-0044` | `L0_ALGEBRA` | `BORSUK_8D for vilkarlige begrensede mengder i 4 <= d <= 8, eksakt b(CP^2) i {5, 6, 7, 8, 9}, N_ball(CP^2, t > 1/2) i {6, 7, 8, 9}, 4D kvante-Yang-Mills med massegap i kontinuums- og volumgrensen (2T er for grov for Luscher-krav), og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 | `0084` | `CLI-0045` | `L0_ALGEBRA` | `BORSUK_8D for vilkarlige begrensede mengder i 4 <= d <= 8, eksakt b(CP^2) i {5, 6, 7, 8, 9}, N_ball(CP^2, t > 1/2) i {6, 7, 8, 9} og samtlige Millennium-problemer forblir apne i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 | `0085` | `CLI-0046` | `L1_VERIFIED_CODE` | `BORSUK_8D for vilkarlige ikke-glatte kropper av konstant bredde i 4 <= d <= 8, eksakt b(CP^2) i {5, 6, 7, 8, 9}, N_ball(CP^2, t > 1/2) i {6, 7, 8, 9}, samt fysisk L2b/L3-maling pa UPduino v3.1 med oscilloskop og ekstern FRAM forblir apne i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
+| `0086` | `CLI-0047` | `L1_VERIFIED_CODE` | `L2a benkeprøve på 8-bits ATmega328P utgjør ikke sertifisert sikkerhetskrets eller fysisk L2b/L3 oscilloskopmaling pa UPduino v3.1 og ekstern SPI-FRAM; generell BORSUK_8D i 4 <= d <= 8 og eksakt b(CP^2) / N_ball(CP^2, t > 1/2) forblir apne i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).

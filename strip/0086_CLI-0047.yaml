@@ -1,0 +1,38 @@
+CARD_ID: CLI-0047
+EPOCH_SEQ: 86
+PREVIOUS: CLI-0046
+PREV_HASH: 819c81ea346716d8bfe87a2742ddf8666da9cd7b493e07923dad0e898a467802
+TARGET:
+  - CLI-0046
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: DUAL_PAQEC_AND_Z8_WITNESS_ATMEGA328P_6WAY_SILICON_HIL_2026_12_28
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - doi:10.5281/zenodo.25705262
+  - doi:10.5281/zenodo.25427605
+  - git:sololys/borsuk-projector-separation@bce663a4b08499bf87bd34e5550f2e621bace2bf
+RELATION: EXTENDS
+CLAIM: >
+  Lofter begge de flyttalls- og delingsfrie slusekjernene fra CLI-0046 (PAQEC
+  L5/U4 eksponent- og 4D-kjeglesluse samt herdet v2 Z^8 9-fargings vitnesluse
+  N_MAX=128) til seks-veis bit-eksakt XOR == 0x0 mot fysisk 16 MHz
+  ATmega328P-silisium (Arduino Uno R3, 16 822 B Flash, 545 B SRAM, 0
+  AVR-flyttallssymboler) med to-spors EEPROM-unanimitetsskjold for klebrig
+  KILL over ekte USB DTR maskinvareomstart.
+EVIDENCE: >
+  Levende 16 MHz ATmega328P-kjoring besto 32/32 steg XOR == 0x0 for
+  PAQEC-eksponentslusen (maks 1 520 us per 3-kjerners evaluering), 86/86 steg
+  XOR == 0x0 for Z^8-vitneslusen (maks 308 us) pluss live stromming av 630 par
+  for J(9,2) og 990 par for 45-punkts Vegg 1 Reuleaux-hjornekapper (1 624 live
+  steg XOR == 0x0, maks 316 us per 8D-par, OPEN 0xA5 med P13=1); fysisk EEPROM
+  sticky KILL (27 004 us) overlevde ekte USB DTR omstart i V=00 EE=1 P13=0
+  P12=1, avviste replay/wit=0/fault=1 med 0 EEPROM-skriv, og løftet epoken 1
+  -> 2 (33 724 us) tilbake til kald HOLD 0x3C etter ny omstart; avr-nm
+  bekreftet 0 flyttallssymboler og lokal sluse-revisor ga OPEN 0xA5.
+OPEN: >
+  L2a benkeprøve på 8-bits ATmega328P utgjør ikke sertifisert sikkerhetskrets
+  eller fysisk L2b/L3 oscilloskopmaling pa UPduino v3.1 og ekstern SPI-FRAM;
+  generell BORSUK_8D i 4 <= d <= 8 og eksakt b(CP^2) / N_ball(CP^2, t > 1/2)
+  forblir apne i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.
