@@ -1,0 +1,47 @@
+CARD_ID: CLI-0043
+EPOCH_SEQ: 82
+PREVIOUS: CLI-0042
+PREV_HASH: defda0a676d1bb0eb630528fe6317140b995db890b2fef5efd9f474010be3855
+TARGET:
+  - CLI-0042
+  - CLI-0041
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: PUBLIC_ADDENDUM_V4_1_SU3_ORBITS_AND_CP2_BALL_LOWER
+SCOPE: L0_ALGEBRA
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@0a0aab6cfcec0099e9a66cf612070dc1b0348fef
+  - git:sololys/borsuk-projector-separation@6f953324814b3dd389effb0eb8354ffae22c3aee
+  - doi:10.5281/zenodo.25592427
+RELATION: EXTENDS
+CLAIM: >
+  Lofter datert tillegg v4.1 inn i offentlig borsuk-projector-separation under
+  addenda/2026-12-28_SU3_ORBITS_AND_CP2_BALL_LOWER/ ved commit 0a0aab6 uten a
+  endre en eneste byte i de 38 SHA-256-frosne rotfilene eller tidligere
+  forseglede tillegg. Beviser to nye universelle L0-teoremer i frittstaende
+  Lean 4.37.1 (10/10 teoremer, 0 Mathlib, 0 sorryAx, 0 Lean.ofReduceBool): (1)
+  Alle ikke-null koadjungerte SU(3)-baner O_lambda i H_0(C^3) = R^8 har
+  b(O_lambda) <= 9 via den rene heltallsidentiteten Tr(XY) - (2*l1*l3 + l2^2)
+  = 3*(-l3)*(l1 - l2)*m11 + (l2 - l3)^2*m33 + (l1 - l2)*(l2 - l3)*(m12 + m21)
+  (og bunnspeilet via m33) uten Birkhoff-von Neumann, ved tilbaketrekking av
+  de 9 verifiserte CP^2-kulene (10 201 * m11 >= D) fra CLI-0042. (2) Ren
+  kuledekning av CP^2 med overlapp t > 1/2 har nedre grense N_ball(CP^2, t >
+  1/2) >= 6 via midtpunktlinjen L_w = w^perp = S^2, eksakt ortogonal
+  Bessel-ulikhet i Z[i]^3 og Lusternik-Schnirelmann (b(S^2) = 4), som klemmer
+  kuledekning inn i vinduet {6, 7, 8, 9}.
+EVIDENCE: >
+  sh addenda/2026-12-28_SU3_ORBITS_AND_CP2_BALL_LOWER/verify_addendum.sh besto
+  [ADDENDUM_v4_1_GATE=PASS] (Lean 4.37.1: 10/10 teoremer, 0 warnings, 0
+  Mathlib, 0 sorryAx, 0 ofReduceBool; Python + ISO C11 XOR == 0x0 over 90
+  SU(3)-tilfeller, 66 midtpunktpar og 594 motpolprover med PARITY_HASH =
+  0x1ecb715605e4f5ef, 0 xmm, 0 div; 5/5 SHA256SUMS OK); make verify i roten
+  besto [BORSUK_GATE=PASS] med 38/38 frosne rotfiler OK; Oval nokkel, 0-float
+  AST og suverenitetsrevisjon besto med 0 lekkasjer.
+OPEN: >
+  BORSUK_8D forblir apent for vilkarlige begrensede mengder i 4 <= d <= 8,
+  eksakt b(CP^2) i spennet 5 <= b(CP^2) <= 9 og eksakt kuledekning
+  N_ball(CP^2, t > 1/2) i {6, 7, 8, 9} (strukturert 16-starts sondering for k
+  = 8 stoppet ved 0,441 i HOLD, ikke et bevis); samtlige seks uloste
+  Millennium-problemer og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC)
+  under INSPIRED_BY != IMPLEMENTS != PROVES.
