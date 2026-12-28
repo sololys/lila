@@ -1,0 +1,44 @@
+CARD_ID: CLI-0042
+EPOCH_SEQ: 81
+PREVIOUS: CLI-0041
+PREV_HASH: a7355f22b99e3f961339d77710f169c988d1fb95498896e4e9602223b7958b92
+TARGET:
+  - CLI-0041
+  - CLI-0022
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: PUBLIC_ADDENDUM_V4_0_YD1_EXACT7_AND_CP2_9BALLS
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@6f953324814b3dd389effb0eb8354ffae22c3aee
+  - doi:10.5281/zenodo.25592427
+RELATION: EXTENDS
+CLAIM: >
+  Lofter hele det verifiserte v4.0-bevissettet fra CLI-0041 inn i offentlig
+  borsuk-projector-separation under
+  addenda/2026-12-28_YD1_EXACT7_AND_CP2_9BALLS/ ved commit 6f95332 uten a
+  endre en eneste byte i de 38 SHA-256-frosne rotfilene eller tidligere
+  forseglede tillegg: BorsukYD1Exact7.lean (6 teoremer for b(Y_{D_1}) = 7),
+  BorsukCP2NineBalls.lean (5 teoremer for b(CP^2) <= 9 i R^8), AST-ren
+  0-float/0-div Python, streng ISO C11 (int64_t, 0 __int128, UBSan+ASan, 0
+  xmm, 0 div), tospraklig XeLaTeX v4.0-tillegg (norsk og engelsk PDF + TeX),
+  verify_addendum.sh og SHA256SUMS.txt. Samtidig bekrefter uavhengig
+  krysskontroll over 201 003 ortogonale par i Herm_0(C^3) at de 9
+  heltallsstralene i Z[i]^3 gir mu_val = -0.039370 (normalisert) og -0.096405
+  (ra skala) med 0 bruddpar mot Hesse-SIC-9 ved 0.000000, samt at kollinear
+  hyperbolsk sammensetning (7, 24, 25) + (3, 4, 5) = (55, 48, 73) bevarer 73^2
+  - 55^2 = 48^2.
+EVIDENCE: >
+  sh addenda/2026-12-28_YD1_EXACT7_AND_CP2_9BALLS/verify_addendum.sh besto
+  [ADDENDUM_v4_0_GATE=PASS] (Lean 4.37.1: 11/11 teoremer, 0 Mathlib, 0
+  sorryAx, 0 ofReduceBool; Python + ISO C11 XOR == 0x0 med PARITY_HASH =
+  0xd74b0b459a2dd3cc, 0 xmm, 0 div; 10/10 SHA256SUMS OK); make verify i roten
+  besto [BORSUK_GATE=PASS] med 38/38 frosne rotfiler OK; Oval nokkel, 0-float
+  AST og suverenitetsrevisjon besto med 0 lekkasjer.
+OPEN: >
+  BORSUK_8D forblir apent for vilkarlige begrensede mengder i 4 <= d <= 8 og
+  eksakt b(CP^2) i spennet 5 <= b(CP^2) <= 9 (samt eventuell in-kernel
+  Lean-refleksjon av det 8 302-blads 3-karts treet); samtlige seks uloste
+  Millennium-problemer og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC)
+  under INSPIRED_BY != IMPLEMENTS != PROVES.

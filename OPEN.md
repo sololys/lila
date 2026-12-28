@@ -82,6 +82,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0078` | `CLI-0039` | `L0_ALGEBRA` | `BORSUK_8D forblir apent i vinduet 4 <= d <= 8 (inkludert b(CP^2) mellom 5 og 10 i R^8); samtlige seks uloste Millennium-problemer samt fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 | `0079` | `CLI-0040` | `L1_VERIFIED_CODE` | `BORSUK_8D forblir apent i vinduet 4 <= d <= 8 (inkludert b(CP^2) mellom 5 og 10 i R^8); samtlige seks uloste Millennium-problemer samt fysiske L2b/L3-malinger og galvanisk kobbershunt forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 | `0080` | `CLI-0041` | `L1_VERIFIED_CODE` | `BORSUK_8D forblir apent for vilkarlige begrensede mengder i 4 <= d <= 8 og eksakt b(CP^2) i spennet 5 <= b(CP^2) <= 9 (samt in-kernel Lean-refleksjon av det 8 302-blads 3-karts CP^2-treet); samtlige seks uloste Millennium-problemer og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
+| `0081` | `CLI-0042` | `L1_VERIFIED_CODE` | `BORSUK_8D forblir apent for vilkarlige begrensede mengder i 4 <= d <= 8 og eksakt b(CP^2) i spennet 5 <= b(CP^2) <= 9 (samt eventuell in-kernel Lean-refleksjon av det 8 302-blads 3-karts treet); samtlige seks uloste Millennium-problemer og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
