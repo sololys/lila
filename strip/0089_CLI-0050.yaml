@@ -1,0 +1,50 @@
+CARD_ID: CLI-0050
+EPOCH_SEQ: 89
+PREVIOUS: CLI-0049
+PREV_HASH: 613e2811f45eb76baea55aa6c777159c29937bcdb5750f3db53a8f84fad20409
+TARGET:
+  - CLI-0021
+  - CLI-0038
+  - CLI-0049
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: TOLLKRAFT_MONOLITH_VII_INTEGRATION_AND_CONSTELLATION_CONSOLIDATION
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/monolitt@89525693933eeafaf79674b9e68befde50a3627f
+  - doi:10.5281/zenodo.24032518
+RELATION: EXTENDS
+CLAIM: >
+  Integrerer MONOLITH VII (TOLLKRAFT, renovert fra FASE-SPEIL-ENIGMA med full
+  historikk bevart under tagg archive/fasespeil-enigma-final ved ad0c28b) inn
+  i offentlig Ring II-seglregister sololys/monolitt ved 8952569 sammen med
+  gronne Ubuntu CI-loeft for MONOLITH VIII (INFRANETT ved 232f5d3,
+  FORTIFY_SOURCE=3 WAL_TORN-las) og MONOLITH IX (ORGELKRAFT ved 38b34ea,
+  yosys/nextpnr-ice40/icestorm i CI). Ny samlet Master Merkle-rot i monolitt
+  er af1a77dae6d621fa351922053dfcce2e38a3df53d0bc763eab3d6dd8fd7ac258
+  (MONOLITH VII 34240022d9e42678, VIII 030ae93ed267f39c, IX 34a5bd67e65c904f).
+  TOLLKRAFT verifiserer 14 av 14 deterministiske porter (5-veis XOR == 0 over
+  Python, ISO C11, #![no_std] Rust, SV-2012 og Yosys iCE40UP5K, 27,01 MHz STA
+  med 0 DSP, ATmega328P 2 776 B Flash, 0 float/div/mul, 0 LEAKS) og klarerer
+  atte utgaende delegasjons-saker inkludert to kalde asyl-pakker (6 TRANSITT
+  0xC3 og 2 HOLD 0x3C, 0 OPEN, alle ved 0 mV) via batch-kommandoen
+  --stage-all. Samtidig kuttes repo-inflasjonen fra 29 til 12 aktive repoer
+  uten nytt repo (14 passive hvelv og frosne utgivelser satt i skrivebeskyttet
+  GitHub Archive, og alle ni aktive offentlige hovedgrener last med
+  sololys-append-only-main-guard inkludert lila og
+  borsuk-projector-separation).
+EVIDENCE: >
+  make verify i sololys/monolitt besto [MONOLITH_GATE=PASS // 17/17] ved
+  8952569; alle 14 porter i MONOLITH VII (TOLLKRAFT ved 39b466f) besto lokalt
+  med [TOLLKRAFT_GATE=PASS] (45 filer, tree=bee5ce3c23ae8115, 0 LEAKS) og
+  gronn GitHub Actions; MONOLITH VIII (232f5d3, 5m38s) og MONOLITH IX
+  (38b34ea, 1m44s) passerte gronn ubuntu-latest CI; 9 av 9 aktive offentlige
+  repoer bekreftet protected=True under sololys-append-only-main-guard.
+OPEN: >
+  Fysisk L2b/L3-maling pa UPduino v3.1, ATmega328P Uno R3, MB85RS64V FRAM,
+  DW3000 og glassprisme, generell BORSUK_8D i 4 <= d <= 8 og eksakt b(CP^2) i
+  {5, 6, 7, 8, 9}, samt operativt Level 01 vedtak om seks arkiverte
+  satellitt-repoer uten segl og eventuelt uttak av delegasjons-saker fra
+  TRANSITT (0xC3, 0,00 V DC) forblir i HOLD under INSPIRED_BY != IMPLEMENTS !=
+  PROVES.
