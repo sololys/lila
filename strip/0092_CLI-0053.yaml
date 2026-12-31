@@ -1,0 +1,57 @@
+CARD_ID: CLI-0053
+EPOCH_SEQ: 92
+PREVIOUS: CLI-0052
+PREV_HASH: d954b48024fa7034b1103e744a82491a601604dc1b29c04a09082157eceb5f8c
+TARGET:
+  - CLI-0021
+  - CLI-0052
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: INFRANETT_AR_AA_V1_1_FIVE_SLUSE_WELDS_AND_PORTAL_SYNC
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/monolitt@494bdbf6a32a5c3eb3c32e207c4be64fa196f5a8
+  - git:sololys/sololys@fca3becad5eb2eaf2680c44cc7076daf601aec49
+  - doi:10.5281/zenodo.25592427
+  - doi:10.5281/zenodo.24856581
+  - doi:10.5281/zenodo.24032518
+RELATION: EXTENDS
+CLAIM: >
+  Overordnet adversariell revisjon og full v1.1-sveising av fem SLUSE-02/06/07
+  sikkerhets-vakter i MONOLITH VIII (INFRANETT ved 2ef7605) samt oppdatering
+  av port-indeksen sololys/sololys (fca3bec) og Ring II-seglregisteret
+  sololys/monolitt (494bdbf): (1) Kald oppstart initierer prev_l01_reset = 1
+  slik at en fastlast hoy reset-linje aldri kan utlose falsk flanke uten forst
+  a besoke 0. (2) KILL nullstiller boot_armed og stigende L01-reset lander
+  alltid i trygg HOLD (0x3C, 0 mV) med boot_armed = 0, slik at ett-tikks hopp
+  KILL -> OPEN er blokkert. (3) Optisk referanse prev_light_flux og
+  prev_sector_id fryses mot mutasjon under KILL og L01-gjenoppretting. (4)
+  Degenererte null-terskler (dark_thresh_flux == 0 eller flash_jump_max == 0)
+  laser direkte til KILL (0x00, 0 mV, diag 0x1000). (5) Kombinatorisk < 1 clk
+  spennings- og sirene-maskering klipper lens_rail_mv til 0 mV og apner
+  audio_passthrough_pct til 100 % for neste klokkeflanke. Samtidig kutter 3:2
+  CSA, klasse-oppdelte 4/8/12-muksere, parallell spekulativ port-beslutning og
+  2-FF skinner kritisk sti til 13,03 MHz icetime STA over 5/5 nextpnr-fro
+  (12,98..13,40 MHz). sololys/monolitt lofter MONOLITH VIII til vitne 2ef7605
+  (deskriptor bbba163b7a0b360f, ny Master Merkle-rot
+  da726aa136b4466490c35e4b02a2ef1b51cba7bd2abff4fcd8ae4df3f9c4fb4d), og
+  sololys/sololys (fca3bec) synkes til 92 kort og 146 frittstaende Lean
+  4.37.1-teoremer i borsuk-projector-separation.
+EVIDENCE: >
+  Uttommende 2 427-punkts sektor-paritet ([-3..3]^4 + +-4096 hjorner og
+  uavgjort) ga 0 avvik mellom Python, ISO C11 og SV-2012 (0 fortegns-avvik);
+  34/34 takter 4-veis XOR == 0 pluss under-syklus (< 1 clk) kombinatorisk
+  nodstopp- og sirene-sjekk besto i bade SV-2012 og Yosys synth_ice40
+  gate-nettliste (1 111 SB_LUT4, 754 SB_CARRY, 94 SB_DFF, 0 SB_MAC16, 13,03
+  MHz icetime STA pa SG48); full ubuntu-latest GitHub Actions CI i MONOLITH
+  VIII besto ved 2ef7605 (run 52970718723, 336 tester, 268 forseglede filer, 0
+  LEAKS); sololys/monolitt besto [MONOLITH_GATE=PASS // 17/17] ved 494bdbf;
+  sololys/sololys besto suverenitets- og plate-revisjon med 0 lekkasjer ved
+  fca3bec.
+OPEN: >
+  Fysisk L2b/L3 benk- og feltproving pa verneglass, IMU, UPduino v3.1,
+  MB85RS64V FRAM, DW3000 UWB, 50 Hz GaP-optikk og to-kanals oscilloskop Pin 2
+  til Pin 12 pa Uno R3 v1.2, samt generell BORSUK_8D i 4 <= d <= 8 og eksakt
+  b(CP^2) i {5, 6, 7, 8, 9} forblir i HOLD (0,00 V DC) under INSPIRED_BY !=
+  IMPLEMENTS != PROVES.
