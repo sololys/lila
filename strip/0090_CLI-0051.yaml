@@ -1,0 +1,48 @@
+CARD_ID: CLI-0051
+EPOCH_SEQ: 90
+PREVIOUS: CLI-0050
+PREV_HASH: 255b7047551731c82846a02e906a8b2ed6ecb7ad6424aeb0d524327fcbdee237
+TARGET:
+  - CLI-0021
+  - CLI-0050
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ORGELKRAFT_RESEARCH_DISTILLATION_AND_MONOLITH_IX_LIFT
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/monolitt@082a035693a366676d61098cdb398ecd84ed0f7c
+  - doi:10.5281/zenodo.22229111
+  - doi:10.5281/zenodo.24032518
+RELATION: EXTENDS
+CLAIM: >
+  Destillerer MONOLITH IX (ORGELKRAFT ved 55d4a7a) fra 242 filer (15,39 MB)
+  ned til 138 kjernefiler (1,50 MB, minus 90,2 %) som et rent forsknings- og
+  verifikasjonskammer for eksakt rasjonal stokiometri, elektrokjemi,
+  bioprosess og 0-float iCE40UP5K reaktorvern, med hele utgangspunktet bevart
+  urort pa taggen archive/orgelkraft-pre-distill-2026-12-31 ved 38b34ea og den
+  frosne analytiske grunnbalansen SPEC-PODS-PENTAD-RB-12 (45 av 45 rasjonale
+  sjekker, SHA256SUMS.txt) 100 % byte-identisk. 104 stoye-, konsept- og
+  domene-fremmede filer (store PNG/JPG-bilder, dupliserte PDF-er,
+  NotebookLM-uttrekk, utkast, Godot-motor og sidespor utenfor elektrokjemi)
+  ble skaret ut, og README.md, fagfelleguide, Makefile og MANIFEST_SHA256.json
+  (137 hashede filer, tree 1a237feb2c6aa07a) ble forseglet med 0 LEAKS, 0
+  brutte lenker og 0 cmark-gfm MathJax-kollisjoner. Offentlig Ring
+  II-seglregister sololys/monolitt (082a035) lofter MONOLITH IX til vitne
+  55d4a7a (deskriptor 7b7750cfee470bfe) med ny samlet Master Merkle-rot
+  2b09dbd555379f3a1622678f6720b93525a684226f7663a1db2965162ee36d47.
+EVIDENCE: >
+  make verify i MONOLITH IX (55d4a7a) besto lokalt og i gronn ubuntu-latest
+  GitHub Actions CI (run 52914897368): 4/4 L1_LAW, 45/45 eksakt rasjonal RB-12
+  (Delta_R = 0), 150/150 Python-enhetstester inkludert 4-veis XOR == 0 Yosys
+  iCE40-paritet (0 SB_MAC16), 6/6 C11/C++17 HAL-binarer, 13/13 SV-2012
+  RTL-testbenker med $fatal(1), 7/7 SHA256SUMS.txt OK og MANIFEST PASS (137
+  filer, 0 LEAKS); sololys/monolitt besto [MONOLITH_GATE=PASS // 17/17] ved
+  082a035.
+OPEN: >
+  Vat Ni/KOH-benkproving pa Heroya (uavhengig GC, XRD av T1-nikkel og
+  3-elektrode Hg/HgO), akkreditert IVOMD-analyse for Pleurotus ostreatus, 15N2
+  1H-NMR isotopvalidering (J = 72,5 Hz), to-kanals oscilloskop Pin 2 til Pin
+  12 pa Uno R3 v1.2, UPduino v3.1/FRAM/DW3000/glassprisme, samt generell
+  BORSUK_8D i 4 <= d <= 8 og eksakt b(CP^2) i {5, 6, 7, 8, 9} forblir i HOLD
+  (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.
