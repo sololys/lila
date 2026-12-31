@@ -59,7 +59,7 @@ Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifika
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
 | `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@40e1c00)` | [`monolitt`](https://github.com/sololys/monolitt) |
-| `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (100 thm, 17 PublicApi), C11/Rust/SV-RTL/iCE40 (0 div/FP)` | `CC-BY-4.0` | `make verify + verify-lean (@1021316)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
+| `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (130+ thm, v4.0/v4.1 + L=12 U_40), C11/Rust/SV-RTL/iCE40 (0 div/FP)` | `CC-BY-4.0` | `make verify + verify-lean (@b445bfd)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
 | `flap-plopp` | `Spill- og port-demonstrator` | `Godot 4.7.2, Rust, QNX C11 og SV RTL` | `MIT + NOTICE` | `make verify (@dfcda3a)` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
 | `loop-engineering` | `Sløyfe-verktøy` | `0xABCDEF00 kontroll-disiplin og v1.5.0-MASTER` | `MIT` | `Tooling (@bcbada1)` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
 
@@ -127,7 +127,7 @@ Faste tall, porter og bevis-grenser som gjelder i hele konstellasjonen.
 | **Eksakt aritmetikk og paritet** | `0 float`, `0 div` i porter, sykluser i `N_0` (`CLOCK_MONOTONIC` ns), fem-substrats `XOR == 0` (`Python`, `C11`, `#![no_std] Rust`, `SV-2012`, `iCE40UP5K`) | Aldri IEEE-754 terskler eller veggklokke |
 | **Rom, tid og strimmel (`3D`)** | Konfigurasjon `q` + bakover-krumming `(k, k-1, k-2)` i `3D` (`0` `4D`-akser, `0` `t+1`); `63 : 1`-strimmel der pause får rute (`Lex I`) | Minimum `2` tikk (`3` ruter) for retur og åpning |
 | **`Ovalen` (`L_2` Clifford-torus)** | `d = b0 - b1`, `z = b0 + b1 - 1`, `d^2 + z^2 = 1` (`16` av `24` punkt -> `9` synlige -> `2`-tikks `J_2` gjenskaper alle `16`, `LILAH-0031` kiralitetsbit) | Bevist i `L0_ALGEBRA` |
-| **Projektor-stige og `Borsuk`** | `Sym_0(R^d)` = `2, 5, 9, 14` mot `H_0(C^d)` = `3, 8, 15`; `5D X_3 <= 6`, `9D Peres chi = 5 < 10`, `8D` sentrale `Y_H`: `4 <= b(Y_H) <= 9` (`Z_3 = CP^2`: `b <= 10`) | Åpent vindu `4 <= d <= 8` og `CP^2` `10 -> 9` |
+| **Projektor-stige og `Borsuk`** | `Sym_0(R^d)` = `2, 5, 9, 14` mot `H_0(C^d)` = `3, 8, 15`; `5D X_3 <= 6`, `9D Peres/U_40 chi = 5` (`dim ker 9 -> 13`), `8D Y_H`: `4 <= b(Y_H) <= 9` (`b(Y_{D_1}) = 7`), `CP^2`: `5 <= b(CP^2) <= 9` (`SU(3)`-baner `<= 9`) | Åpent vindu `4 <= d <= 8`, eksakt `b(CP^2)` i `{5..9}` og `N_ball` i `{6..9}` |
 | **Kompleksitet (`P` mot `NP`)** | `NP` = frikoblet kandidat-bredde i `HOLD` (`Delta Q = 0`); `P` = deterministisk port-verifikasjon (`pi == 0`) over énveis diode | `INSPIRED_BY != IMPLEMENTS != PROVES` |
 | **Fysiske benk-skranker (`L1/L1.5`)** | `20,0 m` UWB-lyskjegle (`133 425 ps`), `12,5 us` D-K, `0600 fsync WAL < RAM < ACK` | `WAL` er programvare-hashkjede, ikke fysisk `WORM` |
 
@@ -235,6 +235,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0085` | `CLI-0046` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0045`, `CLI-0043` |
 | `0086` | `CLI-0047` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0046` |
 | `0087` | `CLI-0048` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0047` |
+| `0088` | `CLI-0049` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0034`, `CLI-0042`, `CLI-0043`, `CLI-0048` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
