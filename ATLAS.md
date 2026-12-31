@@ -58,7 +58,7 @@ Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifika
 | `epistemic-architectures-notes` | `2 · Draft` | `Matematiske utledninger og COS45` | `CC-BY-ND-4.0` | `make verify (@7aac64c)` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
-| `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@082a035)` | [`monolitt`](https://github.com/sololys/monolitt) |
+| `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@166477e)` | [`monolitt`](https://github.com/sololys/monolitt) |
 | `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (130+ thm, v4.0/v4.1 + L=12 U_40), C11/Rust/SV-RTL/iCE40 (0 div/FP)` | `CC-BY-4.0` | `make verify + verify-lean (@b445bfd)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
 | `flap-plopp` | `Spill- og port-demonstrator` | `Godot 4.7.2, Rust, QNX C11 og SV RTL` | `MIT + NOTICE` | `make verify (@dfcda3a)` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
 | `loop-engineering` | `Sløyfe-verktøy` | `0xABCDEF00 kontroll-disiplin og v1.5.0-MASTER` | `MIT` | `Tooling (@bcbada1)` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
@@ -93,9 +93,9 @@ Disse publiserte `DOI`-ene er frosne utgivelser som kan siteres uten bevegelige 
 | `The Care Protocol & The Grace Frame (Dokument 143)` | `v2.2` | [`10.5281/zenodo.23451783`](https://doi.org/10.5281/zenodo.23451783) | [`10.5281/zenodo.22908745`](https://doi.org/10.5281/zenodo.22908745) |
 | `The Law of Causal Inertia (Bind 00–26 Master)` | `kompendium` | [`10.5281/zenodo.22229111`](https://doi.org/10.5281/zenodo.22229111) | [`10.5281/zenodo.22229110`](https://doi.org/10.5281/zenodo.22229110) |
 
-## 4. Alle `16/16` forseglede Ring II `monolitt`-hvelv (`082a035`)
+## 4. Alle `16/16` forseglede Ring II `monolitt`-hvelv (`166477e`)
 
-Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`-stempler (`PRIVATE_RING_II`, `ALL RIGHTS RESERVED`, null interne fil-stier). Master `Merkle`-rot (`SHA-256`): `2b09dbd555379f3a1622678f6720b93525a684226f7663a1db2965162ee36d47`.
+Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`-stempler (`PRIVATE_RING_II`, `ALL RIGHTS RESERVED`, null interne fil-stier). Master `Merkle`-rot (`SHA-256`): `a4ef30e488e4a27fc3a4ff634499e109685bb3d6f634a83d4db8ad44f0f59792`.
 
 | Nr. | Kode-navn | Offentlig domene-klasse | Vitne (`HEAD`) | Deskriptor-segl (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -106,7 +106,7 @@ Private hvelv omtales her utelukkende gjennom sine offentlige `sololys/monolitt`
 | `MONOLITH V` | `AIC-COACHING-SOVEREIGN-ENGINE` | `Rådgivende sluse og påstands-drift-vakt` | `670aa58` | `37347725fb393ef2` |
 | `MONOLITH VI` | `TONDERSHEELD` | `Yttervegg-isolasjon og fail-closed grense` | `823b3f3` | `67c7d37ce517191c` |
 | `MONOLITH VII` | `TOLLKRAFT` | `Toveis 0-float grense-portal, 2T-holonomi og asyl-delegasjon (ex FASE-SPEIL-ENIGMA)` | `39b466f` | `34240022d9e42678` |
-| `MONOLITH VIII` | `INFRANETT` | `Luftgap-samband, 88 B FRAM-ring, toveis SI+Z3 og Gosset t^2` | `232f5d3` | `030ae93ed267f39c` |
+| `MONOLITH VIII` | `INFRANETT` | `Luftgap-samband, 88 B FRAM-ring, AR-Å Borsuk SO(3) og 0-float iCE40` | `460a82a` | `04e4915fd5ab1e02` |
 | `MONOLITH IX` | `ORGELKRAFT` | `Eksakt rasjonal støkiometri, elektrokjemi og 0-float iCE40-sluser` | `55d4a7a` | `7b7750cfee470bfe` |
 | `MONOLITH X` | `GSCX-BATTERY-ENERGY-NETWORK` | `Elektrokjemisk lagring og termisk ramme-sluse` | `f9de1db` | `b840f8f01e6d417a` |
 | `MONOLITH XI` | `FEMOS-BIOMIMETIC-NITROGENASE` | `FeMo-kofaktor katalyse-modell og masse-balanse` | `247b266` | `11702bda083991cb` |
@@ -238,6 +238,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0088` | `CLI-0049` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0034`, `CLI-0042`, `CLI-0043`, `CLI-0048` |
 | `0089` | `CLI-0050` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0021`, `CLI-0038`, `CLI-0049` |
 | `0090` | `CLI-0051` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0021`, `CLI-0050` |
+| `0091` | `CLI-0052` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0021`, `CLI-0051` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).

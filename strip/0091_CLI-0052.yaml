@@ -1,0 +1,53 @@
+CARD_ID: CLI-0052
+EPOCH_SEQ: 91
+PREVIOUS: CLI-0051
+PREV_HASH: 44ea2531e64e572b877e1faee132021f3ebf695c3d41d6a83dbabef867d869e8
+TARGET:
+  - CLI-0021
+  - CLI-0051
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: INFRANETT_AR_AA_BORSUK_SO3_SEKTORSLUSE_AND_MONOLITH_VIII_LIFT
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/monolitt@166477e97809c85b5797cb1e37adb94138bb2a93
+  - doi:10.5281/zenodo.25592427
+  - doi:10.5281/zenodo.24856581
+  - doi:10.5281/zenodo.24032518
+RELATION: EXTENDS
+CLAIM: >
+  Integrerer og verifiserer INFRANETT-AR-AA med 0-float, 0-div og 0-DSP Borsuk
+  SO(3) = RP^3 orienterings-sektorsluse over Peres-24 i MONOLITH VIII
+  (INFRANETT ved 460a82a). De eksakte rasjonale (4, 2, 3)-vektene pa
+  straleklassene A, B og C gir streng fortegns-invarians (sector(-q) ==
+  sector(q) under Q(-q) = Q(q)) uten multiplikatorer eller divisjon, med
+  lukkede konveksitets-hjorner (3, 1, 1, 1) og (1, 1, 1, 0), cos^2(rho) >=
+  2/3, 9D Frobenius-diameter diam_F^2 <= 16/9 < 2 innenfor hver sektor (null
+  180-graders antipode-flipper i samme sektor), 108 ortogonale diameterkanter
+  som utloser TRAP (0x5A) ved bratt 180-graders hode- eller sensorhopp, og
+  eksplisitt chi = 5 Borsuk-farging med 0 monokromatiske kanter. Slusen kobler
+  dette mot passivt klart verneglass i AA / HOLD (0x3C, 0,00 V DC) ved
+  oppstart, bortblikk, skumring og blending, 50 Hz hakket GaP-optikk, DW3000
+  UWB-lyskjegle (133 425 ps / 266 850 ps), FRAM-vitne, 100 %
+  sirene-gjennomslipp og trip-free stigende L01-reset. Offentlig Ring
+  II-seglregister sololys/monolitt (166477e) lofter MONOLITH VIII til vitne
+  460a82a (deskriptor 04e4915fd5ab1e02) med ny samlet Master Merkle-rot
+  a4ef30e488e4a27fc3a4ff634499e109685bb3d6f634a83d4db8ad44f0f59792.
+EVIDENCE: >
+  Full lokal make verify i MONOLITH VIII (336/336 tester OK) og gronn
+  ubuntu-latest GitHub Actions CI ved 460a82a (run 52923700024): eksakt L0
+  heltalls- og rasjonal-bevis for (4, 2, 3) hjorner og uttommende [-3..3]^4
+  sjekk, streng ISO C11 med -mgeneral-regs-only + UBSan/ASan (0 %xmm, 0
+  div/idiv), 4-veis bit-eksakt XOR == 0 paritet over 28 takter (Python == ISO
+  C11 == SV-2012 == Yosys synth_ice40 gate-nettliste), iCE40UP5K-SG48
+  plassering og ruting pa 1 077 SB_LUT4, 814 SB_CARRY, 94 SB_DFF, 0 SB_MAC16
+  og 12,70 MHz icetime STA (PASS >= 12,00 MHz), samt MANIFEST PASS (268 filer,
+  tree 285b79fa86730d3e, 0 LEAKS); sololys/monolitt besto [MONOLITH_GATE=PASS
+  // 17/17] ved 166477e.
+OPEN: >
+  Fysisk L2b/L3 benk- og feltproving pa ekte verneglass-visir, MEMS/IMU
+  kvaternion-sensor, UPduino v3.1, ekstern SPI-FRAM, DW3000 UWB, 50 Hz
+  GaP-optikk og to-kanals oscilloskop Pin 2 til Pin 12 pa Uno R3 v1.2, samt
+  generell BORSUK_8D i 4 <= d <= 8 og eksakt b(CP^2) i {5, 6, 7, 8, 9} forblir
+  i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.
