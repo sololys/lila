@@ -49,7 +49,7 @@ En språk-modell som våkner her, har null minne fra forrige økt. Følg disse f
 | --- | --- | --- |
 | **Opptjent enighet** | [`ATLAS.md`](ATLAS.md) (`Den røde tråden`) | Kun `L01`-vedtak og kryss-verifiserte `VERIFIES`-funn fra `strip/` |
 | **Offentlige GitHub-rom** | [`ATLAS.md`](ATLAS.md) (`Offentlige rom`) | Alle `10` åpne `@sololys`-repoer med rolle, lisens, `HEAD`-vitne og `make verify` |
-| **Frosne forskningsutgivelser** | [`ATLAS.md`](ATLAS.md) (`Zenodo-ankere`) | Publiserte `Zenodo DOI`-er og `Concept DOI`-er inkludert `Projector Ladder v2.0` |
+| **Frosne forskningsutgivelser** | [`ATLAS.md`](ATLAS.md) (`Zenodo-ankere`) | Publiserte `Zenodo DOI`-er og `Concept DOI`-er inkludert `Projector Ladder v3.0` |
 | **Forseglede Ring II-hvelv** | [`ATLAS.md`](ATLAS.md) (`16/16` `monolitt`) | Samtlige `MONOLITH I` til `XVI` med kode-navn, domene, `witness_head` og `Merkle`-rot |
 | **Grunnregler og tallgrenser** | [`ATLAS.md`](ATLAS.md) (`Kjerne-koordinater`) | Sluse-prioritet, `0 float`, `3D` `(q, p)`, `63 : 1`, `Borsuk`, `P` mot `NP`-skille og `UWB` |
 | **Hva som mangler eller hviler** | [`OPEN.md`](OPEN.md) | `BORSUK_8D = OPEN`, utkast i `HOLD`, ikke-verified enkelt-forslag og `PHYSICAL = HOLD` |

@@ -48,7 +48,7 @@ Bare vedtak fra `L01` og kryss-prøvde `VERIFIES`-kort slipper inn her, mens lø
 
 ## 2. Offentlige rom i `sololys` (`10/10`)
 
-Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifikasjon og låste `HEAD`-koordinater pr. `2026-12-24`.
+Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifikasjon og låste `HEAD`-koordinater pr. `2027-01-01`.
 
 | Repo | Rolle i konstellasjonen | Domene og underlag | Lisens | Verifikasjon og `HEAD` | Offentlig lenke |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -139,7 +139,7 @@ Regler for minneløse økter som henter koordinater herfra eller legger til nye 
 * **Énveis erkjennelse (`strip/`):** Tidligere kort endres aldri (`Ny erkjennelse != overskrevet historie`). Nye kort legges på tuppen som `NNNN_<CARD_ID>.yaml`, der `ANCHOR` bare godtar `doi:`, `monolith:...@<sha>` eller offentlig `git:sololys/<offentlig-repo>@<40-hex>` uten bevegelige grennavn.
 * **Kryss-verifisering før rød tråd:** Enkelt-forslag utenfor `L01` blir liggende ute av `Den røde tråden` inntil et annet opphav har etterprøvd kilden og lagt inn et `VERIFIES`-kort med disjunkte overflater.
 * **Rekkefølge ved publisering og forsegling:** Blad-repoer forsegles og skyves først, deretter `monolitt` når et Ring II-hvelv løftes, og `lila` sist med `make seal` etterfulgt av `make verify`.
-* **Ikke-låne og fravær (`Confessio absentiae`):** Ikke-realiserte utkast på vent (som draft `24827651`), lokal utvikling foran siste `monolitt`-segl, åpne matematiske spørsmål (`4 <= d <= 8`, `CP^2` `10 -> 9`) og fysiske benkmålinger (`L2b`/`L3`) skal alltid stå åpent synlige i [`OPEN.md`](OPEN.md).
+* **Ikke-låne og fravær (`Confessio absentiae`):** Ikke-realiserte utkast på vent (som draft `24827651`), lokal utvikling foran siste `monolitt`-segl, åpne matematiske spørsmål (`4 <= d <= 8`, eksakt `b(CP^2)` i `{5..9}` og `N_ball` i `{6..9}`) og fysiske benkmålinger (`L2b`/`L3`) skal alltid stå åpent synlige i [`OPEN.md`](OPEN.md).
 
 ## 7. Automatisk indeks fra strimmelen
 
