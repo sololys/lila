@@ -1,0 +1,57 @@
+CARD_ID: CLI-0054
+EPOCH_SEQ: 93
+PREVIOUS: CLI-0053
+PREV_HASH: e57d8691a86c27d13f4ff30ffd2d7b76ecfcc6066ea79507bd3df0ce9ba27abb
+TARGET:
+  - CLI-0043
+  - CLI-0049
+  - CLI-0053
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: BORSUK_V4_2_CP2_POLAR5_CP3_INHERIT7_VOLWALL_AND_20MUB_25_OVER_52
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@7fa82f494bc1e29bc987e061c9f741ad1ef22087
+  - git:sololys/sololys@de04a3dacd1a592949b694f413c0ed00e5a184d4
+  - doi:10.5281/zenodo.25592427
+RELATION: EXTENDS
+CLAIM: >
+  Legger datert tillegg v4.2 (addenda/2027-01-01_CP2_POLAR5_AND_CP3_MUB20/)
+  inn i offentlig borsuk-projector-separation ved 7fa82f4 (8 nye frittstaende
+  Lean 4.37.1-teoremer, totalt 154 teoremer over 24 moduler, 0 Mathlib, 0
+  sorryAx, 0 Lean.ofReduceBool, 0 globale axiom) uten a rore de 37 ovrige
+  frosne rotfilene, og retter den gamle [3, 9]-linjen i topp-README.md til
+  eksakt 5 <= b(CP^2) <= 9. Tillegget beviser fire rene L0-resultater: (1)
+  Polar-linje-induksjon pa L_x = x^perp ~= S^2 tommer forste farge (via
+  lukningsinvarians diam(cl A) = diam A og eksplisitt
+  Lusternik-Schnirelmann-hypotese b(S^2) >= 4) og laser b(CP^2) >= 5 for
+  vilkarlige delmengder, samt b(X_3) >= 4 over RP^1 ~= S^1. (2) Isometrisk
+  ortogonalitetsbevarende inklusjon Y_{D_1} <= X_4 <= X_5 og Y_{D_1} <= X_4 <=
+  CP^3 lofter umiddelbart b(X_4), b(X_5), b(CP^3) >= 7 fra eksakt b(Y_{D_1}) =
+  7. (3) Universell induksjon i Lean 4.37.1 beviser Fubini-Study-volumveggen
+  forall m >= 7, 2^(m - 1) + 1 > m^2 (65 > 49 pa CP^6 i R^48), slik at rene t
+  > 1/2-kuler ikke kan na Borsuk-grensen fra m = 7. (4) Eksakt divisjonsfri
+  Z[i]^4-verifikasjon beviser at alle 5 kanoniske C^4-MUB-baser (20 straler)
+  har eksakt 0 og 1/4 overlapp, at 4 MUB-baser (16 kuler) faller flatt til 1/4
+  pa B_4, og at selv alle 20 MUB-kuler ryker pa grensen 1/2 ved (0, 0, 1, 1)
+  (6 uavgjorte) og strengt under 1/2 ved norm-13-dodsonestralen u_* = (2, -1,
+  2, 2) (eksakt 25/52 < 1/2 pa 7 straler over B_1..B_4 og 4/13 pa B_0).
+  Port-indeksen sololys/sololys (de04a3d) er synket til 154 Lean-teoremer og
+  93 kort i lila.
+EVIDENCE: >
+  sh addenda/2027-01-01_CP2_POLAR5_AND_CP3_MUB20/verify_addendum.sh besto
+  [ADDENDUM_v4_2_GATE=PASS]: Lean 4.37.1 (8/8 teoremer, 0 warnings, 0 sorryAx,
+  0 Lean.ofReduceBool), AST-ren 0-float/0-div Python og streng ISO C11
+  (-mgeneral-regs-only, UBSan+ASan, 0 xmm, 0 div) med bit-eksakt XOR == 0x0
+  PARITY_HASH = 0x2296273f04a812ef, og 5/5 SHA256SUMS.txt OK; make verify i
+  roten av borsuk-projector-separation besto [BORSUK_GATE=PASS] (38/38 OK);
+  suverenitetsrevisjon besto med 0 lekkasjer pa alle endrede README-filer.
+OPEN: >
+  Eksakt b(CP^2) i {5, 6, 7, 8, 9}, eksakt kuledekning N_ball(CP^2, t > 1/2) i
+  {6, 7, 8, 9}, in-kernel Lean-refleksjon av det 8 302-blads treet, eksakt
+  b(X_3) i {4, 5, 6}, globalt 9D-dekke for X_4 mot 10, hvorvidt skjeve
+  16-kule-dekker finnes pa CP^3 (utforskende HOLD-sondering stoppet ved 0,4247
+  pa 5 000 teststraler, ikke et bevis), samt generell BORSUK_8D i 4 <= d <= 8
+  og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY !=
+  IMPLEMENTS != PROVES.

@@ -52,14 +52,14 @@ Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifika
 
 | Repo | Rolle i konstellasjonen | Domene og underlag | Lisens | Verifikasjon og `HEAD` | Offentlig lenke |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `sololys` | `Profil og inngang i (0,0)` | `Ortogonalt (0,0)-aksekors og seks-rings-atlas` | `MIT` | `Indeks (@fca3bec)` | [`sololys`](https://github.com/sololys/sololys) |
+| `sololys` | `Profil og inngang i (0,0)` | `Ortogonalt (0,0)-aksekors og seks-rings-atlas` | `MIT` | `Indeks (@de04a3d)` | [`sololys`](https://github.com/sololys/sololys) |
 | `lila` | `0 · Orientation (LLM-HQ)` | `Ovalen L_2, strimmel og Python stdlib` | `ALL_RIGHTS_RESERVED` | `make verify (denne tuppen)` | [`lila`](https://github.com/sololys/lila) |
 | `skrivevaerelset` | `1 · Word` | `Bøker, essens og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@fda011d)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
 | `epistemic-architectures-notes` | `2 · Draft` | `Matematiske utledninger og COS45` | `CC-BY-ND-4.0` | `make verify (@7aac64c)` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
 | `monolitt` | `5 · Seal` | `16/16 Ring II SHA-256-segl og Merkle-rot` | `ALL_RIGHTS_RESERVED` | `make verify (@494bdbf)` | [`monolitt`](https://github.com/sololys/monolitt) |
-| `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (130+ thm, v4.0/v4.1 + L=12 U_40), C11/Rust/SV-RTL/iCE40 (0 div/FP)` | `CC-BY-4.0` | `make verify + verify-lean (@b445bfd)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
+| `borsuk-projector-separation` | `Formelt bevisrom` | `Lean 4.37.1 (154 thm/24 mod, v4.0-v4.2 + L=12 U_40), C11/Rust/SV-RTL/iCE40 (0 div/FP)` | `CC-BY-4.0` | `make verify + verify-lean (@7fa82f4)` | [`borsuk-projector-separation`](https://github.com/sololys/borsuk-projector-separation) |
 | `flap-plopp` | `Spill- og port-demonstrator` | `Godot 4.7.2, Rust, QNX C11 og SV RTL` | `MIT + NOTICE` | `make verify (@dfcda3a)` | [`flap-plopp`](https://github.com/sololys/flap-plopp) |
 | `loop-engineering` | `Sløyfe-verktøy` | `0xABCDEF00 kontroll-disiplin og v1.5.0-MASTER` | `MIT` | `Tooling (@bcbada1)` | [`loop-engineering`](https://github.com/sololys/loop-engineering) |
 
@@ -240,6 +240,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0090` | `CLI-0051` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0021`, `CLI-0050` |
 | `0091` | `CLI-0052` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0021`, `CLI-0051` |
 | `0092` | `CLI-0053` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0021`, `CLI-0052` |
+| `0093` | `CLI-0054` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0043`, `CLI-0049`, `CLI-0053` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).
