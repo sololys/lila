@@ -1,0 +1,59 @@
+CARD_ID: CLI-0055
+EPOCH_SEQ: 94
+PREVIOUS: CLI-0054
+PREV_HASH: 4d3ecedf7b1598b986605859c155c9386977f1bbb65001603919b26f417b7d7c
+TARGET:
+  - CLI-0054
+  - CLI-0049
+  - CLI-0043
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: BORSUK_V4_2_1_CLOSED_COVERS_15D_TIGHT_FRAME_AND_5BASIS_FLOOR
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/borsuk-projector-separation@55888dd9779bf5f1d38543faa41e0a374cc11b2a
+  - git:sololys/sololys@a8bc76ec8fdd95894409d230d966215ae0b3899e
+  - doi:10.5281/zenodo.25592427
+RELATION: REFINES
+CLAIM: >
+  Herder datert tillegg v4.2 til v4.2.1 i offentlig
+  borsuk-projector-separation ved 55888dd (10 frittstaende Lean
+  4.37.1-teoremer i BorsukCP2PolarAndMUB20.lean, totalt 156 teoremer over 24
+  moduler, 0 Mathlib, 0 sorryAx, 0 Lean.ofReduceBool, 0 globale axiom) uten a
+  rore de 37 ovrige frosne rotfilene. Fire skarpe forsterkninger: (1) Teorem 1
+  til 4 er skrevet om fra nakne fargefunksjoner til lukkede dekker (isClosed,
+  cl, strictDiam, isClosedSub) slik at Lusternik-Schnirelmann-hypotesene pa
+  S^2 (>= 4) og S^1 (>= 3) og kontinuerlig inklusjonsarv fra Y_{D_1} (>= 7) er
+  100 % sanne og ikke-vakuose uten utvalgsaksiom-felle. (2) Eksplisitte
+  lengdevakter (mubBases5.length == 5, b.length == 4, mubB4.length == 4,
+  mub20.length == 20) i teorem 6 til 8. (3) Nytt teorem 9
+  (mub20_h0_c4_tight_frame_15d, by decide, 0 div) beviser at det skalerte
+  15D-loftet Z(v) = s(v) v v^dagger - I_4 (s(v)*||v||^2 = 4, tr = 0,
+  ||Z(v)||_F^2 = 12) for alle 20 C^4-MUB-straler oppfyller den eksakte 15 x 15
+  2-design ramme-identiteten sum <Z(v_j), E_k>_F <Z(v_j), E_l>_F = 16
+  ||E_k||_F^2 delta_{kl} over H_0(C^4). (4) Nytt teorem 10
+  (tight_frame_5basis_floor_below_sqrt_3_80, by decide) avviser den
+  fortegnslose rammeskranken max x_j >= 1/4 + sqrt(3/80) ~ 0,4437 ved eksakt
+  rasjonal fem-base-motvektor (3 baser (22, 22, 6, 0)/50 og 2 baser (22, 22,
+  5, 1)/50: sum = 1 per base, sum x_j^2 = 2, sum (x_j - 1/4)^2 = 3/4, men maks
+  = 11/25 = 0,44 og 7 220 < 7 500; ekte fem-base ramme-gulv er (10 +
+  sqrt(10))/30 ~ 0,4387). Port-indeksen sololys/sololys (a8bc76e) er synket
+  til 156 Lean-teoremer og 94 kort i lila.
+EVIDENCE: >
+  sh addenda/2027-01-01_CP2_POLAR5_AND_CP3_MUB20/verify_addendum.sh besto
+  [ADDENDUM_v4_2_1_GATE=PASS]: Lean 4.37.1 (10/10 teoremer, 0 warnings, 0
+  sorryAx, 0 Lean.ofReduceBool), AST-ren 0-float/0-div Python og streng ISO
+  C11 (-mgeneral-regs-only, UBSan+ASan, 0 xmm, 0 div) med bit-eksakt XOR ==
+  0x0 PARITY_HASH = 0xd31a98408f84d91e, og 5/5 SHA256SUMS.txt OK; make verify
+  i roten av borsuk-projector-separation besto [BORSUK_GATE=PASS] (38/38 OK,
+  37 frosne rotfiler byte-identiske); suverenitetsrevisjon besto med 0
+  lekkasjer.
+OPEN: >
+  Eksakt b(CP^2) i {5, 6, 7, 8, 9}, eksakt kuledekning N_ball(CP^2, t > 1/2) i
+  {6, 7, 8, 9}, in-kernel Lean-refleksjon av det 8 302-blads treet, eksakt
+  b(X_3) i {4, 5, 6}, globalt 9D-dekke for X_4 mot 10, hvorvidt skjeve
+  16-kule-dekker finnes pa CP^3 (utforskende HOLD-sondering stoppet ved 0,4247
+  pa 5 000 teststraler, ikke et bevis), samt generell BORSUK_8D i 4 <= d <= 8
+  og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY !=
+  IMPLEMENTS != PROVES.
