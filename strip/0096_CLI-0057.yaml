@@ -1,0 +1,43 @@
+CARD_ID: CLI-0057
+EPOCH_SEQ: 96
+PREVIOUS: CLI-0056
+PREV_HASH: 3d006b282749fc4696317fb57516942dcd337c8b7c702dfe3d7d8ba9bd835f94
+TARGET:
+  - CLI-0056
+  - CLI-0022
+  - L01-0001
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: BIND_XXI_LABNOTATENE_OVAL_V2_0_IN_SKRIVEVAERELSET
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/skrivevaerelset@4ba73894c1e8c3305dca93e1d4b19f732b581a23
+  - doi:10.5281/zenodo.25542147
+  - doi:10.5281/zenodo.25592427
+RELATION: EXTENDS
+CLAIM: >
+  Publiserer fjerde desemberbind Bind XXI (Labnotatene fra linjal til sluse,
+  v2.0 Oval) i sololys/skrivevaerelset ved 4ba7389: 16 sider B5 i Andika med
+  1,5 linjeluft og +0,06em tegn-avstand, tre originale helsides
+  Morandi-plansjer (2T = M_0 + M_1 med QR-vitne, parvis 45 x 45-rutenett og
+  minnelos NLK med 0 SB_DFF), sporlos kuleflate-paritet Q(-n) = Q(n),
+  dobbeltdekket w^2 = z, portabel 128-bits C11 i dimensjon fem til ni og
+  ajourfort kapittel seks mot publiserte Zenodo-utgivelser, 156 Lean
+  4.37.1-teoremer i borsuk-projector-separation og aiXiv 2701.00896. Original
+  v1.1 fra 22. desember 2026 star bit-identisk og urort, og utgaven er renset
+  med 0 lekkasjer og gronn Oval nokkel.
+EVIDENCE: >
+  make -C skrivevaerelset verify besto MORANDI_PUBLIC_SURFACE=PASS
+  (text_files=264, local_links=371, leaks=0, broken_links=0) og
+  KONSEPTUELL_GRANITT_PARITY=PASS (4/4); Bind XXI v2.0 Oval PDF kompilerte pa
+  16 sider B5 i XeLaTeX (604 618 B, sha256=3f36f9bb5863c2fa, 0 advarsler, 0
+  lekkasjer); Python og streng ISO C11 (-Werror, -pedantic, UBSan+ASan, 0
+  %xmm, 0 div) besto to-kutt-verifikatoren for 64 historier i 9D bit-likt over
+  2 016 par (PARITY_XOR=136cce1a03d102cb, proj_coll=0, hole_coll=1953,
+  min_g9=-38416); urort v1.1-anker b3536894bf1c74d0 bekreftet intakt.
+OPEN: >
+  Eventuell egen Zenodo-opplasting av Bind XVIII, XIX og XXI v2.0 Oval, samt
+  generell BORSUK_8D i 4 <= d <= 8, eksakt b(CP^2) i {5..9}, N_ball(CP^2) i
+  {6..9} og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under
+  INSPIRED_BY != IMPLEMENTS != PROVES.
