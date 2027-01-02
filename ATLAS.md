@@ -48,13 +48,13 @@ Bare vedtak fra `L01` og kryss-prøvde `VERIFIES`-kort slipper inn her, mens lø
 
 ## 2. Offentlige rom i `sololys` (`10/10`)
 
-Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifikasjon og låste `HEAD`-koordinater pr. `2027-01-01`.
+Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifikasjon og låste `HEAD`-koordinater pr. `2027-01-02`.
 
 | Repo | Rolle i konstellasjonen | Domene og underlag | Lisens | Verifikasjon og `HEAD` | Offentlig lenke |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `sololys` | `Profil og inngang i (0,0)` | `Ortogonalt (0,0)-aksekors og seks-rings-atlas` | `MIT` | `Indeks (@a8bc76e)` | [`sololys`](https://github.com/sololys/sololys) |
 | `lila` | `0 · Orientation (LLM-HQ)` | `Ovalen L_2, strimmel og Python stdlib` | `ALL_RIGHTS_RESERVED` | `make verify (denne tuppen)` | [`lila`](https://github.com/sololys/lila) |
-| `skrivevaerelset` | `1 · Word` | `Bøker, essens og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@fda011d)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
+| `skrivevaerelset` | `1 · Word` | `Bøker, essens, latinsk trilogi XVIII–XX og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@74d725a)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
 | `epistemic-architectures-notes` | `2 · Draft` | `Matematiske utledninger og COS45` | `CC-BY-ND-4.0` | `make verify (@7aac64c)` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
@@ -242,6 +242,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0092` | `CLI-0053` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0021`, `CLI-0052` |
 | `0093` | `CLI-0054` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0043`, `CLI-0049`, `CLI-0053` |
 | `0094` | `CLI-0055` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `REFINES` | `CLI-0054`, `CLI-0049`, `CLI-0043` |
+| `0095` | `CLI-0056` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0055`, `L01-0001` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).

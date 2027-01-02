@@ -1,0 +1,44 @@
+CARD_ID: CLI-0056
+EPOCH_SEQ: 95
+PREVIOUS: CLI-0055
+PREV_HASH: 85ec7e7d437d67c48f8f193a6170ad42c759b8e8a746a1238bb0111f37ffdc80
+TARGET:
+  - CLI-0055
+  - L01-0001
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: LATIN_TRILOGY_OVAL_V2_0_BIND_XVIII_XIX_IN_SKRIVEVAERELSET
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/skrivevaerelset@74d725a41c770b75199b9a4b312e61d6fc31a49c
+  - doi:10.5281/zenodo.25421194
+RELATION: EXTENDS
+CLAIM: >
+  Fullforer den offentlige latinske bok-trilogien i sololys/skrivevaerelset
+  ved 74d725a ved a publisere radikalt rensede Oval-utgaver v2.0 av Bind XVIII
+  (Principia Thermica et Geometria Cognitionis, 16 s. B5 i Andika med 1,5
+  linjeluft og +0,06em tegn-avstand) og Bind XIX (Grammatica Quantica et
+  Claustra Apparatus, 16 s. B5 i Andika med hele v1.1-herdingen om tre
+  atskilte sprak OMNI/GQ/AR, utfall-tegnet oO pa dor 26, begge
+  trykk-rettelsene og 16/16 C11-prover over 200 000 kjeder bakt rent inn) side
+  ved side med allerede publisert Bind XX (Praesens non generatur,
+  doi:10.5281/zenodo.25421194). Samtlige tidligere frosne grunnutgaver star
+  bit-identiske og urort, og begge v2.0 Oval-manuskriptene er kontrollert med
+  0 lekkasjer og gronn Oval nokkel.
+EVIDENCE: >
+  make -C skrivevaerelset verify besto MORANDI_PUBLIC_SURFACE=PASS
+  (text_files=263, local_links=365, leaks=0, broken_links=0) og
+  KONSEPTUELL_GRANITT_PARITY=PASS (4/4); begge v2.0 Oval PDF-ene kompilerte pa
+  16 sider B5 i XeLaTeX med 0 overfull, 0 manglende tegn og 0 lekkasjer
+  (BIND_XVIII sha256=5e701ba72a8e21b0, BIND_XIX sha256=dbfb5d818997422c);
+  begge tilhorende ISO C11-verifikatorene besto med -Werror,
+  -mgeneral-regs-only, UBSan+ASan og 0 %xmm (7/7 laser + Prop I.3..IV.3 for
+  Bind XVIII, 16/16 og 20 042 OPEN / 0 lekkasjer over 200 000 kjeder for Bind
+  XIX).
+OPEN: >
+  Eventuell Zenodo-opplasting og faste DOI-numre for Bind XVIII v2.0 Oval og
+  Bind XIX v2.0 Oval (ferdige trykkfiler ligger klare), samt generell
+  BORSUK_8D i 4 <= d <= 8, eksakt b(CP^2) i {5..9}, N_ball(CP^2) i {6..9} og
+  fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY !=
+  IMPLEMENTS != PROVES.
