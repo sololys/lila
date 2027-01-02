@@ -52,9 +52,9 @@ Følgende ti repoer står åpne på `GitHub` med offentlig lisens, egen verifika
 
 | Repo | Rolle i konstellasjonen | Domene og underlag | Lisens | Verifikasjon og `HEAD` | Offentlig lenke |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `sololys` | `Profil og inngang i (0,0)` | `Ortogonalt (0,0)-aksekors og seks-rings-atlas` | `MIT` | `Indeks (@227d647)` | [`sololys`](https://github.com/sololys/sololys) |
+| `sololys` | `Profil og inngang i (0,0)` | `Ortogonalt (0,0)-aksekors og seks-rings-atlas` | `MIT` | `Indeks (@ee1bdf3)` | [`sololys`](https://github.com/sololys/sololys) |
 | `lila` | `0 · Orientation (LLM-HQ)` | `Ovalen L_2, strimmel og Python stdlib` | `ALL_RIGHTS_RESERVED` | `make verify (denne tuppen)` | [`lila`](https://github.com/sololys/lila) |
-| `skrivevaerelset` | `1 · Word` | `Bøker, essens, tospråklig XVIII–XXI (NO + EN) og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@f11d300)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
+| `skrivevaerelset` | `1 · Word` | `Bøker, essens, tospråklig XVIII–XXI (NO + EN) og rettsteori (MD / TeX / PDF)` | `CC-BY-ND-4.0` | `make verify (@8e8e9f1)` | [`skrivevaerelset`](https://github.com/sololys/skrivevaerelset) |
 | `epistemic-architectures-notes` | `2 · Draft` | `Matematiske utledninger og COS45` | `CC-BY-ND-4.0` | `make verify (@7aac64c)` | [`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) |
 | `epistemic-architectures` | `3 · Rule` | `Formelle port-regler og Python-voktere` | `MIT` | `make verify (@3271dff)` | [`epistemic-architectures`](https://github.com/sololys/epistemic-architectures) |
 | `ky-rox-public-demonstrators` | `4 · Gate` | `12 suiter, C11, QNX 8.0 og SV-2012 RTL` | `MIT` | `make verify (@0fbddc6)` | [`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) |
@@ -69,6 +69,9 @@ Disse publiserte `DOI`-ene er frosne utgivelser som kan siteres uten bevegelige 
 
 | Verk / Dokument | Versjon / Type | Publisert `DOI` | Konsept-`DOI` |
 | :--- | :--- | :--- | :--- |
+| `Bind XXI: Lab Notes from Ruler to Sluice / Labnotatene fra linjal til sluse (EN + NO)` | `v2.0 Oval (2027-01-02)` | [`10.5281/zenodo.25885769`](https://doi.org/10.5281/zenodo.25885769) | [`10.5281/zenodo.25885768`](https://doi.org/10.5281/zenodo.25885768) |
+| `Bind XIX: Grammatica Quantica et Claustra Apparatus (EN + NO)` | `v2.0 Oval (2027-01-02)` | [`10.5281/zenodo.25885761`](https://doi.org/10.5281/zenodo.25885761) | [`10.5281/zenodo.25885760`](https://doi.org/10.5281/zenodo.25885760) |
+| `Bind XVIII: Principia Thermica et Geometria Cognitionis (EN + NO)` | `v2.0 Oval (2027-01-02)` | [`10.5281/zenodo.25885758`](https://doi.org/10.5281/zenodo.25885758) | [`10.5281/zenodo.25885757`](https://doi.org/10.5281/zenodo.25885757) |
 | `Projector Ladder 5-8-9: Spherical Parity, Noncentral Slices & A_2 Hex-7 (EN + NO)` | `v3.0 (2026-12-24)` | [`10.5281/zenodo.25592427`](https://doi.org/10.5281/zenodo.25592427) | [`10.5281/zenodo.25427605`](https://doi.org/10.5281/zenodo.25427605) |
 | `Projective Tammes Packing & Noncentral Slices Y_{D_kappa,c} (EN + NO + Lean 4.37.1)` | `v1.0 (2026-12-24)` | [`10.5281/zenodo.25588147`](https://doi.org/10.5281/zenodo.25588147) | [`10.5281/zenodo.25588146`](https://doi.org/10.5281/zenodo.25588146) |
 | `Shadow, Sheet, and Dimension: Parity, D_5..D_9 Lifts & Gates` | `v1.0 (2026-12-22)` | [`10.5281/zenodo.25542147`](https://doi.org/10.5281/zenodo.25542147) | [`10.5281/zenodo.25542146`](https://doi.org/10.5281/zenodo.25542146) |
@@ -245,6 +248,7 @@ Tabellen under bygges maskinelt av `scripts/verify_lila.py --seal` direkte fra `
 | `0095` | `CLI-0056` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0055`, `L01-0001` |
 | `0096` | `CLI-0057` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0056`, `CLI-0022`, `L01-0001` |
 | `0097` | `CLI-0058` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0057`, `CLI-0056`, `L01-0001` |
+| `0098` | `CLI-0059` | `CLI` | `10:01` | `(-1,0,1,0)` | `L1_VERIFIED_CODE` | `EXTENDS` | `CLI-0058`, `CLI-0057`, `L01-0001` |
 <!-- `lila-auto-atlas-end` -->
 
 Tilbake til [`README.md`](README.md) eller videre til [`OPEN.md`](OPEN.md).

@@ -1,0 +1,39 @@
+CARD_ID: CLI-0059
+EPOCH_SEQ: 98
+PREVIOUS: CLI-0058
+PREV_HASH: 2945ec36ce2dd76a9a0517aa60b80ae147de11f277eaf1983edd1b8d89418ba3
+TARGET:
+  - CLI-0058
+  - CLI-0057
+  - L01-0001
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ZENODO_DOIS_MINTED_FOR_VOLUMES_XVIII_XIX_XXI_OVAL_V2_0
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - doi:10.5281/zenodo.25885758
+  - doi:10.5281/zenodo.25885761
+  - doi:10.5281/zenodo.25885769
+  - git:sololys/skrivevaerelset@8e8e9f1e95a4b9f31b203357be75493ecf12e08d
+  - git:sololys/sololys@ee1bdf313de7178bde998a72514debbf62e4e345
+RELATION: EXTENDS
+CLAIM: >
+  Alle tre tospraklige v2.0 Oval-boker (EN + NO, 16 s. B5 i Andika 1,5
+  linjeluft) er publisert permanent pa Zenodo under Level 01-vedtak og koblet
+  inn i skrivevaerelset@8e8e9f1, sololys@ee1bdf3 og ATLAS.md: Bind XVIII
+  Principia Thermica ved doi:10.5281/zenodo.25885758 (konsept 25885757), Bind
+  XIX Grammatica Quantica ved doi:10.5281/zenodo.25885761 (konsept 25885760)
+  og Bind XXI Lab Notes from Ruler to Sluice ved doi:10.5281/zenodo.25885769
+  (konsept 25885768). Sammen med Bind XX v1.5 (doi:10.5281/zenodo.25421194)
+  har dermed alle fire desemberbindene faste Zenodo-ankere pa bade norsk og
+  engelsk med 0 lekkasjer.
+EVIDENCE: >
+  Alle 22 pakkefiler og 3 SHA256SUMS.txt besto byte- og pdftotext-kontroll med
+  0 lekkasjer for opplasting; Zenodo API returnerte PUBLISHED for rekordene
+  25885758, 25885761 og 25885769; make -C skrivevaerelset verify besto
+  MORANDI_PUBLIC_SURFACE=PASS og KONSEPTUELL_GRANITT_PARITY=PASS (4/4).
+OPEN: >
+  Generell BORSUK_8D i 4 <= d <= 8, eksakt b(CP^2) i {5..9}, N_ball(CP^2) i
+  {6..9} og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under
+  INSPIRED_BY != IMPLEMENTS != PROVES.

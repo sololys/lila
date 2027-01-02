@@ -99,6 +99,7 @@ Tabellen under oppdateres av `scripts/verify_lila.py --seal` og må stemme byte 
 | `0095` | `CLI-0056` | `L1_VERIFIED_CODE` | `Eventuell Zenodo-opplasting og faste DOI-numre for Bind XVIII v2.0 Oval og Bind XIX v2.0 Oval (ferdige trykkfiler ligger klare), samt generell BORSUK_8D i 4 <= d <= 8, eksakt b(CP^2) i {5..9}, N_ball(CP^2) i {6..9} og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 | `0096` | `CLI-0057` | `L1_VERIFIED_CODE` | `Eventuell egen Zenodo-opplasting av Bind XVIII, XIX og XXI v2.0 Oval, samt generell BORSUK_8D i 4 <= d <= 8, eksakt b(CP^2) i {5..9}, N_ball(CP^2) i {6..9} og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 | `0097` | `CLI-0058` | `L1_VERIFIED_CODE` | `Eventuell felles Zenodo-opplasting av de tospraklige v2.0 Oval-utgavene av Bind XVIII, XIX og XXI, samt generell BORSUK_8D i 4 <= d <= 8, eksakt b(CP^2) i {5..9}, N_ball(CP^2) i {6..9} og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
+| `0098` | `CLI-0059` | `L1_VERIFIED_CODE` | `Generell BORSUK_8D i 4 <= d <= 8, eksakt b(CP^2) i {5..9}, N_ball(CP^2) i {6..9} og fysiske L2b/L3-malinger forblir i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.` |
 <!-- `lila-auto-open-end` -->
 
 Tilbake til [`README.md`](README.md) eller til [`ATLAS.md`](ATLAS.md).
