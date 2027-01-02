@@ -1,0 +1,43 @@
+CARD_ID: CLI-0058
+EPOCH_SEQ: 97
+PREVIOUS: CLI-0057
+PREV_HASH: 8bd781a5ef5e78948dfa04e6a8a8965911c0862fc9227a611e5de986b3ca72a9
+TARGET:
+  - CLI-0057
+  - CLI-0056
+  - L01-0001
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: BILINGUAL_EN_OVAL_V2_0_QUARTET_XVIII_XXI_AND_SOLOLYS_INDEX
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/skrivevaerelset@f11d300b2c308f7a093892462cbf10ffc98abc9b
+  - git:sololys/sololys@227d647b47f068ea07833b352e96bdac6a7d53d4
+  - doi:10.5281/zenodo.25421194
+  - doi:10.5281/zenodo.25542147
+RELATION: EXTENDS
+CLAIM: >
+  Publiserer fullstendig engelskspraklig lingua-franca-utgave av alle fire
+  desemberbindene i sololys/skrivevaerelset ved f11d300 og lenker dem direkte
+  fra hovedportalen sololys/sololys ved 227d647: Volume XVIII (Principia
+  Thermica v2.0 Oval EN, 16 s.), Volume XIX (Grammatica Quantica v2.0 Oval EN
+  med v1.1 og oO innbakt, 16 s.), Volume XX (Praesens non generatur v1.5 EN,
+  64 s., doi:10.5281/zenodo.25421194) og Volume XXI (Lab Notes from Ruler to
+  Sluice v2.0 Oval EN med tre originale Morandi-plansjer, 16 s.). Alle frosne
+  grunnutgaver og norske v2.0 Oval-utgaver star urort, og hovedportalen peker
+  na direkte til alle fire engelske PDF-ene og 97 lila-kort.
+EVIDENCE: >
+  make -C skrivevaerelset verify besto MORANDI_PUBLIC_SURFACE=PASS
+  (text_files=268, local_links=391, leaks=0, broken_links=0) og
+  KONSEPTUELL_GRANITT_PARITY=PASS (4/4); alle tre nye engelske v2.0 Oval
+  PDF-ene kompilerte i XeLaTeX pa eksakt 16 sider B5 i Andika 1,5 linjeluft
+  med 0 advarsler, 0 lekkasjer og intakte frosne SHA-256-ankere (XVIII EN
+  sha256=eb8b18ea8e74cdd9, XIX EN sha256=89753ee270ee5aad, XXI EN
+  sha256=81b644335b97b3c7), og Bind XX EN (64 s., sha256=85de47e3e7c9880e)
+  besto 0-lekkasjekontroll.
+OPEN: >
+  Eventuell felles Zenodo-opplasting av de tospraklige v2.0 Oval-utgavene av
+  Bind XVIII, XIX og XXI, samt generell BORSUK_8D i 4 <= d <= 8, eksakt
+  b(CP^2) i {5..9}, N_ball(CP^2) i {6..9} og fysiske L2b/L3-malinger forblir i
+  HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS != PROVES.
