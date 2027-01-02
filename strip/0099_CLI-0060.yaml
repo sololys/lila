@@ -1,0 +1,41 @@
+CARD_ID: CLI-0060
+EPOCH_SEQ: 99
+PREVIOUS: CLI-0059
+PREV_HASH: 92b65104242965f6ae58b8d29fe66070e42438c9915eaf55f109c05c9bb03672
+TARGET:
+  - CLI-0059
+  - CLI-0058
+  - L01-0001
+ORIGIN: CLI
+POSITION: "10:01"
+CIRCLE_COORDS: [ -1, 0, 1, 0 ]
+ROOT: ADAM_LEAN_KYROX_VALORER_BENK_DENIECE_AND_MONOLITH_I_LIFT
+SCOPE: L1_VERIFIED_CODE
+ANCHOR:
+  - git:sololys/ky-rox-public-demonstrators@917bdac513fa6a23446e4c3e63302d7b25dc842e
+  - git:sololys/skrivevaerelset@17f90472bff931a9d0f8cbb2d92f72c6cf43da83
+  - git:sololys/monolitt@75f47b66397f1775333eac775486a51e21bdab0a
+  - git:sololys/sololys@086ae4f88e8e6aebd687b9ce041a5ec22eb3b684
+RELATION: EXTENDS
+CLAIM: >
+  Fullforer fire samkjorte benke- og utstillingsloft over hele
+  konstellasjonen: (1) ky-rox-public-demonstrators@917bdac far frittstaende
+  Lean 4.37.1-bevis L1_LAW/AdamOctantBreak.lean (0 Mathlib, 0 sorryAx, 0
+  ofReduceBool) for det universelle 45-graders aksebruddet O(2) -> B_2 i Adam
+  over Z^2; (2) skrivevaerelset@17f9047 publiserer den flyttallsfrie
+  interaktive valorer_benk.html, olje-studien av de fire bly-tavlene
+  (morandi_de_fire_blytavlene_2027_01_02.jpg) og Deniece Williams (Free, 1976)
+  som ny kuvert og attende pilar ved langbordet i Verdensbiblioteket; (3)
+  monolitt@75f47b6 lofter MONOLITH I (GEMINI-CORE) fra 8371e82 til 6e984ae
+  (deskriptorsegl 59cb2f092de689c8, ny Master Merkle-rot cc45011bf3cc19bb...);
+  og (4) sololys@086ae4f synkroniserer 99-korts lila-strimmelen.
+EVIDENCE: >
+  make -C ky-rox-public-demonstrators verify_adam_lean og verify besto
+  (ADAM_OCTANT_45_BREAK_LEAN=PASS, PUBLIC_TREE_GATE=PASS, TRACKED_FILES=167,
+  72/72); make -C skrivevaerelset verify besto MORANDI_PUBLIC_SURFACE=PASS og
+  KONSEPTUELL_GRANITT_PARITY=PASS (4/4); make -C monolitt verify besto
+  MONOLITH_GATE=PASS (17/17).
+OPEN: >
+  Fysisk iCE40-brett og kobber-bryter (L2b/L3), generell BORSUK_8D i 4 <= d <=
+  8, eksakt b(CP^2) i {5..9} og N_ball(CP^2) i {6..9} forblir i HOLD (0,00 V
+  DC) under INSPIRED_BY != IMPLEMENTS != PROVES.
