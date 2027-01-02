@@ -1,0 +1,47 @@
+CARD_ID: L01-0004
+EPOCH_SEQ: 100
+PREVIOUS: CLI-0060
+PREV_HASH: b026b37281589682282c03c114d6c9e669c46c78d5b243e1c449d59e712dbefa
+TARGET:
+  - CLI-0060
+  - CLI-0059
+  - L01-0003
+  - L01-0001
+ORIGIN: L01
+POSITION: "00:00"
+CIRCLE_COORDS: [ 0, -1, 0, -1 ]
+ROOT: ARCHITECTURE
+SCOPE: ARCHITECTURE_PROPOSAL
+ANCHOR:
+  - git:sololys/sololys@fa1897717af5a221f12f0f3ef26a9fec3347805d
+  - git:sololys/skrivevaerelset@17f90472bff931a9d0f8cbb2d92f72c6cf43da83
+  - git:sololys/ky-rox-public-demonstrators@917bdac513fa6a23446e4c3e63302d7b25dc842e
+  - git:sololys/monolitt@75f47b66397f1775333eac775486a51e21bdab0a
+  - doi:10.5281/zenodo.25885758
+  - doi:10.5281/zenodo.25885761
+  - doi:10.5281/zenodo.25421194
+  - doi:10.5281/zenodo.25885769
+RELATION: EXTENDS
+CLAIM: >
+  Level 01 låser hundre-korts milepælen i lila ved 0,00 V DC: de fire
+  tospråklige desember-tavlene (Bind XVIII til XXI på Zenodo og i
+  skrivevaerelset) slår fast at kalde null-flyttalls vegger finnes for å verne
+  menneskelige valører, ro og frihet — aldri for å låse livet i kontroll.
+  Samtidig forankres kontrasten fra 374-projektor-settet A mot B på G_9: til
+  forskjell fra Ett hull og QR-9D (8D) spenner 374-settet hele 9D affin
+  dimensjon (det mod 11 == 3), men har likevel eksakt Borsuk-tall b = 2 fordi
+  samtlige 252 ortogonale diameter-par (19 på nivå 9) krysser mellom A og B
+  (motsatt w-fortegn) med skarpe indre gulv 4/11 577 i A og 1/1 881 i B.
+EVIDENCE: >
+  Vedtak fra Marius (Level 01) forankret i fire publiserte tospråklige
+  Zenodo-utgivelser (Bind XVIII-XXI), synkronisert 100-korts profilportal
+  sololys@fa18977, og fersk ISO C11-kjøring av 374-projektor-sertifikatet
+  (-mgeneral-regs-only, UBSan+ASan exit 0, 0 xmm/ymm/zmm, 0 div/idiv og 0 x87
+  i objdump: 374 projektorer, 372 kanter, 69 751 par, 139 876 G_9-produkt, 89
+  + 55 = 144 på nivå 9, 252/19 kryss-kanter, A >= 4/11 577, B >= 1/1 881, b =
+  2).
+OPEN: >
+  PHYSICAL = HOLD: L0/L1-lov uten fysisk myndighet eller feltsertifisering;
+  generell BORSUK_8D i 4 <= d <= 8, eksakt b(CP^2) i {5..9} og N_ball(CP^2) i
+  {6..9} forblir åpne i HOLD (0,00 V DC) under INSPIRED_BY != IMPLEMENTS !=
+  PROVES.
